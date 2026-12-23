@@ -1,0 +1,157 @@
+{
+	"shape": "per-action",
+	"model": "claude-haiku-5-5",
+	"task": "find-page",
+	"attempt": 3,
+	"pass": true,
+	"saw": "/stores/oakdale/hours",
+	"stop": "end_turn",
+	"turns": 12,
+	"calls": [
+		{
+			"turn": 1,
+			"name": "get_screenshot",
+			"input": {}
+		},
+		{
+			"turn": 2,
+			"name": "left_click",
+			"input": {
+				"coordinate": [
+					354,
+					100
+				]
+			}
+		},
+		{
+			"turn": 2,
+			"name": "get_screenshot",
+			"input": {}
+		},
+		{
+			"turn": 3,
+			"name": "left_click",
+			"input": {
+				"coordinate": [
+					503,
+					294
+				]
+			}
+		},
+		{
+			"turn": 3,
+			"name": "get_screenshot",
+			"input": {}
+		},
+		{
+			"turn": 4,
+			"name": "scroll",
+			"input": {
+				"coordinate": [
+					732,
+					500
+				],
+				"direction": "down",
+				"amount": 300
+			}
+		},
+		{
+			"turn": 4,
+			"name": "get_screenshot",
+			"input": {}
+		},
+		{
+			"turn": 5,
+			"name": "scroll",
+			"input": {
+				"coordinate": [
+					732,
+					500
+				],
+				"direction": "down",
+				"amount": 400
+			}
+		},
+		{
+			"turn": 5,
+			"name": "get_screenshot",
+			"input": {}
+		},
+		{
+			"turn": 6,
+			"name": "key",
+			"input": {
+				"text": "End"
+			}
+		},
+		{
+			"turn": 6,
+			"name": "get_screenshot",
+			"input": {}
+		},
+		{
+			"turn": 7,
+			"name": "key",
+			"input": {
+				"text": "End"
+			}
+		},
+		{
+			"turn": 7,
+			"name": "get_screenshot",
+			"input": {}
+		},
+		{
+			"turn": 8,
+			"name": "left_click",
+			"input": {
+				"coordinate": [
+					446,
+					89
+				]
+			}
+		},
+		{
+			"turn": 8,
+			"name": "get_screenshot",
+			"input": {}
+		},
+		{
+			"turn": 9,
+			"name": "get_screenshot",
+			"input": {}
+		},
+		{
+			"turn": 10,
+			"name": "left_click",
+			"input": {
+				"coordinate": [
+					560,
+					210
+				]
+			}
+		},
+		{
+			"turn": 10,
+			"name": "get_screenshot",
+			"input": {}
+		},
+		{
+			"turn": 11,
+			"name": "get_screenshot",
+			"input": {}
+		}
+	],
+	"modelSeconds": 11.38900079999992,
+	"toolSeconds": 16.34210250000004,
+	"tokens": {
+		"input": 26,
+		"cacheWrite": 22323,
+		"cacheRead": 129513,
+		"output": 1117
+	},
+	"cost": 0.004646605,
+	"effort": "medium",
+	"commit": "0eb2061",
+	"finished": "2026-12-23T02:24:42.185Z"
+}

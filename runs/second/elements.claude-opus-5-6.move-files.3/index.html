@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>elements, Opus 5.6, move files, try 3</title><link rel="stylesheet" href="../../../style.css"></head>
+<body>
+<p><a href="../../../index.html">All runs</a></p>
+<h1>elements, Opus 5.6, move files, try 3</h1>
+<p><b class="pass">Passed</b> · 27 calls · 36 s · $0.183</p>
+<blockquote>The Inbox folder is open. Move the two March invoices into the Invoices folder and leave everything else where it is.</blockquote>
+<p class="call"><code>get_elements</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<pre>Window &quot;Inbox&quot; (active)
+menu &quot;File&quot; (503, 244)
+menu &quot;Edit&quot; (533, 244)
+menu &quot;View&quot; (567, 244)
+menu &quot;Bookmarks&quot; (620, 244)
+menu &quot;Go&quot; (667, 244)
+menu &quot;Tools&quot; (699, 244)
+menu &quot;Help&quot; (735, 244)
+button &quot;New Tab&quot; (505, 270)
+button &quot;Previous Folder&quot; (533, 270) disabled
+toggle button &quot;&quot; (562, 270) not checked
+button &quot;Next Folder&quot; (590, 270) disabled
+button &quot;Parent Folder&quot; (618, 270)
+button &quot;Home Folder&quot; (646, 270)
+text &quot;&quot; (803, 269) contains &quot;/home/node/Inbox&quot;
+button &quot;Jump to&quot; (960, 270)
+button &quot;Places&quot; (545, 298)
+table cell &quot;Home Folder&quot; (556, 321)
+table cell &quot;Desktop&quot; (556, 341)
+status bar &quot;8 items&quot; (732, 586)</pre>
+<img src="screenshot-01.png" alt="Screenshot" loading="lazy">
+<p class="call"><code>left_click_drag 648, 316</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-02.png" alt="Screenshot" loading="lazy">
+<p class="thinking">Something I clicked and dragged from near the cursor at may-1 didn't land where I expected, so I'm wondering if the element is still moving. I'll check its current position and take a fresh screenshot to see what happened.
+
+</p>
+<p class="assistant">That drag started from the wrong place, on the May invoice. I'll check whether it moved before I go on.</p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-03.png" alt="Screenshot" loading="lazy">
+<p class="assistant">The May invoice did go into Invoices by mistake. I'll open that folder and move it back first.</p>
+<p class="call"><code>double_click 648, 316</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-04.png" alt="Screenshot" loading="lazy">
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-05.png" alt="Screenshot" loading="lazy">
+<p class="call"><code>left_click 648, 316</code></p>
+<p class="call"><code>key “ctrl+x”</code></p>
+<p class="call"><code>key “alt+Up”</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-06.png" alt="Screenshot" loading="lazy">
+<p class="call"><code>key “ctrl+v”</code></p>
+<p class="call"><code>mouse_move 780, 520</code></p>
+<p class="call"><code>get_elements</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<pre>Window &quot;Inbox&quot; (active)
+menu &quot;File&quot; (503, 244)
+menu &quot;Edit&quot; (533, 244)
+menu &quot;View&quot; (567, 244)
+menu &quot;Bookmarks&quot; (620, 244)
+menu &quot;Go&quot; (667, 244)
+menu &quot;Tools&quot; (699, 244)
+menu &quot;Help&quot; (735, 244)
+button &quot;New Tab&quot; (505, 270)
+button &quot;Previous Folder&quot; (533, 270)
+toggle button &quot;&quot; (562, 270) not checked
+button &quot;Next Folder&quot; (590, 270) disabled
+button &quot;Parent Folder&quot; (618, 270)
+button &quot;Home Folder&quot; (646, 270)
+text &quot;&quot; (803, 269) contains &quot;/home/node/Inbox&quot;
+button &quot;Jump to&quot; (960, 270)
+button &quot;Places&quot; (545, 298)
+table cell &quot;Home Folder&quot; (556, 321)
+table cell &quot;Desktop&quot; (556, 341)
+status bar &quot;8 items&quot; (732, 586)</pre>
+<img src="screenshot-07.png" alt="Screenshot" loading="lazy">
+<p class="assistant">The May invoice is back in the Inbox. Next I'll move the March invoices, setting the cursor on each one before dragging.</p>
+<p class="call"><code>mouse_move 648, 398</code></p>
+<p class="call"><code>left_click_drag 648, 316</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-08.png" alt="Screenshot" loading="lazy">
+<img src="screenshot-09.png" alt="Screenshot" loading="lazy">
+<p class="call"><code>mouse_move 900, 316</code></p>
+<p class="call"><code>left_click_drag 648, 316</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-10.png" alt="Screenshot" loading="lazy">
+<img src="screenshot-11.png" alt="Screenshot" loading="lazy">
+<p class="assistant">Now I'll check what's in the Invoices folder.</p>
+<p class="call"><code>double_click 648, 316</code></p>
+<p class="call"><code>get_elements</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<pre>Window &quot;Invoices&quot; (active)
+menu &quot;File&quot; (503, 244)
+menu &quot;Edit&quot; (533, 244)
+menu &quot;View&quot; (567, 244)
+menu &quot;Bookmarks&quot; (620, 244)
+menu &quot;Go&quot; (667, 244)
+menu &quot;Tools&quot; (699, 244)
+menu &quot;Help&quot; (735, 244)
+button &quot;New Tab&quot; (505, 270)
+button &quot;Previous Folder&quot; (533, 270)
+toggle button &quot;&quot; (562, 270) not checked
+button &quot;Next Folder&quot; (590, 270) disabled
+button &quot;Parent Folder&quot; (618, 270)
+button &quot;Home Folder&quot; (646, 270)
+text &quot;&quot; (803, 269) contains &quot;/home/node/Inbox/Invoices&quot;
+button &quot;Jump to&quot; (960, 270)
+button &quot;Places&quot; (545, 298)
+table cell &quot;Home Folder&quot; (556, 321)
+table cell &quot;Desktop&quot; (556, 341)
+status bar &quot;2 items&quot; (732, 586)</pre>
+<img src="screenshot-12.png" alt="Screenshot" loading="lazy">
+<p class="assistant">Done. `invoice-march-1.txt` and `invoice-march-2.txt` are now in the Invoices folder, and they're the only files in it.
+
+My first drag moved `invoice-may-1.txt` into Invoices by mistake. I put it back in the Inbox straight away, and the other files there are where they were. The window is currently showing the Invoices folder.</p>
+</body></html>

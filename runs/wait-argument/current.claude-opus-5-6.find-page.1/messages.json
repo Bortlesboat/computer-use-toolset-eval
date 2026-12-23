@@ -1,0 +1,568 @@
+[
+	{
+		"role": "user",
+		"content": "The browser is open on the website of a bike shop. Find the opening hours of the Oakdale store and leave that page on the screen."
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "tool_use",
+				"id": "toolu_018Um4djhNT31q9khqAmrv3M",
+				"name": "computer",
+				"input": {
+					"action": "get_screenshot"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_018Um4djhNT31q9khqAmrv3M",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-01.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "tool_use",
+				"id": "toolu_01WSDUEAazRj8fKfDDofhR4G",
+				"name": "computer",
+				"input": {
+					"action": "left_click",
+					"coordinate": [
+						354,
+						100
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01WSDUEAazRj8fKfDDofhR4G",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "tool_use",
+				"id": "toolu_01AsrpQ3HVE7PkNdradD69RZ",
+				"name": "computer",
+				"input": {
+					"action": "get_screenshot"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01AsrpQ3HVE7PkNdradD69RZ",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-02.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "tool_use",
+				"id": "toolu_01VoVmtjBsa2ivv2An5ir1uw",
+				"name": "computer",
+				"input": {
+					"action": "scroll",
+					"coordinate": [
+						732,
+						500
+					],
+					"text": "down:1000"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01A7ir8ErvkanpiAGiXWiXTG",
+				"name": "computer",
+				"input": {
+					"action": "get_screenshot"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01VoVmtjBsa2ivv2An5ir1uw",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01A7ir8ErvkanpiAGiXWiXTG",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-03.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "tool_use",
+				"id": "toolu_01NLAAWhVJC6c4RbNC6kpDaR",
+				"name": "computer",
+				"input": {
+					"action": "get_screenshot"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01NLAAWhVJC6c4RbNC6kpDaR",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-04.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "thinking",
+				"thinking": "I may still be scrolling, so I'll scroll a bit further before taking the screenshot.\n\n"
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01JpYDq6FxRaJf8uiJr4ifW9",
+				"name": "computer",
+				"input": {
+					"action": "scroll",
+					"coordinate": [
+						732,
+						500
+					],
+					"text": "down:400"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01R2ne3YJ5SQZkDYPbY8WxtW",
+				"name": "computer",
+				"input": {
+					"action": "get_cursor_position"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01JpYDq6FxRaJf8uiJr4ifW9",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01R2ne3YJ5SQZkDYPbY8WxtW",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"x\": 732,\n  \"y\": 500\n}"
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "tool_use",
+				"id": "toolu_01HiXyAVyCqXsUcxC1x1yGNJ",
+				"name": "computer",
+				"input": {
+					"action": "get_screenshot"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01HiXyAVyCqXsUcxC1x1yGNJ",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-05.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "thinking",
+				"thinking": "I'm checking whether the scroll is still in progress, since the offsets shifted from 694 to 955. I'll take another screenshot to confirm.\n\n"
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01U4mqTcm2DdBLiNt3Kv95Xa",
+				"name": "computer",
+				"input": {
+					"action": "get_screenshot"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01U4mqTcm2DdBLiNt3Kv95Xa",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-06.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "tool_use",
+				"id": "toolu_013Tbc28UPdyXFGmmuinxy12",
+				"name": "computer",
+				"input": {
+					"action": "left_click",
+					"coordinate": [
+						446,
+						601
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_013Tbc28UPdyXFGmmuinxy12",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "tool_use",
+				"id": "toolu_017F7DNzX2WXVFTP2ThPHBks",
+				"name": "computer",
+				"input": {
+					"action": "get_screenshot"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_017F7DNzX2WXVFTP2ThPHBks",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-07.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "tool_use",
+				"id": "toolu_01YUz78wEudJjZMswx8iTMKY",
+				"name": "computer",
+				"input": {
+					"action": "get_screenshot"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01YUz78wEudJjZMswx8iTMKY",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-08.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "tool_use",
+				"id": "toolu_01By1Rt5qapaGZevWdqp7ZNf",
+				"name": "computer",
+				"input": {
+					"action": "left_click",
+					"coordinate": [
+						560,
+						211
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01By1Rt5qapaGZevWdqp7ZNf",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "tool_use",
+				"id": "toolu_01E3tm8h2Ruib9HP4jaf4Wdb",
+				"name": "computer",
+				"input": {
+					"action": "get_screenshot"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01E3tm8h2Ruib9HP4jaf4Wdb",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-09.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "text",
+				"text": "Done. The Oakdale store's opening hours page is open on the screen, and it lists:\n\n- **Monday to Friday:** 9:00 to 18:00\n- **Saturday:** 10:00 to 16:00\n- **Sunday:** Closed"
+			}
+		]
+	}
+]

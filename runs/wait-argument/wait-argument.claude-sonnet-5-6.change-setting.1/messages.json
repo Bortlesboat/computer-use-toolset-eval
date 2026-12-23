@@ -1,0 +1,344 @@
+[
+	{
+		"role": "user",
+		"content": "In the text editor, turn on line numbers and set the tab width to 3."
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "tool_use",
+				"id": "toolu_017xrd8ZM6iwYBvddG4jrufd",
+				"name": "computer",
+				"input": {
+					"action": "get_screenshot"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_017xrd8ZM6iwYBvddG4jrufd",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-01.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "tool_use",
+				"id": "toolu_01B3L8GJKBYcpY399PvMZfvS",
+				"name": "computer",
+				"input": {
+					"action": "left_click",
+					"coordinate": [
+						611,
+						243
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01B2VY1sdVbNMTddLKokD6Nw",
+				"name": "computer",
+				"input": {
+					"action": "get_screenshot",
+					"wait_ms": 500
+				},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01B3L8GJKBYcpY399PvMZfvS",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01B2VY1sdVbNMTddLKokD6Nw",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-02.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "tool_use",
+				"id": "toolu_01P5q21qhj1kR1CX35zxWxig",
+				"name": "computer",
+				"input": {
+					"action": "left_click",
+					"coordinate": [
+						649,
+						301
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01AAPXpewGYwzkpXWW62AHDd",
+				"name": "computer",
+				"input": {
+					"action": "left_click",
+					"coordinate": [
+						661,
+						243
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01WFXFBcG5HCsPUbdkduthks",
+				"name": "computer",
+				"input": {
+					"action": "get_screenshot",
+					"wait_ms": 500
+				},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01P5q21qhj1kR1CX35zxWxig",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01AAPXpewGYwzkpXWW62AHDd",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01WFXFBcG5HCsPUbdkduthks",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-03.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "tool_use",
+				"id": "toolu_01EH1Hv99MSrmyD6wXP37bky",
+				"name": "computer",
+				"input": {
+					"action": "left_click",
+					"coordinate": [
+						671,
+						300
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_016xcUnrqeDuw5jRwS8dsbbB",
+				"name": "computer",
+				"input": {
+					"action": "get_screenshot",
+					"wait_ms": 700
+				},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01EH1Hv99MSrmyD6wXP37bky",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_016xcUnrqeDuw5jRwS8dsbbB",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-04.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "tool_use",
+				"id": "toolu_01TUVKMJ8xX5NvwGxtdtz1bW",
+				"name": "computer",
+				"input": {
+					"action": "left_click",
+					"coordinate": [
+						878,
+						319
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01EXPTqqhJfWDA5FdEEoaNJ6",
+				"name": "computer",
+				"input": {
+					"action": "get_screenshot",
+					"wait_ms": 700
+				},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01TUVKMJ8xX5NvwGxtdtz1bW",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01EXPTqqhJfWDA5FdEEoaNJ6",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-05.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "text",
+				"text": "Done. In the text editor (Mousepad, with `total.py` open), line numbers are now on and the tab width is set to 3. The indented `return` line now displays three columns in. I didn't edit the file's contents."
+			}
+		]
+	}
+]

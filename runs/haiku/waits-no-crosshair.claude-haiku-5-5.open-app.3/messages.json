@@ -1,0 +1,119 @@
+[
+	{
+		"role": "user",
+		"content": "Open the calculator."
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "tool_use",
+				"id": "toolu_01XDjSUXFRbyF3aVJgc7WWVE",
+				"name": "computer",
+				"input": {
+					"action": "get_screenshot"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01XDjSUXFRbyF3aVJgc7WWVE",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-01.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "tool_use",
+				"id": "toolu_013DKV3aJpnJBk6FVj2hBMFQ",
+				"name": "computer",
+				"input": {
+					"action": "double_click",
+					"coordinate": [
+						45,
+						32
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01R8qST4NfUFziy4JrKnkwNd",
+				"name": "computer",
+				"input": {
+					"action": "get_screenshot"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_013DKV3aJpnJBk6FVj2hBMFQ",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01R8qST4NfUFziy4JrKnkwNd",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-02.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "text",
+				"text": "The calculator is open. It's showing as a small window in the middle of the screen."
+			}
+		]
+	}
+]

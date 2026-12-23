@@ -1,0 +1,441 @@
+[
+	{
+		"role": "user",
+		"content": "In the text editor, turn on line numbers and set the tab width to 3."
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "tool_use",
+				"id": "toolu_01CMnhqveQdJkayXKuKWE9hU",
+				"name": "get_screenshot",
+				"input": {},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01CMnhqveQdJkayXKuKWE9hU",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-01.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "text",
+				"text": "Mousepad is open. Line numbers and tab width are usually under the View and Document menus, so I'll start with View."
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01DcGx347qmJi3qmhkZcMYvy",
+				"name": "left_click",
+				"input": {
+					"coordinate": [
+						612,
+						243
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01YARAWpGJb8F3tZZJhwP968",
+				"name": "get_screenshot",
+				"input": {},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01DcGx347qmJi3qmhkZcMYvy",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01YARAWpGJb8F3tZZJhwP968",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-02.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "tool_use",
+				"id": "toolu_015sVq5NRfjzfBzt8TKjVZ9j",
+				"name": "left_click",
+				"input": {
+					"coordinate": [
+						650,
+						301
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01Q22xTZvqyMdbxNFxoXXR9j",
+				"name": "left_click",
+				"input": {
+					"coordinate": [
+						662,
+						243
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01Rw3u2yxKCbSYkLCLC6uvQS",
+				"name": "get_screenshot",
+				"input": {},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_015sVq5NRfjzfBzt8TKjVZ9j",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01Q22xTZvqyMdbxNFxoXXR9j",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01Rw3u2yxKCbSYkLCLC6uvQS",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-03.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "text",
+				"text": "Line numbers are now showing. Next I'll open the Tab Size submenu."
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01UnpVoujz9m2wTPpBcs4Y19",
+				"name": "left_click",
+				"input": {
+					"coordinate": [
+						672,
+						300
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01F7jq7kPp6oqq7mp7YVfE5H",
+				"name": "get_screenshot",
+				"input": {},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01UnpVoujz9m2wTPpBcs4Y19",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01F7jq7kPp6oqq7mp7YVfE5H",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-04.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "tool_use",
+				"id": "toolu_01CSuhWpwm8Hhid7m1Hdnt9q",
+				"name": "left_click",
+				"input": {
+					"coordinate": [
+						878,
+						319
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01GCUDxbpmcTJYi4MZtsXCWL",
+				"name": "left_click",
+				"input": {
+					"coordinate": [
+						662,
+						243
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01BaNbJERZqxCq5e8Yn66Pth",
+				"name": "left_click",
+				"input": {
+					"coordinate": [
+						672,
+						300
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01Gy2nVm8PNafnHGHW7hgAxm",
+				"name": "get_screenshot",
+				"input": {},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01CSuhWpwm8Hhid7m1Hdnt9q",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01GCUDxbpmcTJYi4MZtsXCWL",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01BaNbJERZqxCq5e8Yn66Pth",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01Gy2nVm8PNafnHGHW7hgAxm",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-05.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "text",
+				"text": "Both settings are on, and the tab size is now 3. I'll close the menu."
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01AwwSQxDjZ6XC3Uu9PM7ZMU",
+				"name": "key",
+				"input": {
+					"text": "Escape"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01JfVNVJKZinfKSDsowBct4R",
+				"name": "key",
+				"input": {
+					"text": "Escape"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01AwwSQxDjZ6XC3Uu9PM7ZMU",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01JfVNVJKZinfKSDsowBct4R",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "text",
+				"text": "Line numbers are on and the tab width is set to 3 in Mousepad, and the editor now shows the numbered lines with the indented return line narrowed to match."
+			}
+		]
+	}
+]

@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>waits, Sonnet 5.6, move files, try 1</title><link rel="stylesheet" href="../../../style.css"></head>
+<body>
+<p><a href="../../../index.html">All runs</a></p>
+<h1>waits, Sonnet 5.6, move files, try 1</h1>
+<p><b class="pass">Passed</b> · 18 calls · 30 s · $0.058</p>
+<blockquote>The Inbox folder is open. Move the two March invoices into the Invoices folder and leave everything else where it is.</blockquote>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-01.png" alt="Screenshot" loading="lazy">
+<p class="thinking">I'll select the first file, then use Thunar's &quot;Select by pattern&quot; (Ctrl+S) with invoice-march-* since there's no ctrl-click here. After that I'll cut the selection, open the Invoices folder, and paste.
+
+</p>
+<p class="call"><code>left_click 800, 520</code></p>
+<p class="call"><code>key “ctrl+s”</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-02.png" alt="Screenshot" loading="lazy">
+<p class="thinking">I'm checking whether the dialog has appeared yet, and if it hasn't, I'll try a rubber band drag, since march-1 and march-2 aren't adjacent.
+
+</p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-03.png" alt="Screenshot" loading="lazy">
+<p class="thinking">Checking the Edit menu, since there's no dialog to work from.
+
+</p>
+<p class="call"><code>left_click 532, 243</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-04.png" alt="Screenshot" loading="lazy">
+<p class="thinking">Since there's no select-by-pattern option, I'll have to move the files one by one. I'll close the menu first, then drag each file onto the Invoices folder.
+
+</p>
+<p class="call"><code>key “Escape”</code></p>
+<p class="call"><code>left_click_drag 648, 320</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-05.png" alt="Screenshot" loading="lazy">
+<p class="thinking">The menu may still be open because of lag, so I'll click outside it to close it first. After that, the drag from the file will begin wherever the cursor currently sits.
+
+</p>
+<p class="call"><code>left_click 850, 520</code></p>
+<p class="call"><code>mouse_move 900, 320</code></p>
+<p class="call"><code>left_click_drag 648, 320</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-06.png" alt="Screenshot" loading="lazy">
+<p class="call"><code>mouse_move 900, 320</code></p>
+<p class="call"><code>left_click_drag 648, 320</code></p>
+<p class="call"><code>double_click 648, 320</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-07.png" alt="Screenshot" loading="lazy">
+<p class="thinking">The check came back clean, so I'm treating it as verified. Next I'm going back to the Inbox, though that step is optional.
+
+</p>
+<p class="assistant">Done. I moved `invoice-march-1.txt` and `invoice-march-2.txt` into the Invoices folder, and opened the folder to check that both are there. The other files, including the February and May invoices and the other March files (agenda, photo and receipt), are still in the Inbox. The file window is currently showing the Invoices folder.</p>
+</body></html>

@@ -1,0 +1,127 @@
+{
+	"shape": "waits-no-crosshair",
+	"model": "claude-sonnet-5-6",
+	"task": "fill-form",
+	"attempt": 1,
+	"pass": true,
+	"saw": "[{\"name\":\"Robin Ellery\",\"email\":\"robin.ellery@example.com\",\"workshop\":\"Gear tuning\",\"experience\":\"Some\",\"notes\":\"I will bring a tandem.\",\"tools\":\"yes\"}]",
+	"stop": "end_turn",
+	"turns": 4,
+	"calls": [
+		{
+			"turn": 1,
+			"name": "computer",
+			"input": {
+				"action": "get_screenshot"
+			}
+		},
+		{
+			"turn": 2,
+			"name": "computer",
+			"input": {
+				"action": "left_click",
+				"coordinate": [
+					571,
+					230
+				]
+			}
+		},
+		{
+			"turn": 2,
+			"name": "computer",
+			"input": {
+				"action": "type",
+				"text": "Robin Ellery\trobin.ellery@example.com\tGear tuning"
+			}
+		},
+		{
+			"turn": 2,
+			"name": "computer",
+			"input": {
+				"action": "left_click",
+				"coordinate": [
+					413,
+					456
+				]
+			}
+		},
+		{
+			"turn": 2,
+			"name": "computer",
+			"input": {
+				"action": "left_click",
+				"coordinate": [
+					571,
+					569
+				]
+			}
+		},
+		{
+			"turn": 2,
+			"name": "computer",
+			"input": {
+				"action": "type",
+				"text": "I will bring a tandem."
+			}
+		},
+		{
+			"turn": 2,
+			"name": "computer",
+			"input": {
+				"action": "left_click",
+				"coordinate": [
+					412,
+					623
+				]
+			}
+		},
+		{
+			"turn": 2,
+			"name": "computer",
+			"input": {
+				"action": "left_click",
+				"coordinate": [
+					412,
+					645
+				]
+			}
+		},
+		{
+			"turn": 2,
+			"name": "computer",
+			"input": {
+				"action": "get_screenshot"
+			}
+		},
+		{
+			"turn": 3,
+			"name": "computer",
+			"input": {
+				"action": "left_click",
+				"coordinate": [
+					450,
+					697
+				]
+			}
+		},
+		{
+			"turn": 3,
+			"name": "computer",
+			"input": {
+				"action": "get_screenshot"
+			}
+		}
+	],
+	"modelSeconds": 6.682064200000022,
+	"toolSeconds": 4.190702299999888,
+	"tokens": {
+		"input": 10,
+		"cacheWrite": 7582,
+		"cacheRead": 10701,
+		"output": 915
+	},
+	"cost": 0.029195099999999995,
+	"effort": "medium",
+	"commit": "2feb025",
+	"finished": "2026-12-23T01:42:17.810Z"
+}

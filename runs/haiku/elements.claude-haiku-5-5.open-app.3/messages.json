@@ -1,0 +1,182 @@
+[
+	{
+		"role": "user",
+		"content": "Open the calculator."
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "tool_use",
+				"id": "toolu_017rqR7KEmNrWAQu3cuGmkh5",
+				"name": "computer",
+				"input": {
+					"action": "get_screenshot"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_017rqR7KEmNrWAQu3cuGmkh5",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-01.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "tool_use",
+				"id": "toolu_01KQ98S43TUinFKbviNqLZFV",
+				"name": "computer",
+				"input": {
+					"action": "double_click",
+					"coordinate": [
+						45,
+						32
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01X2woVfTYGr4pD6yUyvveeZ",
+				"name": "computer",
+				"input": {
+					"action": "get_screenshot"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01KQ98S43TUinFKbviNqLZFV",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01X2woVfTYGr4pD6yUyvveeZ",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-02.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "text",
+				"text": "The calculator may still be starting, so I'll check again."
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01KSeGUE2gXyvZ8qV45cVCqx",
+				"name": "computer",
+				"input": {
+					"action": "get_screenshot"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_012CCC7ctaBsTmWZ9d4UprGB",
+				"name": "get_elements",
+				"input": {},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01KSeGUE2gXyvZ8qV45cVCqx",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-03.png"
+						}
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_012CCC7ctaBsTmWZ9d4UprGB",
+				"content": [
+					{
+						"type": "text",
+						"text": "Window \"galculator\" (active)\nmenu \"File\" (620, 296)\nmenu \"Edit\" (651, 296)\nmenu \"View\" (685, 296)\nmenu \"Calculator\" (734, 296)\nmenu \"Help\" (783, 296)\ntext \"0\" (732, 331) focused\ntoggle button \"<-\" (834, 374) not checked\ntoggle button \"C\" (747, 374) not checked\ntoggle button \"AC\" (791, 374) not checked\ntoggle button \"%\" (831, 470) not checked\ntoggle button \"sqrt\" (831, 439) not checked\ntoggle button \"=\" (831, 516) not checked\ntoggle button \"2\" (682, 500) not checked\ntoggle button \"1\" (633, 500) not checked\ntoggle button \".\" (682, 531) not checked\ntoggle button \"0\" (633, 531) not checked\ntoggle button \"(\" (633, 409) not checked\ntoggle button \")\" (682, 409) not checked\ntoggle button \"MS\" (732, 409) not checked\ntoggle button \"MR\" (781, 409) not checked disabled\ntoggle button \"M+\" (831, 409) not checked disabled\ntoggle button \"*\" (781, 470) not checked\ntoggle button \"+/-\" (732, 531) not checked\ntoggle button \"+\" (781, 531) not checked\ntoggle button \"-\" (781, 500) not checked\ntoggle button \"3\" (732, 500) not checked\ntoggle button \"6\" (732, 470) not checked\ntoggle button \"5\" (682, 470) not checked\ntoggle button \"4\" (633, 470) not checked\ntoggle button \"/\" (781, 439) not checked\ntoggle button \"9\" (732, 439) not checked\ntoggle button \"8\" (682, 439) not checked\ntoggle button \"7\" (633, 439) not checked"
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "text",
+				"text": "The Calculator is open. It's a small galculator window in the middle of the screen, showing 0."
+			}
+		]
+	}
+]

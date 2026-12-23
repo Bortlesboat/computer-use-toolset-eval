@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>elements, Sonnet 5.6, move files, try 1</title><link rel="stylesheet" href="../../../style.css"></head>
+<body>
+<p><a href="../../../index.html">All runs</a></p>
+<h1>elements, Sonnet 5.6, move files, try 1</h1>
+<p><b class="pass">Passed</b> · 43 calls · 47 s · $0.161</p>
+<blockquote>The Inbox folder is open. Move the two March invoices into the Invoices folder and leave everything else where it is.</blockquote>
+<p class="call"><code>get_elements</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<pre>Window &quot;Inbox&quot; (active)
+menu &quot;File&quot; (503, 244)
+menu &quot;Edit&quot; (533, 244)
+menu &quot;View&quot; (567, 244)
+menu &quot;Bookmarks&quot; (620, 244)
+menu &quot;Go&quot; (667, 244)
+menu &quot;Tools&quot; (699, 244)
+menu &quot;Help&quot; (735, 244)
+button &quot;New Tab&quot; (505, 270)
+button &quot;Previous Folder&quot; (533, 270) disabled
+toggle button &quot;&quot; (562, 270) not checked
+button &quot;Next Folder&quot; (590, 270) disabled
+button &quot;Parent Folder&quot; (618, 270)
+button &quot;Home Folder&quot; (646, 270)
+text &quot;&quot; (803, 269) contains &quot;/home/node/Inbox&quot;
+button &quot;Jump to&quot; (960, 270)
+button &quot;Places&quot; (545, 298)
+table cell &quot;Home Folder&quot; (556, 321)
+table cell &quot;Desktop&quot; (556, 341)
+status bar &quot;8 items&quot; (732, 586)</pre>
+<img src="screenshot-01.png" alt="Screenshot" loading="lazy">
+<p class="thinking">I'm thinking about multi-selecting the two March invoices, since Ctrl-click isn't working here. Selecting by pattern might work, but I'm leaning toward just dragging each file individually, which is simple enough even though the filenames may not reflect the actual contents.
+
+</p>
+<p class="call"><code>left_click_drag 900, 329</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-02.png" alt="Screenshot" loading="lazy">
+<p class="thinking">I'm planning the drag: the cursor is where the drag begins, and it dragged may-1 onto march-1, which is probably a text file with no effect. So I'll move to march-1 first, then drag it to Invoices.
+
+</p>
+<p class="call"><code>left_click 900, 329</code></p>
+<p class="call"><code>left_click_drag 648, 320</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-03.png" alt="Screenshot" loading="lazy">
+<p class="thinking">The double-click already opened it, so I'm canceling that step. Next I'll use a mouse move, then drag.
+
+</p>
+<p class="call"><code>left_click 796, 581</code></p>
+<p class="call"><code>mouse_move 900, 320</code></p>
+<p class="call"><code>left_click_drag 648, 320</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-04.png" alt="Screenshot" loading="lazy">
+<p class="thinking">I want to check whether the screenshot was taken before the move finished, so I'll verify that before trusting what it shows.
+
+</p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-05.png" alt="Screenshot" loading="lazy">
+<p class="thinking">Dragging didn't work, so I'm switching to cut and paste, or using Edit &gt; Move to. The two files sit at different grid positions, so a rubber-band selection can't grab only those two. I could cut march-1, paste it into Invoices, and repeat for the other one.
+
+I'm checking the Edit menu for a select-by-pattern option, since matching &quot;invoice-march-*&quot; would pick out both files at once.
+
+</p>
+<p class="call"><code>left_click 533, 243</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-06.png" alt="Screenshot" loading="lazy">
+<p class="call"><code>get_elements</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<pre>Window &quot;Inbox&quot; (active)
+menu &quot;File&quot; (503, 244)
+menu &quot;Edit&quot; (533, 244) selected
+menu item &quot;Open&quot; (609, 263)
+menu item &quot;Cut&quot; (609, 283)
+menu item &quot;Copy&quot; (609, 302)
+menu item &quot;Paste&quot; (609, 321)
+menu item &quot;Move to Trash&quot; (609, 340)
+menu item &quot;Remove&quot; (609, 359)
+menu item &quot;Copy Path(s)&quot; (609, 378)
+menu item &quot;Properties&quot; (609, 398)
+menu item &quot;Rename...&quot; (609, 418)
+menu item &quot;Create Link...&quot; (609, 437)
+menu item &quot;Move to...&quot; (609, 456)
+menu item &quot;Copy to...&quot; (609, 475)
+menu item &quot;Select All&quot; (609, 495)
+menu item &quot;Invert Selection&quot; (609, 514)
+menu item &quot;Preferences&quot; (609, 533)
+menu &quot;View&quot; (567, 244)
+menu &quot;Bookmarks&quot; (620, 244)
+menu &quot;Go&quot; (667, 244)
+menu &quot;Tools&quot; (699, 244)
+menu &quot;Help&quot; (735, 244)
+button &quot;New Tab&quot; (505, 270)
+button &quot;Previous Folder&quot; (533, 270) disabled
+toggle button &quot;&quot; (562, 270) not checked
+button &quot;Next Folder&quot; (590, 270) disabled
+button &quot;Parent Folder&quot; (618, 270)
+button &quot;Home Folder&quot; (646, 270)
+text &quot;&quot; (803, 269) contains &quot;/home/node/Inbox&quot;
+button &quot;Jump to&quot; (960, 270)
+button &quot;Places&quot; (545, 298)
+table cell &quot;Home Folder&quot; (556, 321)
+table cell &quot;Desktop&quot; (556, 341)
+status bar &quot;&quot;invoice-march-1.txt&quot; (0 bytes) Plain text document&quot; (732, 586)</pre>
+<img src="screenshot-07.png" alt="Screenshot" loading="lazy">
+<p class="thinking">I'm going with the &quot;Move to...&quot; option.
+
+</p>
+<p class="call"><code>left_click 565, 455</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<p class="call"><code>get_elements</code></p>
+<img src="screenshot-08.png" alt="Screenshot" loading="lazy">
+<pre>Window &quot;Inbox&quot;
+menu &quot;File&quot; (503, 244)
+menu &quot;Edit&quot; (533, 244)
+menu &quot;View&quot; (567, 244)
+menu &quot;Bookmarks&quot; (620, 244)
+menu &quot;Go&quot; (667, 244)
+menu &quot;Tools&quot; (699, 244)
+menu &quot;Help&quot; (735, 244)
+button &quot;New Tab&quot; (505, 270)
+button &quot;Previous Folder&quot; (533, 270) disabled
+toggle button &quot;&quot; (562, 270) not checked
+button &quot;Next Folder&quot; (590, 270) disabled
+button &quot;Parent Folder&quot; (618, 270)
+button &quot;Home Folder&quot; (646, 270)
+text &quot;&quot; (803, 269) contains &quot;/home/node/Inbox&quot;
+button &quot;Jump to&quot; (960, 270)
+button &quot;Places&quot; (545, 298)
+table cell &quot;Home Folder&quot; (556, 321)
+table cell &quot;Desktop&quot; (556, 341)
+status bar &quot;&quot;invoice-march-1.txt&quot; (0 bytes) Plain text document&quot; (732, 586)
+
+Window &quot;Select Folder&quot; (active)
+file chooser &quot;File Chooser Widget&quot; (733, 415)
+label &quot;Recent&quot; (384, 136)
+label &quot;Home&quot; (384, 165)
+label &quot;Desktop&quot; (384, 194)
+icon &quot;Add&quot; (335, 230)
+label &quot;Other Locations&quot; (384, 230)
+table &quot;Files&quot; (793, 415) focused
+table column header &quot;Name&quot; (576, 128)
+table column header &quot;Location&quot; (867, 128)
+table column header &quot;Size&quot; (1034, 128)
+table column header &quot;Type&quot; (1070, 128)
+table column header &quot;Accessed&quot; (1119, 128)
+button &quot;Cancel&quot; (1045, 728)
+button &quot;OK&quot; (1113, 728) disabled</pre>
+<p class="thinking">I'm in the Select Folder dialog now, and typing &quot;/&quot; should bring up a location entry field so I can type the path directly.
+
+</p>
+<p class="call"><code>type “/home/node/Inbox/Invoices”</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<p class="call"><code>get_elements</code></p>
+<img src="screenshot-09.png" alt="Screenshot" loading="lazy">
+<pre>Window &quot;Inbox&quot;
+menu &quot;File&quot; (503, 244)
+menu &quot;Edit&quot; (533, 244)
+menu &quot;View&quot; (567, 244)
+menu &quot;Bookmarks&quot; (620, 244)
+menu &quot;Go&quot; (667, 244)
+menu &quot;Tools&quot; (699, 244)
+menu &quot;Help&quot; (735, 244)
+button &quot;New Tab&quot; (505, 270)
+button &quot;Previous Folder&quot; (533, 270) disabled
+toggle button &quot;&quot; (562, 270) not checked
+button &quot;Next Folder&quot; (590, 270) disabled
+button &quot;Parent Folder&quot; (618, 270)
+button &quot;Home Folder&quot; (646, 270)
+text &quot;&quot; (803, 269) contains &quot;/home/node/Inbox&quot;
+button &quot;Jump to&quot; (960, 270)
+button &quot;Places&quot; (545, 298)
+table cell &quot;Home Folder&quot; (556, 321)
+table cell &quot;Desktop&quot; (556, 341)
+status bar &quot;&quot;invoice-march-1.txt&quot; (0 bytes) Plain text document&quot; (732, 586)
+
+Window &quot;Select Folder&quot; (active)
+file chooser &quot;File Chooser Widget&quot; (733, 415)
+label &quot;Recent&quot; (384, 136)
+label &quot;Home&quot; (384, 165)
+label &quot;Desktop&quot; (384, 194)
+icon &quot;Add&quot; (335, 230)
+label &quot;Other Locations&quot; (384, 230)
+text &quot;&quot; (793, 137) contains &quot;/me/node/Inbox/Invoices&quot; focused
+table &quot;Files&quot; (793, 433)
+table column header &quot;Name&quot; (707, 164)
+table column header &quot;Size&quot; (1002, 164)
+table column header &quot;Type&quot; (1052, 164)
+table column header &quot;Modified&quot; (1114, 164)
+table cell &quot;Desktop&quot; (719, 183)
+table cell &quot;Mon&quot; (1116, 183)
+table cell &quot;Inbox&quot; (719, 200)
+table cell &quot;01:42&quot; (1116, 200)
+button &quot;Cancel&quot; (1045, 728)
+button &quot;OK&quot; (1113, 728)</pre>
+<p class="thinking">The path lost its first few characters, &quot;/ho&quot;, because those keystrokes went to the location bar instead of the page. So the URL came through as &quot;/me/node...&quot; and I need to fix that.
+
+</p>
+<p class="call"><code>key “ctrl+a”</code></p>
+<p class="call"><code>type “/home/node/Inbox/Invoices”</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-10.png" alt="Screenshot" loading="lazy">
+<p class="call"><code>left_click 1112, 727</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-11.png" alt="Screenshot" loading="lazy">
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-12.png" alt="Screenshot" loading="lazy">
+<p class="thinking">The first march marker has been moved, so I'm turning to march-2, which is now sitting at (900, 329).
+
+</p>
+<p class="call"><code>left_click 900, 329</code></p>
+<p class="call"><code>left_click 533, 243</code></p>
+<p class="call"><code>left_click 565, 455</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-13.png" alt="Screenshot" loading="lazy">
+<p class="call"><code>get_screenshot</code></p>
+<p class="call"><code>get_elements</code></p>
+<img src="screenshot-14.png" alt="Screenshot" loading="lazy">
+<pre>Window &quot;Inbox&quot;
+menu &quot;File&quot; (503, 244)
+menu &quot;Edit&quot; (533, 244)
+menu &quot;View&quot; (567, 244)
+menu &quot;Bookmarks&quot; (620, 244)
+menu &quot;Go&quot; (667, 244)
+menu &quot;Tools&quot; (699, 244)
+menu &quot;Help&quot; (735, 244)
+button &quot;New Tab&quot; (505, 270)
+button &quot;Previous Folder&quot; (533, 270) disabled
+toggle button &quot;&quot; (562, 270) not checked
+button &quot;Next Folder&quot; (590, 270) disabled
+button &quot;Parent Folder&quot; (618, 270)
+button &quot;Home Folder&quot; (646, 270)
+text &quot;&quot; (803, 269) contains &quot;/home/node/Inbox&quot;
+button &quot;Jump to&quot; (960, 270)
+button &quot;Places&quot; (545, 298)
+table cell &quot;Home Folder&quot; (556, 321)
+table cell &quot;Desktop&quot; (556, 341)
+status bar &quot;&quot;invoice-march-2.txt&quot; (0 bytes) Plain text document&quot; (732, 586)
+
+Window &quot;Select Folder&quot; (active)
+file chooser &quot;File Chooser Widget&quot; (733, 415)
+label &quot;Recent&quot; (384, 136)
+label &quot;Home&quot; (384, 165)
+label &quot;Desktop&quot; (384, 194)
+icon &quot;Add&quot; (335, 230)
+label &quot;Other Locations&quot; (384, 230)
+table &quot;Files&quot; (793, 415) focused
+table column header &quot;Name&quot; (579, 128)
+table column header &quot;Location&quot; (870, 128)
+table column header &quot;Size&quot; (1034, 128)
+table column header &quot;Type&quot; (1070, 128)
+table column header &quot;Accessed&quot; (1119, 128)
+table cell &quot;Inbox&quot; (591, 147)
+table cell &quot;Home&quot; (870, 147)
+table cell &quot;01:42&quot; (1121, 147)
+button &quot;Cancel&quot; (1045, 728)
+button &quot;OK&quot; (1113, 728) disabled</pre>
+<p class="thinking">I'm noting that the slash command needs to be typed first, followed by a pause, since the opening characters can get dropped if typed too quickly. The full path should go in one go, and if I need to clear the field, I can type &quot;/&quot; alone, select everything with ctrl+a, and then type again.
+
+</p>
+<p class="call"><code>type “/”</code></p>
+<p class="call"><code>key “ctrl+a”</code></p>
+<p class="call"><code>type “/home/node/Inbox/Invoices/”</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-15.png" alt="Screenshot" loading="lazy">
+<p class="call"><code>left_click 1112, 727</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<p class="call"><code>double_click 648, 320</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-16.png" alt="Screenshot" loading="lazy">
+<img src="screenshot-17.png" alt="Screenshot" loading="lazy">
+<p class="thinking">I need to check inside Invoices to confirm.
+
+</p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-18.png" alt="Screenshot" loading="lazy">
+<p class="thinking">I'm noting that the May 1 file got dragged onto the March 1 folder by accident, but it's still sitting in Inbox so nothing changed. I also cancelled the dialog that opened, and May 1 is still where it was. The task only asks for the folder to be open, so going back up to Inbox isn't necessary.
+
+</p>
+<p class="assistant">Done. `invoice-march-1.txt` and `invoice-march-2.txt` are now in the Invoices folder, and I opened the folder to confirm both are there.
+
+Everything else is still in Inbox: `agenda-march.txt`, `invoice-february-1.txt`, `invoice-may-1.txt`, `photo-march.txt` and `receipt-march.txt`. I went by file names to decide which were March invoices and didn't check their contents.
+
+My first attempts at dragging went wrong. One dragged `invoice-may-1.txt` onto `invoice-march-1.txt`, and another click opened an &quot;open with&quot; box, which I cancelled. Neither moved anything, so I used **Edit → Move to…** instead. The file window is now showing the Invoices folder.</p>
+</body></html>

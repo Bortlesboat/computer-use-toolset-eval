@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>per-action, Opus 5.6, move files, try 1</title><link rel="stylesheet" href="../../../style.css"></head>
+<body>
+<p><a href="../../../index.html">All runs</a></p>
+<h1>per-action, Opus 5.6, move files, try 1</h1>
+<p><b class="pass">Passed</b> · 12 calls · 15 s · $0.100</p>
+<blockquote>The Inbox folder is open. Move the two March invoices into the Invoices folder and leave everything else where it is.</blockquote>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-01.png" alt="Screenshot" loading="lazy">
+<p class="thinking">I'm weighing drag against cut and paste for moving files. Cut and paste is safer, so I'm considering doing one file at a time through a select, cut, and paste into the destination folder. Dragging in pcmanfm should work since both locations are on the same filesystem, so I'll try that.
+
+</p>
+<p class="call"><code>mouse_move 900, 316</code></p>
+<p class="call"><code>left_click_drag 648, 318</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-02.png" alt="Screenshot" loading="lazy">
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-03.png" alt="Screenshot" loading="lazy">
+<p class="assistant">The first one moved. invoice-march-2 is now in the same spot.</p>
+<p class="call"><code>mouse_move 900, 316</code></p>
+<p class="call"><code>left_click_drag 648, 318</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-04.png" alt="Screenshot" loading="lazy">
+<img src="screenshot-05.png" alt="Screenshot" loading="lazy">
+<p class="assistant">Both have left Inbox. I'll check that they arrived in the Invoices folder.</p>
+<p class="call"><code>double_click 648, 318</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-06.png" alt="Screenshot" loading="lazy">
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-07.png" alt="Screenshot" loading="lazy">
+<p class="assistant">Done. `invoice-march-1.txt` and `invoice-march-2.txt` are now in the Invoices folder, and I opened it to confirm they arrived.
+
+Everything else is still in Inbox: the February and May invoices, and the March agenda, photo and receipt. The file window is currently showing the Invoices folder rather than Inbox.</p>
+</body></html>

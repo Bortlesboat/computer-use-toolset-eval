@@ -1,0 +1,377 @@
+[
+	{
+		"role": "user",
+		"content": "The browser is open on a sign-up form for a workshop. Fill it in and send it. Name: Robin Ellery. Email: robin.ellery@example.com. Workshop: Gear tuning. Experience: Some. They want to say \"I will bring a tandem.\" and need to borrow tools. They don't want the newsletter."
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "tool_use",
+				"id": "toolu_014vHe3xYv7hHWuygZo2h4Zq",
+				"name": "computer",
+				"input": {
+					"action": "get_screenshot"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_014vHe3xYv7hHWuygZo2h4Zq",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-01.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "tool_use",
+				"id": "toolu_01Tei37VBTCbC7RRPSWeREbK",
+				"name": "computer",
+				"input": {
+					"action": "left_click",
+					"coordinate": [
+						571,
+						230
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01MQsw35pvECi3FuaBgfLsvc",
+				"name": "computer",
+				"input": {
+					"action": "type",
+					"text": "Robin Ellery\trobin.ellery@example.com\tGear tuning"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_017AVPxWpm6XewViPqKSkBUm",
+				"name": "computer",
+				"input": {
+					"action": "left_click",
+					"coordinate": [
+						413,
+						456
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01KncxvoPEj9iYdjAoRBsc4U",
+				"name": "computer",
+				"input": {
+					"action": "left_click",
+					"coordinate": [
+						571,
+						569
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01TXFa1odore9C2LGMeLUdk3",
+				"name": "computer",
+				"input": {
+					"action": "type",
+					"text": "I will bring a tandem."
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01WuYzhv19UXTziHWvHPx2dw",
+				"name": "computer",
+				"input": {
+					"action": "left_click",
+					"coordinate": [
+						412,
+						623
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_014K4LLN27qgBwXZfHijKqrg",
+				"name": "computer",
+				"input": {
+					"action": "left_click",
+					"coordinate": [
+						412,
+						645
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01KSDQRbxPcAXgqrmZUEBBXp",
+				"name": "computer",
+				"input": {
+					"action": "get_screenshot"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01Tei37VBTCbC7RRPSWeREbK",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01MQsw35pvECi3FuaBgfLsvc",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_017AVPxWpm6XewViPqKSkBUm",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01KncxvoPEj9iYdjAoRBsc4U",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01TXFa1odore9C2LGMeLUdk3",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01WuYzhv19UXTziHWvHPx2dw",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_014K4LLN27qgBwXZfHijKqrg",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01KSDQRbxPcAXgqrmZUEBBXp",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-02.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "thinking",
+				"thinking": "Everything checks out, and the newsletter box is still unchecked, though the crosshair is over it. Next I'll click Sign up.\n\n"
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01XEM5e3LYeg2JLKMa61GR7K",
+				"name": "computer",
+				"input": {
+					"action": "left_click",
+					"coordinate": [
+						450,
+						697
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_019NoSoFZUmksCmKo3xa7uwn",
+				"name": "computer",
+				"input": {
+					"action": "get_screenshot"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01XEM5e3LYeg2JLKMa61GR7K",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_019NoSoFZUmksCmKo3xa7uwn",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-03.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "tool_use",
+				"id": "toolu_01P8Pskqu2g87WcNGDAaK7qf",
+				"name": "computer",
+				"input": {
+					"action": "get_screenshot"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01P8Pskqu2g87WcNGDAaK7qf",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-04.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "text",
+				"text": "I filled in the form and sent it. The site confirmed: \"You are signed up. See you on Saturday.\"\n\nThese were the entries when I submitted:\n- **Name:** Robin Ellery\n- **Email:** robin.ellery@example.com\n- **Workshop:** Gear tuning\n- **Experience:** Some\n- **Note:** \"I will bring a tandem.\"\n- **Borrow tools:** checked\n- **Newsletter:** unchecked (it was checked by default)"
+			}
+		]
+	}
+]

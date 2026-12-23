@@ -1,0 +1,152 @@
+{
+	"shape": "current",
+	"model": "claude-opus-5-6",
+	"task": "fill-form",
+	"attempt": 1,
+	"pass": true,
+	"saw": "[{\"name\":\"Robin Ellery\",\"email\":\"robin.ellery@example.com\",\"workshop\":\"Gear tuning\",\"experience\":\"Some\",\"notes\":\"I will bring a tandem.\",\"tools\":\"yes\"}]",
+	"stop": "end_turn",
+	"turns": 6,
+	"calls": [
+		{
+			"turn": 1,
+			"name": "computer",
+			"input": {
+				"action": "get_screenshot"
+			}
+		},
+		{
+			"turn": 2,
+			"name": "computer",
+			"input": {
+				"action": "left_click",
+				"coordinate": [
+					571,
+					231
+				]
+			}
+		},
+		{
+			"turn": 2,
+			"name": "computer",
+			"input": {
+				"action": "type",
+				"text": "Robin Ellery\trobin.ellery@example.com\tGear"
+			}
+		},
+		{
+			"turn": 2,
+			"name": "computer",
+			"input": {
+				"action": "left_click",
+				"coordinate": [
+					413,
+					457
+				]
+			}
+		},
+		{
+			"turn": 2,
+			"name": "computer",
+			"input": {
+				"action": "left_click",
+				"coordinate": [
+					571,
+					569
+				]
+			}
+		},
+		{
+			"turn": 2,
+			"name": "computer",
+			"input": {
+				"action": "type",
+				"text": "I will bring a tandem."
+			}
+		},
+		{
+			"turn": 2,
+			"name": "computer",
+			"input": {
+				"action": "left_click",
+				"coordinate": [
+					412,
+					624
+				]
+			}
+		},
+		{
+			"turn": 2,
+			"name": "computer",
+			"input": {
+				"action": "left_click",
+				"coordinate": [
+					412,
+					646
+				]
+			}
+		},
+		{
+			"turn": 2,
+			"name": "computer",
+			"input": {
+				"action": "get_screenshot"
+			}
+		},
+		{
+			"turn": 3,
+			"name": "computer",
+			"input": {
+				"action": "mouse_move",
+				"coordinate": [
+					1000,
+					500
+				]
+			}
+		},
+		{
+			"turn": 3,
+			"name": "computer",
+			"input": {
+				"action": "get_screenshot"
+			}
+		},
+		{
+			"turn": 4,
+			"name": "computer",
+			"input": {
+				"action": "left_click",
+				"coordinate": [
+					451,
+					698
+				]
+			}
+		},
+		{
+			"turn": 4,
+			"name": "computer",
+			"input": {
+				"action": "get_screenshot"
+			}
+		},
+		{
+			"turn": 5,
+			"name": "computer",
+			"input": {
+				"action": "get_screenshot"
+			}
+		}
+	],
+	"modelSeconds": 15.308581599999997,
+	"toolSeconds": 4.574923000000015,
+	"tokens": {
+		"input": 14,
+		"cacheWrite": 11273,
+		"cacheRead": 28583,
+		"output": 1075
+	},
+	"cost": 0.08363759999999999,
+	"effort": "medium",
+	"commit": "98fdc6b",
+	"finished": "2026-12-23T01:17:58.016Z"
+}

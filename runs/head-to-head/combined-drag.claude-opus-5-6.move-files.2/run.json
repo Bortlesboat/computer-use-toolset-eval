@@ -1,0 +1,82 @@
+{
+	"shape": "combined-drag",
+	"model": "claude-opus-5-6",
+	"task": "move-files",
+	"attempt": 2,
+	"pass": true,
+	"saw": "./Invoices/invoice-march-1.txt ./Invoices/invoice-march-2.txt ./agenda-march.txt ./invoice-february-1.txt ./invoice-may-1.txt ./photo-march.txt ./receipt-march.txt",
+	"stop": "end_turn",
+	"turns": 5,
+	"calls": [
+		{
+			"turn": 1,
+			"name": "get_screenshot",
+			"input": {}
+		},
+		{
+			"turn": 2,
+			"name": "left_click_drag",
+			"input": {
+				"start_coordinate": [
+					899,
+					317
+				],
+				"coordinate": [
+					648,
+					317
+				]
+			}
+		},
+		{
+			"turn": 2,
+			"name": "get_screenshot",
+			"input": {}
+		},
+		{
+			"turn": 3,
+			"name": "left_click_drag",
+			"input": {
+				"start_coordinate": [
+					899,
+					317
+				],
+				"coordinate": [
+					648,
+					317
+				]
+			}
+		},
+		{
+			"turn": 3,
+			"name": "get_screenshot",
+			"input": {}
+		},
+		{
+			"turn": 4,
+			"name": "double_click",
+			"input": {
+				"coordinate": [
+					648,
+					317
+				]
+			}
+		},
+		{
+			"turn": 4,
+			"name": "get_screenshot",
+			"input": {}
+		}
+	],
+	"modelSeconds": 8.199467200000043,
+	"toolSeconds": 10.655354099999997,
+	"tokens": {
+		"input": 12,
+		"cacheWrite": 9897,
+		"cacheRead": 21665,
+		"output": 495
+	},
+	"cost": 0.06376599999999999,
+	"effort": "medium",
+	"commit": "0eb2061",
+	"finished": "2026-12-23T02:38:16.792Z"
+}

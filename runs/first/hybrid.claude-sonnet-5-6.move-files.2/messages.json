@@ -1,0 +1,554 @@
+[
+	{
+		"role": "user",
+		"content": "The Inbox folder is open. Move the two March invoices into the Invoices folder and leave everything else where it is."
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "tool_use",
+				"id": "toolu_011LjyuddFumWc7N4Cz4kM5Y",
+				"name": "get_screenshot",
+				"input": {},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_011LjyuddFumWc7N4Cz4kM5Y",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-01.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "thinking",
+				"thinking": "I'm going to drag the files one at a time, since ctrl-click isn't an option here, and the file names don't show the year anyway, so I'll just move on.\n\n"
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01JxyZPeiVtKyX4i2VXs2K4S",
+				"name": "input",
+				"input": {
+					"action": "left_click_drag",
+					"coordinate": [
+						900,
+						328
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_012zZC8xuoW6NUWornPnKLut",
+				"name": "get_screenshot",
+				"input": {},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01JxyZPeiVtKyX4i2VXs2K4S",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_012zZC8xuoW6NUWornPnKLut",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-02.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "thinking",
+				"thinking": "The drag started from the may-1 cursor position and ended at march-1, though nothing seems to have moved since it dropped onto a file. So the drag effectively begins from where the cursor is now. I'll move to march-1 first, then drag over to Invoices.\n\n"
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01WEhkVc7fuZRaSpvKV1hjDD",
+				"name": "input",
+				"input": {
+					"action": "mouse_move",
+					"coordinate": [
+						900,
+						328
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01R9ywF9B9K12t3gwLC1Pfat",
+				"name": "input",
+				"input": {
+					"action": "left_click_drag",
+					"coordinate": [
+						648,
+						320
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01Dic2VYf3prK1WRYHGpjvGK",
+				"name": "get_screenshot",
+				"input": {},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01WEhkVc7fuZRaSpvKV1hjDD",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01R9ywF9B9K12t3gwLC1Pfat",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01Dic2VYf3prK1WRYHGpjvGK",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-03.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "thinking",
+				"thinking": "I'm checking whether the task is still in progress, so I'll take another screenshot to see the current state.\n\n"
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01GZrsT8vEB254A2ThQsqQCg",
+				"name": "get_screenshot",
+				"input": {},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01GZrsT8vEB254A2ThQsqQCg",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-04.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "tool_use",
+				"id": "toolu_01MjfEE5cBFbGhayGUhfUL2K",
+				"name": "input",
+				"input": {
+					"action": "mouse_move",
+					"coordinate": [
+						900,
+						328
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01TcEgRqUEbmfoCLo6psbT6N",
+				"name": "input",
+				"input": {
+					"action": "left_click_drag",
+					"coordinate": [
+						648,
+						320
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01Gf6hcUwBRwmBf9cDND2Ami",
+				"name": "get_screenshot",
+				"input": {},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01MjfEE5cBFbGhayGUhfUL2K",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01TcEgRqUEbmfoCLo6psbT6N",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01Gf6hcUwBRwmBf9cDND2Ami",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-05.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "thinking",
+				"thinking": "I'll check the result by opening the Invoices folder.\n\n"
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_015VfoZpFt1YbNXLbA2zWboH",
+				"name": "input",
+				"input": {
+					"action": "double_click",
+					"coordinate": [
+						648,
+						320
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01STRKwRM3YFyoLDrA9MXLWA",
+				"name": "get_screenshot",
+				"input": {},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_015VfoZpFt1YbNXLbA2zWboH",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01STRKwRM3YFyoLDrA9MXLWA",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-06.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "thinking",
+				"thinking": "I'm waiting on the view to finish loading before I can work through this.\n\n"
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01D1w1Pr4sSoSL8uFUEQ2R12",
+				"name": "get_screenshot",
+				"input": {},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01D1w1Pr4sSoSL8uFUEQ2R12",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-07.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "thinking",
+				"thinking": "I'm heading back to the Inbox to check things over and restore them.\n\n"
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01QKSpSE3eJimaTGLrd8LAh8",
+				"name": "input",
+				"input": {
+					"action": "left_click",
+					"coordinate": [
+						533,
+						268
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01AnKpxuTgtHYQGiasvps7uD",
+				"name": "get_screenshot",
+				"input": {},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01QKSpSE3eJimaTGLrd8LAh8",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01AnKpxuTgtHYQGiasvps7uD",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-08.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "tool_use",
+				"id": "toolu_01EjuD7hoaHVkCriEQUBscuX",
+				"name": "get_screenshot",
+				"input": {},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01EjuD7hoaHVkCriEQUBscuX",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-09.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "text",
+				"text": "I moved `invoice-march-1.txt` and `invoice-march-2.txt` into the Invoices folder, and checked that both are there.\n\nEverything else is still in the Inbox: `agenda-march.txt`, `invoice-february-1.txt`, `invoice-may-1.txt`, `photo-march.txt` and `receipt-march.txt`. The file window is back on the Inbox."
+			}
+		]
+	}
+]

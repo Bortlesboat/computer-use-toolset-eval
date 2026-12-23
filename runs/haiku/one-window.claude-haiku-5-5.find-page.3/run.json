@@ -1,0 +1,186 @@
+{
+	"shape": "one-window",
+	"model": "claude-haiku-5-5",
+	"task": "find-page",
+	"attempt": 3,
+	"pass": true,
+	"saw": "/stores/oakdale/hours",
+	"stop": "end_turn",
+	"turns": 12,
+	"calls": [
+		{
+			"turn": 1,
+			"name": "list_windows",
+			"input": {}
+		},
+		{
+			"turn": 1,
+			"name": "computer",
+			"input": {
+				"action": "get_screenshot"
+			}
+		},
+		{
+			"turn": 2,
+			"name": "computer",
+			"input": {
+				"action": "left_click",
+				"coordinate": [
+					354,
+					100
+				]
+			}
+		},
+		{
+			"turn": 2,
+			"name": "computer",
+			"input": {
+				"action": "get_screenshot"
+			}
+		},
+		{
+			"turn": 3,
+			"name": "computer",
+			"input": {
+				"action": "get_screenshot"
+			}
+		},
+		{
+			"turn": 4,
+			"name": "computer",
+			"input": {
+				"action": "scroll",
+				"coordinate": [
+					732,
+					500
+				],
+				"text": "down:500"
+			}
+		},
+		{
+			"turn": 4,
+			"name": "computer",
+			"input": {
+				"action": "get_screenshot"
+			}
+		},
+		{
+			"turn": 5,
+			"name": "computer",
+			"input": {
+				"action": "scroll",
+				"coordinate": [
+					732,
+					500
+				],
+				"text": "down:1000"
+			}
+		},
+		{
+			"turn": 5,
+			"name": "computer",
+			"input": {
+				"action": "get_screenshot"
+			}
+		},
+		{
+			"turn": 6,
+			"name": "computer",
+			"input": {
+				"action": "scroll",
+				"coordinate": [
+					732,
+					500
+				],
+				"text": "down:1000"
+			}
+		},
+		{
+			"turn": 6,
+			"name": "computer",
+			"input": {
+				"action": "get_screenshot"
+			}
+		},
+		{
+			"turn": 7,
+			"name": "computer",
+			"input": {
+				"action": "left_click",
+				"coordinate": [
+					446,
+					508
+				]
+			}
+		},
+		{
+			"turn": 7,
+			"name": "computer",
+			"input": {
+				"action": "get_screenshot"
+			}
+		},
+		{
+			"turn": 8,
+			"name": "computer",
+			"input": {
+				"action": "get_screenshot"
+			}
+		},
+		{
+			"turn": 9,
+			"name": "computer",
+			"input": {
+				"action": "left_click",
+				"coordinate": [
+					446,
+					89
+				]
+			}
+		},
+		{
+			"turn": 9,
+			"name": "computer",
+			"input": {
+				"action": "get_screenshot"
+			}
+		},
+		{
+			"turn": 10,
+			"name": "computer",
+			"input": {
+				"action": "left_click",
+				"coordinate": [
+					560,
+					210
+				]
+			}
+		},
+		{
+			"turn": 10,
+			"name": "computer",
+			"input": {
+				"action": "get_screenshot"
+			}
+		},
+		{
+			"turn": 11,
+			"name": "computer",
+			"input": {
+				"action": "get_screenshot"
+			}
+		}
+	],
+	"modelSeconds": 11.951895299999975,
+	"toolSeconds": 16.52986389999994,
+	"tokens": {
+		"input": 26,
+		"cacheWrite": 21798,
+		"cacheRead": 121056,
+		"output": 1541
+	},
+	"cost": 0.00470841,
+	"effort": "medium",
+	"commit": "0eb2061",
+	"finished": "2026-12-23T02:11:59.216Z"
+}

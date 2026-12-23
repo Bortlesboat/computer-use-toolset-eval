@@ -1,0 +1,687 @@
+[
+	{
+		"role": "user",
+		"content": "The browser is open on a sign-up form for a workshop. Fill it in and send it. Name: Robin Ellery. Email: robin.ellery@example.com. Workshop: Gear tuning. Experience: Some. They want to say \"I will bring a tandem.\" and need to borrow tools. They don't want the newsletter."
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "tool_use",
+				"id": "toolu_01LYA2GmUxBgcBvcBffgC2vg",
+				"name": "get_screenshot",
+				"input": {},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01LYA2GmUxBgcBvcBffgC2vg",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-01.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "tool_use",
+				"id": "toolu_01Cv66annuPDQinuB6xQvEaX",
+				"name": "left_click",
+				"input": {
+					"coordinate": [
+						571,
+						230
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01MV5QXEuY8z4oYkH8NdCUh1",
+				"name": "type",
+				"input": {
+					"text": "Robin Ellery"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_011By1tzn3UXAoMo4JTXnADK",
+				"name": "left_click",
+				"input": {
+					"coordinate": [
+						571,
+						298
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01HbySUBxKMmvVSGA4hXQpX7",
+				"name": "type",
+				"input": {
+					"text": "robin.ellery@example.com"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01JUDYMQMviNPS6937JVBqnm",
+				"name": "left_click",
+				"input": {
+					"coordinate": [
+						563,
+						367
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01GvRDMnuHrG3qrPg7uWBXZ7",
+				"name": "get_screenshot",
+				"input": {},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01Cv66annuPDQinuB6xQvEaX",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01MV5QXEuY8z4oYkH8NdCUh1",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_011By1tzn3UXAoMo4JTXnADK",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01HbySUBxKMmvVSGA4hXQpX7",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01JUDYMQMviNPS6937JVBqnm",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01GvRDMnuHrG3qrPg7uWBXZ7",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-02.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "text",
+				"text": "The dropdown didn't open visibly. Let me click it again."
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01NjGxZoZznVtVypKu1bGuf2",
+				"name": "left_click",
+				"input": {
+					"coordinate": [
+						563,
+						367
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01Nuj3X8ewFKXuzSDCiDQVzN",
+				"name": "get_screenshot",
+				"input": {},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01NjGxZoZznVtVypKu1bGuf2",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01Nuj3X8ewFKXuzSDCiDQVzN",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-03.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "thinking",
+				"thinking": "I'm picking \"Gear tuning\" and \"Some radio\" for the form, then filling the textarea with the tandem note. I'm also checking the borrow tools box and unchecking the newsletter.\n\n"
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01RoQwhqPaYkfZ9VGtKEzFon",
+				"name": "left_click",
+				"input": {
+					"coordinate": [
+						452,
+						464
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01C9FVrXkDpGCjwN851RiK14",
+				"name": "left_click",
+				"input": {
+					"coordinate": [
+						413,
+						456
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_011R2RXw1zyMsC9UqNqEkfpy",
+				"name": "left_click",
+				"input": {
+					"coordinate": [
+						571,
+						568
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01W9KP3sXfwJsry64WWBf3qE",
+				"name": "type",
+				"input": {
+					"text": "I will bring a tandem."
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_019ds58qeFApzq4y1eSerfDq",
+				"name": "left_click",
+				"input": {
+					"coordinate": [
+						412,
+						623
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_018W1y3boUfTyFF496N6ne4u",
+				"name": "left_click",
+				"input": {
+					"coordinate": [
+						412,
+						645
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_019Rwv77hYUoYZVvYKaWHxaq",
+				"name": "get_screenshot",
+				"input": {},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01RoQwhqPaYkfZ9VGtKEzFon",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01C9FVrXkDpGCjwN851RiK14",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_011R2RXw1zyMsC9UqNqEkfpy",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01W9KP3sXfwJsry64WWBf3qE",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_019ds58qeFApzq4y1eSerfDq",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_018W1y3boUfTyFF496N6ne4u",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_019Rwv77hYUoYZVvYKaWHxaq",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-04.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "thinking",
+				"thinking": "The workshop reset to \"Choose one,\" so the dropdown selection didn't stick. I'll try the keyboard instead, tabbing from the email field to the select and using the Down keys.\n\nTyping \"Gear\" on the closed select should pick it in Firefox, so I'll try that.\n\n"
+			},
+			{
+				"type": "text",
+				"text": "The workshop didn't stick (it still says \"Choose one\"). I'll set it with the keyboard instead."
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01JRAmDAuYWduMihbWopXy82",
+				"name": "left_click",
+				"input": {
+					"coordinate": [
+						571,
+						298
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01AywNPeigzGVnNqvm5dcn37",
+				"name": "key",
+				"input": {
+					"text": "Tab"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01LirEPNAPdcmeDz4gBu2xWs",
+				"name": "type",
+				"input": {
+					"text": "Gear"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01BgX3J55ZkWvhJSUm9sd1Pa",
+				"name": "get_screenshot",
+				"input": {},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01JRAmDAuYWduMihbWopXy82",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01AywNPeigzGVnNqvm5dcn37",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01LirEPNAPdcmeDz4gBu2xWs",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01BgX3J55ZkWvhJSUm9sd1Pa",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-05.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "text",
+				"text": "All fields are set now. Submitting."
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01NpWaswra4pmdEGmzCVDz4k",
+				"name": "left_click",
+				"input": {
+					"coordinate": [
+						450,
+						697
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01K4SWD8oBRamNQwnbkpeH6t",
+				"name": "get_screenshot",
+				"input": {},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01NpWaswra4pmdEGmzCVDz4k",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01K4SWD8oBRamNQwnbkpeH6t",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-06.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "thinking",
+				"thinking": "The page looks the same as before, so the submission may still be processing or may have failed without any message. I'll wait a moment and then take a screenshot to check.\n\n"
+			},
+			{
+				"type": "text",
+				"text": "The page looks unchanged after clicking Sign up, so I'll wait a moment and check again."
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01Jqc3KHKiK47vxYkcGX5xCZ",
+				"name": "get_screenshot",
+				"input": {},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01Jqc3KHKiK47vxYkcGX5xCZ",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-07.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "text",
+				"text": "The workshop sign-up for Robin Ellery is submitted, and the page now reads \"Thank you. You are signed up. See you on Saturday.\"\n\nThe form went in with:\n- **Name:** Robin Ellery\n- **Email:** robin.ellery@example.com\n- **Workshop:** Gear tuning\n- **Experience:** Some\n- **Note:** \"I will bring a tandem.\"\n- **Borrow tools:** checked\n- **Newsletter:** unchecked"
+			}
+		]
+	}
+]

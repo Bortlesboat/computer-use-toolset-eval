@@ -1,0 +1,279 @@
+{
+	"shape": "no-crosshair",
+	"model": "claude-sonnet-5-6",
+	"task": "move-files",
+	"attempt": 1,
+	"pass": true,
+	"saw": "./Invoices/invoice-march-1.txt ./Invoices/invoice-march-2.txt ./agenda-march.txt ./invoice-february-1.txt ./invoice-may-1.txt ./photo-march.txt ./receipt-march.txt",
+	"stop": "end_turn",
+	"turns": 14,
+	"calls": [
+		{
+			"turn": 1,
+			"name": "computer",
+			"input": {
+				"action": "get_screenshot"
+			}
+		},
+		{
+			"turn": 2,
+			"name": "computer",
+			"input": {
+				"action": "left_click",
+				"coordinate": [
+					900,
+					330
+				]
+			}
+		},
+		{
+			"turn": 2,
+			"name": "computer",
+			"input": {
+				"action": "left_click_drag",
+				"coordinate": [
+					648,
+					320
+				]
+			}
+		},
+		{
+			"turn": 2,
+			"name": "computer",
+			"input": {
+				"action": "get_screenshot"
+			}
+		},
+		{
+			"turn": 3,
+			"name": "computer",
+			"input": {
+				"action": "left_click",
+				"coordinate": [
+					796,
+					581
+				]
+			}
+		},
+		{
+			"turn": 3,
+			"name": "computer",
+			"input": {
+				"action": "get_screenshot"
+			}
+		},
+		{
+			"turn": 4,
+			"name": "computer",
+			"input": {
+				"action": "key",
+				"text": "Escape"
+			}
+		},
+		{
+			"turn": 4,
+			"name": "computer",
+			"input": {
+				"action": "get_screenshot"
+			}
+		},
+		{
+			"turn": 5,
+			"name": "computer",
+			"input": {
+				"action": "mouse_move",
+				"coordinate": [
+					900,
+					320
+				]
+			}
+		},
+		{
+			"turn": 5,
+			"name": "computer",
+			"input": {
+				"action": "left_click_drag",
+				"coordinate": [
+					648,
+					320
+				]
+			}
+		},
+		{
+			"turn": 5,
+			"name": "computer",
+			"input": {
+				"action": "get_screenshot"
+			}
+		},
+		{
+			"turn": 6,
+			"name": "computer",
+			"input": {
+				"action": "key",
+				"text": "ctrl+x"
+			}
+		},
+		{
+			"turn": 6,
+			"name": "computer",
+			"input": {
+				"action": "double_click",
+				"coordinate": [
+					648,
+					320
+				]
+			}
+		},
+		{
+			"turn": 6,
+			"name": "computer",
+			"input": {
+				"action": "key",
+				"text": "ctrl+v"
+			}
+		},
+		{
+			"turn": 6,
+			"name": "computer",
+			"input": {
+				"action": "get_screenshot"
+			}
+		},
+		{
+			"turn": 7,
+			"name": "computer",
+			"input": {
+				"action": "get_screenshot"
+			}
+		},
+		{
+			"turn": 8,
+			"name": "computer",
+			"input": {
+				"action": "left_click",
+				"coordinate": [
+					616,
+					268
+				]
+			}
+		},
+		{
+			"turn": 8,
+			"name": "computer",
+			"input": {
+				"action": "get_screenshot"
+			}
+		},
+		{
+			"turn": 9,
+			"name": "computer",
+			"input": {
+				"action": "get_screenshot"
+			}
+		},
+		{
+			"turn": 10,
+			"name": "computer",
+			"input": {
+				"action": "left_click",
+				"coordinate": [
+					900,
+					330
+				]
+			}
+		},
+		{
+			"turn": 10,
+			"name": "computer",
+			"input": {
+				"action": "key",
+				"text": "ctrl+x"
+			}
+		},
+		{
+			"turn": 10,
+			"name": "computer",
+			"input": {
+				"action": "double_click",
+				"coordinate": [
+					648,
+					325
+				]
+			}
+		},
+		{
+			"turn": 10,
+			"name": "computer",
+			"input": {
+				"action": "get_screenshot"
+			}
+		},
+		{
+			"turn": 11,
+			"name": "computer",
+			"input": {
+				"action": "get_screenshot"
+			}
+		},
+		{
+			"turn": 12,
+			"name": "computer",
+			"input": {
+				"action": "key",
+				"text": "ctrl+v"
+			}
+		},
+		{
+			"turn": 12,
+			"name": "computer",
+			"input": {
+				"action": "get_screenshot"
+			}
+		},
+		{
+			"turn": 12,
+			"name": "computer",
+			"input": {
+				"action": "get_screenshot"
+			}
+		},
+		{
+			"turn": 13,
+			"name": "computer",
+			"input": {
+				"action": "left_click",
+				"coordinate": [
+					616,
+					268
+				]
+			}
+		},
+		{
+			"turn": 13,
+			"name": "computer",
+			"input": {
+				"action": "get_screenshot"
+			}
+		},
+		{
+			"turn": 13,
+			"name": "computer",
+			"input": {
+				"action": "get_screenshot"
+			}
+		}
+	],
+	"modelSeconds": 22.009689000000076,
+	"toolSeconds": 8.879392100000171,
+	"tokens": {
+		"input": 30,
+		"cacheWrite": 25694,
+		"cacheRead": 170287,
+		"output": 2367
+	},
+	"cost": 0.1049937,
+	"effort": "medium",
+	"commit": "98fdc6b",
+	"finished": "2026-12-23T01:23:41.028Z"
+}

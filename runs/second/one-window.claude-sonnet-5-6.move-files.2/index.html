@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>one-window, Sonnet 5.6, move files, try 2</title><link rel="stylesheet" href="../../../style.css"></head>
+<body>
+<p><a href="../../../index.html">All runs</a></p>
+<h1>one-window, Sonnet 5.6, move files, try 2</h1>
+<p><b class="pass">Passed</b> · 17 calls · 23 s · $0.057</p>
+<blockquote>The Inbox folder is open. Move the two March invoices into the Invoices folder and leave everything else where it is.</blockquote>
+<p class="call"><code>get_screenshot</code></p>
+<p class="call"><code>list_windows</code></p>
+<img src="screenshot-01.png" alt="Screenshot" loading="lazy">
+<pre>4194338 &quot;Inbox&quot; 489x384 active</pre>
+<p class="thinking">I'm going to skip the ctrl-click and just drag march-1 into the Invoices folder on its own, since the filenames already make it clear these are March invoices.
+
+</p>
+<p class="call"><code>left_click_drag 900, 330</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-02.png" alt="Screenshot" loading="lazy">
+<p class="thinking">The drag went from the cursor at (732,411) onto march-1, which is a file, so it probably did nothing. Since left_click_drag starts from wherever the cursor already is, I need to move to the source file first.
+
+</p>
+<p class="call"><code>left_click 800, 510</code></p>
+<p class="call"><code>mouse_move 900, 315</code></p>
+<p class="call"><code>left_click_drag 648, 315</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-03.png" alt="Screenshot" loading="lazy">
+<p class="thinking">The page might still be loading, so I'll take another screenshot to see if the content has appeared.
+
+</p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-04.png" alt="Screenshot" loading="lazy">
+<p class="thinking">The march-2 marker is now at position (900,315).
+
+</p>
+<p class="call"><code>mouse_move 900, 315</code></p>
+<p class="call"><code>left_click_drag 648, 315</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<p class="call"><code>double_click 648, 315</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-05.png" alt="Screenshot" loading="lazy">
+<img src="screenshot-06.png" alt="Screenshot" loading="lazy">
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-07.png" alt="Screenshot" loading="lazy">
+<p class="thinking">I've confirmed it works. Next I'll go back to the Inbox so the view is left the way I found it, using Alt+Up or the back link. That step is optional, but I'll do it anyway.
+
+</p>
+<p class="call"><code>left_click 533, 268</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-08.png" alt="Screenshot" loading="lazy">
+<p class="assistant">I moved `invoice-march-1.txt` and `invoice-march-2.txt` into the Invoices folder, and checked that both are there.
+
+Everything else is still in the Inbox, including the February and May invoices and the other March files (agenda, photo and receipt). The window is showing the Inbox again.</p>
+</body></html>

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>waits, Haiku 5.5, change a setting, try 1</title><link rel="stylesheet" href="../../../style.css"></head>
+<body>
+<p><a href="../../../index.html">All runs</a></p>
+<h1>waits, Haiku 5.5, change a setting, try 1</h1>
+<p><b class="pass">Passed</b> · 17 calls · 18 s · $0.003</p>
+<blockquote>In the text editor, turn on line numbers and set the tab width to 3.</blockquote>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-01.png" alt="Screenshot" loading="lazy">
+<p class="assistant">Mousepad is open. Line numbers and tab width are likely under the View and Document menus, so I'll start with View.</p>
+<p class="call"><code>left_click 612, 243</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-02.png" alt="Screenshot" loading="lazy">
+<p class="call"><code>left_click 650, 301</code></p>
+<p class="call"><code>left_click 662, 243</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-03.png" alt="Screenshot" loading="lazy">
+<p class="assistant">Line numbers are now showing. Next I'll open the Tab Size submenu.</p>
+<p class="call"><code>left_click 700, 300</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-04.png" alt="Screenshot" loading="lazy">
+<p class="call"><code>left_click 878, 319</code></p>
+<p class="call"><code>left_click 612, 243</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-05.png" alt="Screenshot" loading="lazy">
+<p class="thinking">I've confirmed the line numbers and the tab width change, so the indentation is now narrower. Next I'll close the menu with Escape and maybe check the tab size under Document &gt; Tab Size.
+
+</p>
+<p class="call"><code>key “Escape”</code></p>
+<p class="call"><code>left_click 662, 243</code></p>
+<p class="call"><code>left_click 700, 300</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-06.png" alt="Screenshot" loading="lazy">
+<p class="call"><code>key “Escape”</code></p>
+<p class="call"><code>key “Escape”</code></p>
+<p class="assistant">Line numbers are now on and the tab width is set to 3 in Mousepad. I confirmed both in the menus: View › Line Numbers is checked, and Document › Tab Size shows 3 selected.</p>
+</body></html>

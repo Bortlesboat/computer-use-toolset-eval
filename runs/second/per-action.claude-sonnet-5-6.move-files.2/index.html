@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>per-action, Sonnet 5.6, move files, try 2</title><link rel="stylesheet" href="../../../style.css"></head>
+<body>
+<p><a href="../../../index.html">All runs</a></p>
+<h1>per-action, Sonnet 5.6, move files, try 2</h1>
+<p><b class="pass">Passed</b> · 11 calls · 13 s · $0.045</p>
+<blockquote>The Inbox folder is open. Move the two March invoices into the Invoices folder and leave everything else where it is.</blockquote>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-01.png" alt="Screenshot" loading="lazy">
+<p class="thinking">Ctrl-click doesn't seem to be an option here, so I'll drag each item one at a time. Dragging is the simplest route, starting from the current cursor position.
+
+</p>
+<p class="call"><code>mouse_move 900, 328</code></p>
+<p class="call"><code>left_click_drag 648, 321</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-02.png" alt="Screenshot" loading="lazy">
+<p class="thinking">The screenshot might still be changing, so I'll grab another one before going further.
+
+</p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-03.png" alt="Screenshot" loading="lazy">
+<p class="thinking">The march-2 figure has now reached 900,328.
+
+</p>
+<p class="call"><code>mouse_move 900, 328</code></p>
+<p class="call"><code>left_click_drag 648, 321</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-04.png" alt="Screenshot" loading="lazy">
+<p class="call"><code>double_click 648, 321</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-05.png" alt="Screenshot" loading="lazy">
+<p class="thinking">Still rendering...
+
+</p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-06.png" alt="Screenshot" loading="lazy">
+<p class="assistant">I moved `invoice-march-1.txt` and `invoice-march-2.txt` into the Invoices folder, and opened it to confirm both are there.
+
+I didn't move anything else, including the February and May invoices and the other March files (agenda, photo and receipt). The file window is now showing the Invoices folder.</p>
+</body></html>

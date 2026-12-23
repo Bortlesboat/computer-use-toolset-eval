@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>per-action, Sonnet 5.6, fill in a form, try 1</title><link rel="stylesheet" href="../../../style.css"></head>
+<body>
+<p><a href="../../../index.html">All runs</a></p>
+<h1>per-action, Sonnet 5.6, fill in a form, try 1</h1>
+<p><b class="pass">Passed</b> · 14 calls · 12 s · $0.042</p>
+<blockquote>The browser is open on a sign-up form for a workshop. Fill it in and send it. Name: Robin Ellery. Email: robin.ellery@example.com. Workshop: Gear tuning. Experience: Some. They want to say &quot;I will bring a tandem.&quot; and need to borrow tools. They don't want the newsletter.</blockquote>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-01.png" alt="Screenshot" loading="lazy">
+<p class="call"><code>left_click 570, 230</code></p>
+<p class="call"><code>type “Robin Ellery	robin.ellery@example.com	Gear tuning”</code></p>
+<p class="call"><code>left_click 413, 456</code></p>
+<p class="call"><code>left_click 570, 568</code></p>
+<p class="call"><code>type “I will bring a tandem.”</code></p>
+<p class="call"><code>left_click 412, 623</code></p>
+<p class="call"><code>left_click 412, 645</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-02.png" alt="Screenshot" loading="lazy">
+<p class="thinking">The newsletter checkbox is hidden under the crosshair, and since I clicked it earlier it should now be unchecked. I'll move the mouse to check that, or else just click &quot;Sign up&quot;, but I want to verify the state first.
+
+</p>
+<p class="call"><code>mouse_move 900, 700</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-03.png" alt="Screenshot" loading="lazy">
+<p class="call"><code>left_click 450, 698</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-04.png" alt="Screenshot" loading="lazy">
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-05.png" alt="Screenshot" loading="lazy">
+<p class="assistant">Done: I sent the sign-up, and the site confirmed it with &quot;You are signed up. See you on Saturday.&quot;
+
+This is what I submitted:
+- **Name:** Robin Ellery
+- **Email:** robin.ellery@example.com
+- **Workshop:** Gear tuning
+- **Experience:** Some
+- **Note:** &quot;I will bring a tandem.&quot;
+- **Borrow tools:** ticked
+- **Newsletter:** unticked (it was ticked by default)</p>
+</body></html>

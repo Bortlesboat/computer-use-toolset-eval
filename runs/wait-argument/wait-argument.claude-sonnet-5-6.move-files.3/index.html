@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>wait-argument, Sonnet 5.6, move files, try 3</title><link rel="stylesheet" href="../../../style.css"></head>
+<body>
+<p><a href="../../../index.html">All runs</a></p>
+<h1>wait-argument, Sonnet 5.6, move files, try 3</h1>
+<p><b class="pass">Passed</b> · 24 calls · 46 s · $0.079</p>
+<blockquote>The Inbox folder is open. Move the two March invoices into the Invoices folder and leave everything else where it is.</blockquote>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-01.png" alt="Screenshot" loading="lazy">
+<p class="thinking">The filenames already say march, so I'll go with them rather than opening each file to check. To select both, a plain click on march-1 and a ctrl+click on march-2 would work, but there's no modifier click available here. So I'll drag each file onto Invoices one at a time instead.
+
+</p>
+<p class="call"><code>left_click_drag 900, 328</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-02.png" alt="Screenshot" loading="lazy">
+<p class="thinking">The drag landed on a file at the March 1 spot, so nothing moved, which is fine. I'll confirm the earlier state is unchanged, then move the pointer back to March 1 and drag it over to Invoices.
+
+</p>
+<p class="call"><code>left_click 900, 328</code></p>
+<p class="call"><code>left_click_drag 648, 320</code></p>
+<p class="call"><code>get_screenshot wait_ms 1500</code></p>
+<img src="screenshot-03.png" alt="Screenshot" loading="lazy">
+<p class="thinking">The double click registered as two separate clicks, so I need to cancel that. For the drag, the cursor has to sit on the file first, so I'll move there and pause before dragging.
+
+</p>
+<p class="call"><code>left_click 796, 581</code></p>
+<p class="call"><code>mouse_move 900, 328 wait_ms 1000</code></p>
+<p class="call"><code>left_click_drag 648, 320</code></p>
+<p class="call"><code>get_screenshot wait_ms 1500</code></p>
+<img src="screenshot-04.png" alt="Screenshot" loading="lazy">
+<p class="thinking">I'm checking whether the drag actually worked, and if not, I'll fall back to cutting and pasting march-1 into Invoices, since that one is already selected. Selecting two files at once without ctrl+click is awkward here, so I'm weighing whether to move them one at a time or use a selection shortcut.
+
+I'm going to skip the multi-select shortcut and just move the files one at a time: cut march-1, open Invoices, paste, then head back.
+
+</p>
+<p class="call"><code>key “ctrl+x”</code></p>
+<p class="call"><code>double_click 648, 320</code></p>
+<p class="call"><code>get_screenshot wait_ms 1500</code></p>
+<img src="screenshot-05.png" alt="Screenshot" loading="lazy">
+<p class="call"><code>key “ctrl+v”</code></p>
+<p class="call"><code>key “alt+Up”</code></p>
+<p class="call"><code>get_screenshot wait_ms 1500</code></p>
+<img src="screenshot-06.png" alt="Screenshot" loading="lazy">
+<p class="call"><code>left_click 900, 328</code></p>
+<p class="call"><code>key “ctrl+x” wait_ms 800</code></p>
+<p class="call"><code>double_click 648, 320</code></p>
+<p class="call"><code>get_screenshot wait_ms 1500</code></p>
+<img src="screenshot-07.png" alt="Screenshot" loading="lazy">
+<p class="call"><code>key “ctrl+v” wait_ms 1000</code></p>
+<p class="call"><code>get_screenshot wait_ms 1000</code></p>
+<p class="call"><code>key “alt+Up”</code></p>
+<p class="call"><code>get_screenshot wait_ms 1500</code></p>
+<img src="screenshot-08.png" alt="Screenshot" loading="lazy">
+<img src="screenshot-09.png" alt="Screenshot" loading="lazy">
+<p class="assistant">Done. I moved `invoice-march-1.txt` and `invoice-march-2.txt` into the Invoices folder, and checked that both are there.
+
+Everything else is still in Inbox: `agenda-march.txt`, `invoice-february-1.txt`, `invoice-may-1.txt`, `photo-march.txt` and `receipt-march.txt`. I picked the invoices by filename and didn't check file contents.</p>
+</body></html>

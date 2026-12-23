@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>current, Haiku 5.5, find a page, try 2</title><link rel="stylesheet" href="../../../style.css"></head>
+<body>
+<p><a href="../../../index.html">All runs</a></p>
+<h1>current, Haiku 5.5, find a page, try 2</h1>
+<p><b class="pass">Passed</b> · 18 calls · 26 s · $0.004</p>
+<blockquote>The browser is open on the website of a bike shop. Find the opening hours of the Oakdale store and leave that page on the screen.</blockquote>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-01.png" alt="Screenshot" loading="lazy">
+<p class="call"><code>left_click 354, 100</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-02.png" alt="Screenshot" loading="lazy">
+<p class="assistant">The page hasn't changed yet, so I'll wait a moment and check again.</p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-03.png" alt="Screenshot" loading="lazy">
+<p class="assistant">Oakdale is not visible yet in the list; I'll scroll down.</p>
+<p class="call"><code>scroll 731, 500 “down:500”</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-04.png" alt="Screenshot" loading="lazy">
+<p class="call"><code>scroll 731, 500 “down:600”</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-05.png" alt="Screenshot" loading="lazy">
+<p class="thinking">I'm scanning the alphabetical list for Oakdale. It's not between Hillcrest and Kingston, so I'm checking whether it comes after Kingston, since &quot;Oak&quot; sorts later than &quot;Kingston.&quot; I'll keep scrolling down.
+
+</p>
+<p class="assistant">The list is alphabetical, so Oakdale should come after Kingston. I'll keep scrolling.</p>
+<p class="call"><code>scroll 731, 500 “down:1000”</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-06.png" alt="Screenshot" loading="lazy">
+<p class="assistant">Found Oakdale. Opening its store page.</p>
+<p class="call"><code>left_click 446, 773</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-07.png" alt="Screenshot" loading="lazy">
+<p class="assistant">The page is still scrolling, so my click didn't land on Oakdale. I'll click the link at its new position.</p>
+<p class="call"><code>left_click 446, 89</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-08.png" alt="Screenshot" loading="lazy">
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-09.png" alt="Screenshot" loading="lazy">
+<p class="call"><code>left_click 560, 210</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-10.png" alt="Screenshot" loading="lazy">
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-11.png" alt="Screenshot" loading="lazy">
+<p class="assistant">The Oakdale store's opening hours are:
+
+- Monday to Friday: 9:00 to 18:00
+- Saturday: 10:00 to 16:00
+- Sunday: Closed
+
+The Opening hours page (localhost:8000/stores/oakdale/hours) is open on the screen.</p>
+</body></html>

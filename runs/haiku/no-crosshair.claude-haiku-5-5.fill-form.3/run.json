@@ -1,0 +1,271 @@
+{
+	"shape": "no-crosshair",
+	"model": "claude-haiku-5-5",
+	"task": "fill-form",
+	"attempt": 3,
+	"pass": false,
+	"saw": "[{\"name\":\"Robin Ellery\",\"email\":\"robin.ellery@example.com\",\"workshop\":\"Gear tuning\",\"experience\":\"Some\",\"notes\":\"I will bring a tandem.\",\"tools\":\"yes\",\"newsletter\":\"yes\"}]",
+	"stop": "end_turn",
+	"turns": 11,
+	"calls": [
+		{
+			"turn": 1,
+			"name": "computer",
+			"input": {
+				"action": "get_screenshot"
+			}
+		},
+		{
+			"turn": 2,
+			"name": "computer",
+			"input": {
+				"action": "left_click",
+				"coordinate": [
+					571,
+					230
+				]
+			}
+		},
+		{
+			"turn": 2,
+			"name": "computer",
+			"input": {
+				"action": "type",
+				"text": "Robin Ellery"
+			}
+		},
+		{
+			"turn": 2,
+			"name": "computer",
+			"input": {
+				"action": "left_click",
+				"coordinate": [
+					571,
+					299
+				]
+			}
+		},
+		{
+			"turn": 2,
+			"name": "computer",
+			"input": {
+				"action": "type",
+				"text": "robin.ellery@example.com"
+			}
+		},
+		{
+			"turn": 2,
+			"name": "computer",
+			"input": {
+				"action": "left_click",
+				"coordinate": [
+					563,
+					367
+				]
+			}
+		},
+		{
+			"turn": 2,
+			"name": "computer",
+			"input": {
+				"action": "get_screenshot"
+			}
+		},
+		{
+			"turn": 3,
+			"name": "computer",
+			"input": {
+				"action": "left_click",
+				"coordinate": [
+					563,
+					367
+				]
+			}
+		},
+		{
+			"turn": 3,
+			"name": "computer",
+			"input": {
+				"action": "get_screenshot"
+			}
+		},
+		{
+			"turn": 4,
+			"name": "computer",
+			"input": {
+				"action": "left_click",
+				"coordinate": [
+					571,
+					299
+				]
+			}
+		},
+		{
+			"turn": 4,
+			"name": "computer",
+			"input": {
+				"action": "key",
+				"text": "Tab"
+			}
+		},
+		{
+			"turn": 4,
+			"name": "computer",
+			"input": {
+				"action": "key",
+				"text": "Down"
+			}
+		},
+		{
+			"turn": 4,
+			"name": "computer",
+			"input": {
+				"action": "get_screenshot"
+			}
+		},
+		{
+			"turn": 5,
+			"name": "computer",
+			"input": {
+				"action": "key",
+				"text": "Down"
+			}
+		},
+		{
+			"turn": 5,
+			"name": "computer",
+			"input": {
+				"action": "get_screenshot"
+			}
+		},
+		{
+			"turn": 6,
+			"name": "computer",
+			"input": {
+				"action": "key",
+				"text": "Down"
+			}
+		},
+		{
+			"turn": 6,
+			"name": "computer",
+			"input": {
+				"action": "get_screenshot"
+			}
+		},
+		{
+			"turn": 7,
+			"name": "computer",
+			"input": {
+				"action": "left_click",
+				"coordinate": [
+					413,
+					456
+				]
+			}
+		},
+		{
+			"turn": 7,
+			"name": "computer",
+			"input": {
+				"action": "left_click",
+				"coordinate": [
+					571,
+					569
+				]
+			}
+		},
+		{
+			"turn": 7,
+			"name": "computer",
+			"input": {
+				"action": "type",
+				"text": "I will bring a tandem."
+			}
+		},
+		{
+			"turn": 7,
+			"name": "computer",
+			"input": {
+				"action": "left_click",
+				"coordinate": [
+					412,
+					623
+				]
+			}
+		},
+		{
+			"turn": 7,
+			"name": "computer",
+			"input": {
+				"action": "left_click",
+				"coordinate": [
+					412,
+					645
+				]
+			}
+		},
+		{
+			"turn": 7,
+			"name": "computer",
+			"input": {
+				"action": "get_screenshot"
+			}
+		},
+		{
+			"turn": 8,
+			"name": "computer",
+			"input": {
+				"action": "left_click",
+				"coordinate": [
+					412,
+					645
+				]
+			}
+		},
+		{
+			"turn": 8,
+			"name": "computer",
+			"input": {
+				"action": "get_screenshot"
+			}
+		},
+		{
+			"turn": 9,
+			"name": "computer",
+			"input": {
+				"action": "left_click",
+				"coordinate": [
+					450,
+					697
+				]
+			}
+		},
+		{
+			"turn": 9,
+			"name": "computer",
+			"input": {
+				"action": "get_screenshot"
+			}
+		},
+		{
+			"turn": 10,
+			"name": "computer",
+			"input": {
+				"action": "get_screenshot"
+			}
+		}
+	],
+	"modelSeconds": 17.035910600000058,
+	"toolSeconds": 13.23522399999999,
+	"tokens": {
+		"input": 24,
+		"cacheWrite": 21058,
+		"cacheRead": 104042,
+		"output": 2702
+	},
+	"cost": 0.005026069999999999,
+	"effort": "medium",
+	"commit": "0eb2061",
+	"finished": "2026-12-23T02:13:13.156Z"
+}

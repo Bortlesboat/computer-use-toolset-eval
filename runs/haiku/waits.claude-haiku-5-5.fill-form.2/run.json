@@ -1,0 +1,193 @@
+{
+	"shape": "waits",
+	"model": "claude-haiku-5-5",
+	"task": "fill-form",
+	"attempt": 2,
+	"pass": true,
+	"saw": "[{\"name\":\"Robin Ellery\",\"email\":\"robin.ellery@example.com\",\"workshop\":\"Gear tuning\",\"experience\":\"Some\",\"notes\":\"I will bring a tandem.\",\"tools\":\"yes\"}]",
+	"stop": "end_turn",
+	"turns": 6,
+	"calls": [
+		{
+			"turn": 1,
+			"name": "computer",
+			"input": {
+				"action": "get_screenshot"
+			}
+		},
+		{
+			"turn": 2,
+			"name": "computer",
+			"input": {
+				"action": "left_click",
+				"coordinate": [
+					571,
+					230
+				]
+			}
+		},
+		{
+			"turn": 2,
+			"name": "computer",
+			"input": {
+				"action": "type",
+				"text": "Robin Ellery"
+			}
+		},
+		{
+			"turn": 2,
+			"name": "computer",
+			"input": {
+				"action": "left_click",
+				"coordinate": [
+					571,
+					298
+				]
+			}
+		},
+		{
+			"turn": 2,
+			"name": "computer",
+			"input": {
+				"action": "type",
+				"text": "robin.ellery@example.com"
+			}
+		},
+		{
+			"turn": 2,
+			"name": "computer",
+			"input": {
+				"action": "left_click",
+				"coordinate": [
+					563,
+					367
+				]
+			}
+		},
+		{
+			"turn": 2,
+			"name": "computer",
+			"input": {
+				"action": "get_screenshot"
+			}
+		},
+		{
+			"turn": 3,
+			"name": "computer",
+			"input": {
+				"action": "left_click",
+				"coordinate": [
+					452,
+					464
+				]
+			}
+		},
+		{
+			"turn": 3,
+			"name": "computer",
+			"input": {
+				"action": "left_click",
+				"coordinate": [
+					413,
+					456
+				]
+			}
+		},
+		{
+			"turn": 3,
+			"name": "computer",
+			"input": {
+				"action": "left_click",
+				"coordinate": [
+					571,
+					568
+				]
+			}
+		},
+		{
+			"turn": 3,
+			"name": "computer",
+			"input": {
+				"action": "type",
+				"text": "I will bring a tandem."
+			}
+		},
+		{
+			"turn": 3,
+			"name": "computer",
+			"input": {
+				"action": "left_click",
+				"coordinate": [
+					412,
+					623
+				]
+			}
+		},
+		{
+			"turn": 3,
+			"name": "computer",
+			"input": {
+				"action": "left_click",
+				"coordinate": [
+					412,
+					645
+				]
+			}
+		},
+		{
+			"turn": 3,
+			"name": "computer",
+			"input": {
+				"action": "get_screenshot"
+			}
+		},
+		{
+			"turn": 4,
+			"name": "computer",
+			"input": {
+				"action": "mouse_move",
+				"coordinate": [
+					900,
+					400
+				]
+			}
+		},
+		{
+			"turn": 4,
+			"name": "computer",
+			"input": {
+				"action": "get_screenshot"
+			}
+		},
+		{
+			"turn": 5,
+			"name": "computer",
+			"input": {
+				"action": "left_click",
+				"coordinate": [
+					450,
+					697
+				]
+			}
+		},
+		{
+			"turn": 5,
+			"name": "computer",
+			"input": {
+				"action": "get_screenshot"
+			}
+		}
+	],
+	"modelSeconds": 7.5544473,
+	"toolSeconds": 8.884363199999788,
+	"tokens": {
+		"input": 14,
+		"cacheWrite": 8257,
+		"cacheRead": 32434,
+		"output": 1395
+	},
+	"cost": 0.002055365,
+	"effort": "medium",
+	"commit": "0eb2061",
+	"finished": "2026-12-23T02:14:28.382Z"
+}

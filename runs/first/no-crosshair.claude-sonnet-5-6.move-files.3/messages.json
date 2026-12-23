@@ -1,0 +1,460 @@
+[
+	{
+		"role": "user",
+		"content": "The Inbox folder is open. Move the two March invoices into the Invoices folder and leave everything else where it is."
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "tool_use",
+				"id": "toolu_015cQfsEH6bk28mJvFHZvAuY",
+				"name": "computer",
+				"input": {
+					"action": "get_screenshot"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_015cQfsEH6bk28mJvFHZvAuY",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-01.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "thinking",
+				"thinking": "I'm weighing how to select both March files: ctrl-click isn't supported here, so I'll either use a rubber-band selection or drag each file onto the Invoices folder one at a time. Dragging them individually seems simplest. Matching by the \"March invoices\" name should be good enough, so I don't think I need to check file contents.\n\n"
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01EjEb82EUFPRmNTc3mpJAjw",
+				"name": "computer",
+				"input": {
+					"action": "left_click_drag",
+					"coordinate": [
+						900,
+						329
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01JLCbKYHSmG6VHUqnrxjAkN",
+				"name": "computer",
+				"input": {
+					"action": "get_screenshot"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01EjEb82EUFPRmNTc3mpJAjw",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01JLCbKYHSmG6VHUqnrxjAkN",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-02.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "thinking",
+				"thinking": "I need to move the cursor to the source first, since the drag begins from wherever the cursor currently sits. The drag to 900,329 apparently moved nothing, probably because the file was dropped back into the same folder. So I'll position the pointer on the source, then run the drag to the target.\n\n"
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_012DwLQEjEEi9UueQTqKYpTB",
+				"name": "computer",
+				"input": {
+					"action": "mouse_move",
+					"coordinate": [
+						900,
+						329
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_0135m5L7yjrQED7AGAuQZVyc",
+				"name": "computer",
+				"input": {
+					"action": "left_click_drag",
+					"coordinate": [
+						648,
+						320
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01Byb9KMrcbybaijrsLgAFar",
+				"name": "computer",
+				"input": {
+					"action": "get_screenshot"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_012DwLQEjEEi9UueQTqKYpTB",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_0135m5L7yjrQED7AGAuQZVyc",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01Byb9KMrcbybaijrsLgAFar",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-03.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "thinking",
+				"thinking": "The screen might not have refreshed yet, so I'll take another look before drawing any conclusions.\n\n"
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01R2MjygdcDkDtrVfFNPWpXY",
+				"name": "computer",
+				"input": {
+					"action": "get_screenshot"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01R2MjygdcDkDtrVfFNPWpXY",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-04.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "tool_use",
+				"id": "toolu_01UsScq447AGmp1huEa3yTTp",
+				"name": "computer",
+				"input": {
+					"action": "mouse_move",
+					"coordinate": [
+						900,
+						329
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01AwiEnb7R7e3XCdaGCgofp6",
+				"name": "computer",
+				"input": {
+					"action": "left_click_drag",
+					"coordinate": [
+						648,
+						320
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01XrqY1cUawGkEXiBMZxCekB",
+				"name": "computer",
+				"input": {
+					"action": "get_screenshot"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01UsScq447AGmp1huEa3yTTp",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01AwiEnb7R7e3XCdaGCgofp6",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01XrqY1cUawGkEXiBMZxCekB",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-05.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "thinking",
+				"thinking": "I'll open Invoices next to check the result.\n\n"
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_0149q3xTpgLUpLe1K2UEQ8yE",
+				"name": "computer",
+				"input": {
+					"action": "double_click",
+					"coordinate": [
+						648,
+						320
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01XMtAX1aRPJBacXxCQhoovp",
+				"name": "computer",
+				"input": {
+					"action": "get_screenshot"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_0149q3xTpgLUpLe1K2UEQ8yE",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01XMtAX1aRPJBacXxCQhoovp",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-06.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "tool_use",
+				"id": "toolu_01JX5FFtRvrVAEuUrW9bom55",
+				"name": "computer",
+				"input": {
+					"action": "get_screenshot"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01JX5FFtRvrVAEuUrW9bom55",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-07.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "text",
+				"text": "I moved `invoice-march-1.txt` and `invoice-march-2.txt` into the Invoices folder, then opened the folder and confirmed both are there.\n\nEverything else is still in Inbox: `agenda-march.txt`, `invoice-february-1.txt`, `invoice-may-1.txt`, `photo-march.txt` and `receipt-march.txt`. I picked the invoices by filename. The file window is now showing the Invoices folder."
+			}
+		]
+	}
+]

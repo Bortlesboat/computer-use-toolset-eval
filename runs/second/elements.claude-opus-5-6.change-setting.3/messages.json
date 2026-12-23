@@ -1,0 +1,393 @@
+[
+	{
+		"role": "user",
+		"content": "In the text editor, turn on line numbers and set the tab width to 3."
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "tool_use",
+				"id": "toolu_01SkC4pWSeGNFB6Pt7WKYGJz",
+				"name": "get_elements",
+				"input": {},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01SNhyiJRAV9TPpfwAYrSaBJ",
+				"name": "computer",
+				"input": {
+					"action": "get_screenshot"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01SkC4pWSeGNFB6Pt7WKYGJz",
+				"content": [
+					{
+						"type": "text",
+						"text": "Window \"~/total.py - Mousepad\" (active)\nmenu \"File\" (503, 244)\nmenu \"Edit\" (533, 244)\nmenu \"Search\" (572, 244)\nmenu \"View\" (613, 244)\nmenu \"Document\" (663, 244)\nmenu \"Help\" (712, 244)\ntext \"\" (732, 427) contains \"def total(items):\n\treturn sum(items)\" focused"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01SNhyiJRAV9TPpfwAYrSaBJ",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-01.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "tool_use",
+				"id": "toolu_01P5Phczj5ssNhAQdYqCkRou",
+				"name": "computer",
+				"input": {
+					"action": "left_click",
+					"coordinate": [
+						533,
+						244
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_0147CnNNAERxxYRZvEcM62JM",
+				"name": "get_elements",
+				"input": {},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01P5Phczj5ssNhAQdYqCkRou",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_0147CnNNAERxxYRZvEcM62JM",
+				"content": [
+					{
+						"type": "text",
+						"text": "Window \"~/total.py - Mousepad\" (active)\nmenu \"File\" (503, 244)\nmenu \"Edit\" (533, 244) selected\nmenu item \"Undo\" (649, 263) disabled\nmenu item \"Redo\" (649, 282) disabled\nmenu item \"Cut\" (649, 302) disabled\nmenu item \"Copy\" (649, 321) disabled\nmenu item \"Paste\" (649, 340)\nmenu \"Paste Special\" (649, 359)\nmenu item \"Delete Selection\" (649, 378)\nmenu item \"Delete Line\" (649, 397)\nmenu item \"Select All\" (649, 417)\nmenu \"Convert\" (649, 437)\nmenu \"Move\" (649, 456)\nmenu item \"Duplicate Line / Selection\" (649, 475)\nmenu item \"Increase Indent\" (649, 494)\nmenu item \"Decrease Indent\" (649, 513)\nmenu item \"Preferences...\" (649, 533)\nmenu \"Search\" (572, 244)\nmenu \"View\" (613, 244)\nmenu \"Document\" (663, 244)\nmenu \"Help\" (712, 244)\ntext \"\" (732, 427) contains \"def total(items):\n\treturn sum(items)\""
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "tool_use",
+				"id": "toolu_01V3NiNMnDJysucKRnuf1uJe",
+				"name": "computer",
+				"input": {
+					"action": "left_click",
+					"coordinate": [
+						649,
+						533
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01XNnQr9j1WREAAgqLgN3bj3",
+				"name": "get_elements",
+				"input": {},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01V3NiNMnDJysucKRnuf1uJe",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01XNnQr9j1WREAAgqLgN3bj3",
+				"content": [
+					{
+						"type": "text",
+						"text": "Window \"~/total.py - Mousepad\"\nmenu \"File\" (503, 244)\nmenu \"Edit\" (533, 244)\nmenu \"Search\" (572, 244)\nmenu \"View\" (613, 244)\nmenu \"Document\" (663, 244)\nmenu \"Help\" (712, 244)\ntext \"\" (732, 427) contains \"def total(items):\n\treturn sum(items)\"\n\nWindow \"Mousepad Preferences\" (active)\npage tab \"View\" (620, 268) selected\ncheck box \"Show line numbers\" (735, 312) not checked\ncheck box \"Display whitespace\" (735, 330) not checked\ncheck box \"Display line endings\" (735, 347) not checked\ncheck box \"Long line margin at column:\" (686, 370) not checked\nspin button \"\" (817, 370) contains \"80\" disabled\ncheck box \"Highlight current line\" (735, 392) not checked\ncheck box \"Highlight matching brackets\" (735, 410) not checked\ncheck box \"Wrap long lines\" (735, 427) not checked\nlabel \"Display\" (619, 293)\nbutton \"Monospace Regular\" (688, 491) disabled\ncheck box \"Use system monospace font\" (688, 466) checked\nlabel \"Font\" (610, 446)\ncombo box \"none\" (658, 539)\nlabel \"Color Scheme\" (637, 515)\npage tab \"Editor\" (671, 268)\npage tab \"Window\" (730, 268)\npage tab \"File\" (785, 268)\npage tab \"Plugins\" (839, 268)"
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "tool_use",
+				"id": "toolu_01RnCyZj8CM2vLZqwVG8bwCE",
+				"name": "computer",
+				"input": {
+					"action": "left_click",
+					"coordinate": [
+						735,
+						312
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_019r4TGNyW99wEwgGFeQztg1",
+				"name": "get_elements",
+				"input": {},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01LQQdZFHAmQ23vAJ28AAMcG",
+				"name": "computer",
+				"input": {
+					"action": "left_click",
+					"coordinate": [
+						671,
+						268
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01T5EJy9D5u9zbpivvfhUW4L",
+				"name": "get_elements",
+				"input": {},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01RnCyZj8CM2vLZqwVG8bwCE",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_019r4TGNyW99wEwgGFeQztg1",
+				"content": [
+					{
+						"type": "text",
+						"text": "Window \"~/total.py - Mousepad\"\nmenu \"File\" (503, 244)\nmenu \"Edit\" (533, 244)\nmenu \"Search\" (572, 244)\nmenu \"View\" (613, 244)\nmenu \"Document\" (663, 244)\nmenu \"Help\" (712, 244)\ntext \"\" (732, 427) contains \"def total(items):\n\treturn sum(items)\"\n\nWindow \"Mousepad Preferences\" (active)\npage tab \"View\" (620, 268) selected\ncheck box \"Show line numbers\" (735, 312) checked\ncheck box \"Display whitespace\" (735, 330) not checked\ncheck box \"Display line endings\" (735, 347) not checked\ncheck box \"Long line margin at column:\" (686, 370) not checked\nspin button \"\" (817, 370) contains \"80\" disabled\ncheck box \"Highlight current line\" (735, 392) not checked\ncheck box \"Highlight matching brackets\" (735, 410) not checked\ncheck box \"Wrap long lines\" (735, 427) not checked\nlabel \"Display\" (619, 293)\nbutton \"Monospace Regular\" (688, 491) disabled\ncheck box \"Use system monospace font\" (688, 466) checked\nlabel \"Font\" (610, 446)\ncombo box \"none\" (658, 539)\nlabel \"Color Scheme\" (637, 515)\npage tab \"Editor\" (671, 268)\npage tab \"Window\" (730, 268)\npage tab \"File\" (785, 268)\npage tab \"Plugins\" (839, 268)"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01LQQdZFHAmQ23vAJ28AAMcG",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01T5EJy9D5u9zbpivvfhUW4L",
+				"content": [
+					{
+						"type": "text",
+						"text": "Window \"~/total.py - Mousepad\"\nmenu \"File\" (503, 244)\nmenu \"Edit\" (533, 244)\nmenu \"Search\" (572, 244)\nmenu \"View\" (613, 244)\nmenu \"Document\" (663, 244)\nmenu \"Help\" (712, 244)\ntext \"\" (732, 427) contains \"def total(items):\n\treturn sum(items)\"\n\nWindow \"Mousepad Preferences\" (active)\npage tab \"View\" (620, 268)\npage tab \"Editor\" (671, 268) selected\ncheck box \"Enable automatic indentation\" (690, 373) not checked\ncombo box \"Insert Tabs\" (722, 348)\nspin button \"\" (722, 317) contains \"8\" focused\nlabel \"Tab mode:\" (636, 348)\nlabel \"Tab width:\" (636, 317)\nlabel \"Indentation\" (630, 293)\ncheck box \"Tab: Indent selection (Shift+Tab: Unindent)\" (735, 416) checked\ncheck box \"Backspace: Delete indent spaces as tabs\" (735, 435) not checked\nlabel \"Home/End: Detect leading/trailing whitespace:\" (735, 453)\ncombo box \"disabled\" (665, 477)\nlabel \"Smart Keys\" (630, 397)\npage tab \"Window\" (730, 268)\npage tab \"File\" (785, 268)\npage tab \"Plugins\" (839, 268)"
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "tool_use",
+				"id": "toolu_01VKY3wbvsTXxbWAxJb5yyeG",
+				"name": "computer",
+				"input": {
+					"action": "key",
+					"text": "ctrl+a"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01CGMvqx4TzdFvppno1LxtZS",
+				"name": "computer",
+				"input": {
+					"action": "type",
+					"text": "3\t"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01SHZuHpcafcWSxEcWUdgjbY",
+				"name": "get_elements",
+				"input": {},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01Dk1tFEgjuBi1VFDtjVREsh",
+				"name": "computer",
+				"input": {
+					"action": "get_screenshot"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01VKY3wbvsTXxbWAxJb5yyeG",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01CGMvqx4TzdFvppno1LxtZS",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01SHZuHpcafcWSxEcWUdgjbY",
+				"content": [
+					{
+						"type": "text",
+						"text": "Window \"~/total.py - Mousepad\"\nmenu \"File\" (503, 244)\nmenu \"Edit\" (533, 244)\nmenu \"Search\" (572, 244)\nmenu \"View\" (613, 244)\nmenu \"Document\" (663, 244)\nmenu \"Help\" (712, 244)\ntext \"\" (732, 427) contains \"def total(items):\n\treturn sum(items)\"\n\nWindow \"Mousepad Preferences\" (active)\npage tab \"View\" (620, 268)\npage tab \"Editor\" (671, 268) selected\ncheck box \"Enable automatic indentation\" (690, 373) not checked\ncombo box \"Insert Tabs\" (722, 348)\nspin button \"\" (722, 317) contains \"3\"\nlabel \"Tab mode:\" (636, 348)\nlabel \"Tab width:\" (636, 317)\nlabel \"Indentation\" (630, 293)\ncheck box \"Tab: Indent selection (Shift+Tab: Unindent)\" (735, 416) checked\ncheck box \"Backspace: Delete indent spaces as tabs\" (735, 435) not checked\nlabel \"Home/End: Detect leading/trailing whitespace:\" (735, 453)\ncombo box \"disabled\" (665, 477)\nlabel \"Smart Keys\" (630, 397)\npage tab \"Window\" (730, 268)\npage tab \"File\" (785, 268)\npage tab \"Plugins\" (839, 268)"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01Dk1tFEgjuBi1VFDtjVREsh",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-02.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "text",
+				"text": "Done. Line numbers are now on in the text editor (Mousepad), and the tab width is set to 3. Both changes are already showing in the open file, `total.py`, and I didn't edit its contents. The Preferences window is still open, and you can close it whenever you like."
+			}
+		]
+	}
+]

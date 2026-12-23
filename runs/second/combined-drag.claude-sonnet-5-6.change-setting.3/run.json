@@ -1,0 +1,99 @@
+{
+	"shape": "combined-drag",
+	"model": "claude-sonnet-5-6",
+	"task": "change-setting",
+	"attempt": 3,
+	"pass": true,
+	"saw": "true uint32 3",
+	"stop": "end_turn",
+	"turns": 6,
+	"calls": [
+		{
+			"turn": 1,
+			"name": "get_screenshot",
+			"input": {}
+		},
+		{
+			"turn": 2,
+			"name": "left_click",
+			"input": {
+				"coordinate": [
+					611,
+					243
+				]
+			}
+		},
+		{
+			"turn": 2,
+			"name": "get_screenshot",
+			"input": {}
+		},
+		{
+			"turn": 3,
+			"name": "left_click",
+			"input": {
+				"coordinate": [
+					649,
+					301
+				]
+			}
+		},
+		{
+			"turn": 3,
+			"name": "left_click",
+			"input": {
+				"coordinate": [
+					661,
+					243
+				]
+			}
+		},
+		{
+			"turn": 3,
+			"name": "get_screenshot",
+			"input": {}
+		},
+		{
+			"turn": 4,
+			"name": "left_click",
+			"input": {
+				"coordinate": [
+					672,
+					300
+				]
+			}
+		},
+		{
+			"turn": 4,
+			"name": "get_screenshot",
+			"input": {}
+		},
+		{
+			"turn": 5,
+			"name": "left_click",
+			"input": {
+				"coordinate": [
+					865,
+					319
+				]
+			}
+		},
+		{
+			"turn": 5,
+			"name": "get_screenshot",
+			"input": {}
+		}
+	],
+	"modelSeconds": 6.006493400000021,
+	"toolSeconds": 7.2389791000000265,
+	"tokens": {
+		"input": 14,
+		"cacheWrite": 1769,
+		"cacheRead": 41279,
+		"output": 479
+	},
+	"cost": 0.013368399999999999,
+	"effort": "medium",
+	"commit": "0eb2061",
+	"finished": "2026-12-23T02:05:21.017Z"
+}

@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>per-action, Haiku 5.5, find a page, try 3</title><link rel="stylesheet" href="../../../style.css"></head>
+<body>
+<p><a href="../../../index.html">All runs</a></p>
+<h1>per-action, Haiku 5.5, find a page, try 3</h1>
+<p><b class="pass">Passed</b> · 19 calls · 28 s · $0.005</p>
+<blockquote>The browser is open on the website of a bike shop. Find the opening hours of the Oakdale store and leave that page on the screen.</blockquote>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-01.png" alt="Screenshot" loading="lazy">
+<p class="call"><code>left_click 354, 100</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-02.png" alt="Screenshot" loading="lazy">
+<p class="assistant">The Stores link didn't navigate, so I'll try the &quot;a store near you&quot; link.</p>
+<p class="call"><code>left_click 503, 294</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-03.png" alt="Screenshot" loading="lazy">
+<p class="assistant">Oakdale should be further down the list, so I'll scroll.</p>
+<p class="call"><code>scroll 732, 500 direction down amount 300</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-04.png" alt="Screenshot" loading="lazy">
+<p class="call"><code>scroll 732, 500 direction down amount 400</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-05.png" alt="Screenshot" loading="lazy">
+<p class="thinking">The page didn't move any further, so I'm wondering whether the list simply ends at Hillcrest. The scrollbar says otherwise, though: its thumb sits between 170 and 405, which means the page isn't at the bottom yet. The scroll may not have registered because of where the mouse was, so I'll try the End key instead.
+
+</p>
+<p class="assistant">The list didn't scroll further. I'll jump to the bottom with the keyboard.</p>
+<p class="call"><code>key “End”</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-06.png" alt="Screenshot" loading="lazy">
+<p class="call"><code>key “End”</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-07.png" alt="Screenshot" loading="lazy">
+<p class="assistant">Oakdale is in the list. I'll open it.</p>
+<p class="call"><code>left_click 446, 89</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-08.png" alt="Screenshot" loading="lazy">
+<p class="assistant">The page is still loading, so I'll take another screenshot.</p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-09.png" alt="Screenshot" loading="lazy">
+<p class="call"><code>left_click 560, 210</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-10.png" alt="Screenshot" loading="lazy">
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-11.png" alt="Screenshot" loading="lazy">
+<p class="assistant">The Oakdale store's opening hours page is on screen at localhost:8000/stores/oakdale/hours. The hours are:
+
+- Monday to Friday: 9:00 to 18:00
+- Saturday: 10:00 to 16:00
+- Sunday: Closed</p>
+</body></html>

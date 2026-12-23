@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>elements, Opus 5.6, move files, try 1</title><link rel="stylesheet" href="../../../style.css"></head>
+<body>
+<p><a href="../../../index.html">All runs</a></p>
+<h1>elements, Opus 5.6, move files, try 1</h1>
+<p><b class="pass">Passed</b> · 27 calls · 32 s · $0.151</p>
+<blockquote>The Inbox folder is open. Move the two March invoices into the Invoices folder and leave everything else where it is.</blockquote>
+<p class="call"><code>get_elements</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<pre>Window &quot;Inbox&quot; (active)
+menu &quot;File&quot; (503, 244)
+menu &quot;Edit&quot; (533, 244)
+menu &quot;View&quot; (567, 244)
+menu &quot;Bookmarks&quot; (620, 244)
+menu &quot;Go&quot; (667, 244)
+menu &quot;Tools&quot; (699, 244)
+menu &quot;Help&quot; (735, 244)
+button &quot;New Tab&quot; (505, 270)
+button &quot;Previous Folder&quot; (533, 270) disabled
+toggle button &quot;&quot; (562, 270) not checked
+button &quot;Next Folder&quot; (590, 270) disabled
+button &quot;Parent Folder&quot; (618, 270)
+button &quot;Home Folder&quot; (646, 270)
+text &quot;&quot; (803, 269) contains &quot;/home/node/Inbox&quot;
+button &quot;Jump to&quot; (960, 270)
+button &quot;Places&quot; (545, 298)
+table cell &quot;Home Folder&quot; (556, 321)
+table cell &quot;Desktop&quot; (556, 341)
+status bar &quot;8 items&quot; (732, 586)</pre>
+<img src="screenshot-01.png" alt="Screenshot" loading="lazy">
+<p class="call"><code>left_click_drag 648, 318 “900,318”</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-02.png" alt="Screenshot" loading="lazy">
+<p class="thinking">I'm checking the drag: the May 1 item is being dragged onto Invoices, and it may already have moved, so I need to verify that.
+
+</p>
+<p class="assistant">That drag started from the cursor's position, so it picked up invoice-may-1.txt, which is the wrong file. I'll check whether it was moved.</p>
+<p class="call"><code>get_screenshot</code></p>
+<p class="call"><code>get_elements</code></p>
+<img src="screenshot-03.png" alt="Screenshot" loading="lazy">
+<pre>Window &quot;Inbox&quot; (active)
+menu &quot;File&quot; (503, 244)
+menu &quot;Edit&quot; (533, 244)
+menu &quot;View&quot; (567, 244)
+menu &quot;Bookmarks&quot; (620, 244)
+menu &quot;Go&quot; (667, 244)
+menu &quot;Tools&quot; (699, 244)
+menu &quot;Help&quot; (735, 244)
+button &quot;New Tab&quot; (505, 270)
+button &quot;Previous Folder&quot; (533, 270) disabled
+toggle button &quot;&quot; (562, 270) not checked
+button &quot;Next Folder&quot; (590, 270) disabled
+button &quot;Parent Folder&quot; (618, 270)
+button &quot;Home Folder&quot; (646, 270)
+text &quot;&quot; (803, 269) contains &quot;/home/node/Inbox&quot;
+button &quot;Jump to&quot; (960, 270)
+button &quot;Places&quot; (545, 298)
+table cell &quot;Home Folder&quot; (556, 321)
+table cell &quot;Desktop&quot; (556, 341)
+status bar &quot;7 items&quot; (732, 586)</pre>
+<p class="assistant">The May invoice did move into Invoices. I'll put it back first, starting by opening that folder.</p>
+<p class="call"><code>double_click 648, 318</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-04.png" alt="Screenshot" loading="lazy">
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-05.png" alt="Screenshot" loading="lazy">
+<p class="call"><code>left_click 648, 318</code></p>
+<p class="call"><code>key “ctrl+x”</code></p>
+<p class="call"><code>key “alt+Up”</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-06.png" alt="Screenshot" loading="lazy">
+<p class="call"><code>key “ctrl+v”</code></p>
+<p class="call"><code>get_elements</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<pre>Window &quot;Inbox&quot; (active)
+menu &quot;File&quot; (503, 244)
+menu &quot;Edit&quot; (533, 244)
+menu &quot;View&quot; (567, 244)
+menu &quot;Bookmarks&quot; (620, 244)
+menu &quot;Go&quot; (667, 244)
+menu &quot;Tools&quot; (699, 244)
+menu &quot;Help&quot; (735, 244)
+button &quot;New Tab&quot; (505, 270)
+button &quot;Previous Folder&quot; (533, 270)
+toggle button &quot;&quot; (562, 270) not checked
+button &quot;Next Folder&quot; (590, 270) disabled
+button &quot;Parent Folder&quot; (618, 270)
+button &quot;Home Folder&quot; (646, 270)
+text &quot;&quot; (803, 269) contains &quot;/home/node/Inbox&quot;
+button &quot;Jump to&quot; (960, 270)
+button &quot;Places&quot; (545, 298)
+table cell &quot;Home Folder&quot; (556, 321)
+table cell &quot;Desktop&quot; (556, 341)
+status bar &quot;8 items&quot; (732, 586)</pre>
+<img src="screenshot-07.png" alt="Screenshot" loading="lazy">
+<p class="assistant">The May invoice is back in Inbox. Next, the March ones, dragging from the cursor's position.</p>
+<p class="call"><code>mouse_move 900, 318</code></p>
+<p class="call"><code>left_click_drag 648, 318</code></p>
+<p class="call"><code>get_elements</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<pre>Window &quot;Inbox&quot; (active)
+menu &quot;File&quot; (503, 244)
+menu &quot;Edit&quot; (533, 244)
+menu &quot;View&quot; (567, 244)
+menu &quot;Bookmarks&quot; (620, 244)
+menu &quot;Go&quot; (667, 244)
+menu &quot;Tools&quot; (699, 244)
+menu &quot;Help&quot; (735, 244)
+button &quot;New Tab&quot; (505, 270)
+button &quot;Previous Folder&quot; (533, 270)
+toggle button &quot;&quot; (562, 270) not checked
+button &quot;Next Folder&quot; (590, 270) disabled
+button &quot;Parent Folder&quot; (618, 270)
+button &quot;Home Folder&quot; (646, 270)
+text &quot;&quot; (803, 269) contains &quot;/home/node/Inbox&quot;
+button &quot;Jump to&quot; (960, 270)
+button &quot;Places&quot; (545, 298)
+table cell &quot;Home Folder&quot; (556, 321)
+table cell &quot;Desktop&quot; (556, 341)
+status bar &quot;7 items&quot; (732, 586)</pre>
+<img src="screenshot-08.png" alt="Screenshot" loading="lazy">
+<p class="assistant">invoice-march-2 now sits in the same spot.</p>
+<p class="call"><code>mouse_move 900, 318</code></p>
+<p class="call"><code>left_click_drag 648, 318</code></p>
+<p class="call"><code>get_elements</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<pre>Window &quot;Inbox&quot; (active)
+menu &quot;File&quot; (503, 244)
+menu &quot;Edit&quot; (533, 244)
+menu &quot;View&quot; (567, 244)
+menu &quot;Bookmarks&quot; (620, 244)
+menu &quot;Go&quot; (667, 244)
+menu &quot;Tools&quot; (699, 244)
+menu &quot;Help&quot; (735, 244)
+button &quot;New Tab&quot; (505, 270)
+button &quot;Previous Folder&quot; (533, 270)
+toggle button &quot;&quot; (562, 270) not checked
+button &quot;Next Folder&quot; (590, 270) disabled
+button &quot;Parent Folder&quot; (618, 270)
+button &quot;Home Folder&quot; (646, 270)
+text &quot;&quot; (803, 269) contains &quot;/home/node/Inbox&quot;
+button &quot;Jump to&quot; (960, 270)
+button &quot;Places&quot; (545, 298)
+table cell &quot;Home Folder&quot; (556, 321)
+table cell &quot;Desktop&quot; (556, 341)
+status bar &quot;6 items&quot; (732, 586)</pre>
+<img src="screenshot-09.png" alt="Screenshot" loading="lazy">
+<p class="assistant">Now I'll check what's in the Invoices folder.</p>
+<p class="call"><code>double_click 648, 318</code></p>
+<p class="call"><code>get_elements</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<pre>Window &quot;Invoices&quot; (active)
+menu &quot;File&quot; (503, 244)
+menu &quot;Edit&quot; (533, 244)
+menu &quot;View&quot; (567, 244)
+menu &quot;Bookmarks&quot; (620, 244)
+menu &quot;Go&quot; (667, 244)
+menu &quot;Tools&quot; (699, 244)
+menu &quot;Help&quot; (735, 244)
+button &quot;New Tab&quot; (505, 270)
+button &quot;Previous Folder&quot; (533, 270)
+toggle button &quot;&quot; (562, 270) not checked
+button &quot;Next Folder&quot; (590, 270) disabled
+button &quot;Parent Folder&quot; (618, 270)
+button &quot;Home Folder&quot; (646, 270)
+text &quot;&quot; (803, 269) contains &quot;/home/node/Inbox/Invoices&quot;
+button &quot;Jump to&quot; (960, 270)
+button &quot;Places&quot; (545, 298)
+table cell &quot;Home Folder&quot; (556, 321)
+table cell &quot;Desktop&quot; (556, 341)
+status bar &quot;2 items&quot; (732, 586)</pre>
+<img src="screenshot-10.png" alt="Screenshot" loading="lazy">
+<p class="assistant">Done. `invoice-march-1.txt` and `invoice-march-2.txt` are now in the Invoices folder, and they're the only files in it.
+
+My first drag moved `invoice-may-1.txt` into Invoices by mistake. I moved it back to Inbox, so everything else is where it was. The file window is currently showing the Invoices folder rather than Inbox.</p>
+</body></html>

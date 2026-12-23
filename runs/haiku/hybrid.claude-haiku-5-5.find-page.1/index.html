@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>hybrid, Haiku 5.5, find a page, try 1</title><link rel="stylesheet" href="../../../style.css"></head>
+<body>
+<p><a href="../../../index.html">All runs</a></p>
+<h1>hybrid, Haiku 5.5, find a page, try 1</h1>
+<p><b class="pass">Passed</b> · 18 calls · 23 s · $0.004</p>
+<blockquote>The browser is open on the website of a bike shop. Find the opening hours of the Oakdale store and leave that page on the screen.</blockquote>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-01.png" alt="Screenshot" loading="lazy">
+<p class="call"><code>left_click 354, 100</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-02.png" alt="Screenshot" loading="lazy">
+<p class="assistant">The page hasn't changed yet, so I'll wait for it to load.</p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-03.png" alt="Screenshot" loading="lazy">
+<p class="assistant">Oakdale isn't visible yet; I'll scroll down the list.</p>
+<p class="call"><code>scroll 731, 500 “down:500”</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-04.png" alt="Screenshot" loading="lazy">
+<p class="thinking">The page may have scrolled a little, since a scrollbar has appeared on the right. I'll scroll further down to see more of it.
+
+</p>
+<p class="call"><code>scroll 731, 500 “down:1000”</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-05.png" alt="Screenshot" loading="lazy">
+<p class="call"><code>scroll 731, 500 “down:1000”</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-06.png" alt="Screenshot" loading="lazy">
+<p class="assistant">Oakdale is in the list. Opening it now.</p>
+<p class="call"><code>left_click 446, 513</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-07.png" alt="Screenshot" loading="lazy">
+<p class="thinking">The page has scrolled, so my click might have hit empty space. I'm still on the stores list, so I'll click Oakdale at (446, 89).
+
+</p>
+<p class="assistant">The page had scrolled, so my click missed. Clicking Oakdale at its new position.</p>
+<p class="call"><code>left_click 446, 89</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-08.png" alt="Screenshot" loading="lazy">
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-09.png" alt="Screenshot" loading="lazy">
+<p class="call"><code>left_click 560, 210</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-10.png" alt="Screenshot" loading="lazy">
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-11.png" alt="Screenshot" loading="lazy">
+<p class="assistant">The Oakdale store's opening hours page is on screen:
+
+- Monday to Friday: 9:00 to 18:00
+- Saturday: 10:00 to 16:00
+- Sunday: Closed</p>
+</body></html>

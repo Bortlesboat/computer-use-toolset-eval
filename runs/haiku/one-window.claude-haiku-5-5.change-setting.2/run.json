@@ -1,0 +1,170 @@
+{
+	"shape": "one-window",
+	"model": "claude-haiku-5-5",
+	"task": "change-setting",
+	"attempt": 2,
+	"pass": true,
+	"saw": "true uint32 3",
+	"stop": "end_turn",
+	"turns": 8,
+	"calls": [
+		{
+			"turn": 1,
+			"name": "list_windows",
+			"input": {}
+		},
+		{
+			"turn": 2,
+			"name": "computer",
+			"input": {
+				"action": "get_screenshot",
+				"window": 6291459
+			}
+		},
+		{
+			"turn": 3,
+			"name": "computer",
+			"input": {
+				"action": "left_click",
+				"coordinate": [
+					125,
+					24
+				],
+				"window": 6291459
+			}
+		},
+		{
+			"turn": 3,
+			"name": "computer",
+			"input": {
+				"action": "get_screenshot",
+				"window": 6291459
+			}
+		},
+		{
+			"turn": 4,
+			"name": "computer",
+			"input": {
+				"action": "left_click",
+				"coordinate": [
+					163,
+					82
+				],
+				"window": 6291459
+			}
+		},
+		{
+			"turn": 4,
+			"name": "computer",
+			"input": {
+				"action": "left_click",
+				"coordinate": [
+					175,
+					24
+				],
+				"window": 6291459
+			}
+		},
+		{
+			"turn": 4,
+			"name": "computer",
+			"input": {
+				"action": "get_screenshot",
+				"window": 6291459
+			}
+		},
+		{
+			"turn": 5,
+			"name": "computer",
+			"input": {
+				"action": "left_click",
+				"coordinate": [
+					186,
+					81
+				],
+				"window": 6291459
+			}
+		},
+		{
+			"turn": 5,
+			"name": "computer",
+			"input": {
+				"action": "get_screenshot",
+				"window": 6291459
+			}
+		},
+		{
+			"turn": 6,
+			"name": "computer",
+			"input": {
+				"action": "left_click",
+				"coordinate": [
+					392,
+					100
+				],
+				"window": 6291459
+			}
+		},
+		{
+			"turn": 6,
+			"name": "computer",
+			"input": {
+				"action": "left_click",
+				"coordinate": [
+					175,
+					24
+				],
+				"window": 6291459
+			}
+		},
+		{
+			"turn": 6,
+			"name": "computer",
+			"input": {
+				"action": "left_click",
+				"coordinate": [
+					186,
+					81
+				],
+				"window": 6291459
+			}
+		},
+		{
+			"turn": 6,
+			"name": "computer",
+			"input": {
+				"action": "get_screenshot",
+				"window": 6291459
+			}
+		},
+		{
+			"turn": 7,
+			"name": "computer",
+			"input": {
+				"action": "key",
+				"text": "Escape",
+				"window": 6291459
+			}
+		},
+		{
+			"turn": 7,
+			"name": "computer",
+			"input": {
+				"action": "get_screenshot",
+				"window": 6291459
+			}
+		}
+	],
+	"modelSeconds": 7.859597099999897,
+	"toolSeconds": 33.7394556000001,
+	"tokens": {
+		"input": 18,
+		"cacheWrite": 3406,
+		"cacheRead": 23725,
+		"output": 1375
+	},
+	"cost": 0.0013522999999999999,
+	"effort": "medium",
+	"commit": "0eb2061",
+	"finished": "2026-12-23T02:19:58.588Z"
+}

@@ -1,0 +1,477 @@
+[
+	{
+		"role": "user",
+		"content": "The Inbox folder is open. Move the two March invoices into the Invoices folder and leave everything else where it is."
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "tool_use",
+				"id": "toolu_01NnSCvWzgsYkKeNSJzLhfpE",
+				"name": "get_screenshot",
+				"input": {},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01NnSCvWzgsYkKeNSJzLhfpE",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-01.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "thinking",
+				"thinking": "I need to move the March invoices, invoice-march-1.txt and invoice-march-2.txt, and leave out the photo, receipt, and agenda files. I'll select the first one, ctrl-click the second, and drag both onto the Invoices folder.\n\n"
+			},
+			{
+				"type": "text",
+				"text": "The two March invoices are `invoice-march-1.txt` and `invoice-march-2.txt`. I'll select both and drag them onto the Invoices folder."
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01NSnwAdaLHncpaLd2BffwHA",
+				"name": "left_click",
+				"input": {
+					"coordinate": [
+						900,
+						320
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_011HnBCd4uepkoVnUmeTtEAs",
+				"name": "left_click",
+				"input": {
+					"coordinate": [
+						648,
+						398
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01NSnwAdaLHncpaLd2BffwHA",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_011HnBCd4uepkoVnUmeTtEAs",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "thinking",
+				"thinking": "I realize a second click without ctrl would just replace the selection, so I need to hold ctrl for that click. I'll take a screenshot first to check the current state.\n\n"
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01TUZ5JAxE93BesEWhoZmQ1e",
+				"name": "get_screenshot",
+				"input": {},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01TUZ5JAxE93BesEWhoZmQ1e",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-02.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "thinking",
+				"thinking": "The layout has changed: invoice-march-1 now sits at the top right instead of where it was before, and only march-2 is selected. I'll Ctrl+click invoice-march-1 at its new position to add it to the selection.\n\n"
+			},
+			{
+				"type": "text",
+				"text": "Only `invoice-march-2.txt` is selected. I'll add `invoice-march-1.txt` with Ctrl+click."
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01AQt6HUYGHk1DCCqL4vJVMj",
+				"name": "left_click",
+				"input": {
+					"coordinate": [
+						900,
+						320
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_019SpDXrFzeSkRzEr3cU3SeK",
+				"name": "key",
+				"input": {
+					"text": "ctrl"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01AQt6HUYGHk1DCCqL4vJVMj",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_019SpDXrFzeSkRzEr3cU3SeK",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "tool_use",
+				"id": "toolu_017T7vFCvPR69UFdvgSL1zty",
+				"name": "get_screenshot",
+				"input": {},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_017T7vFCvPR69UFdvgSL1zty",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-03.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "thinking",
+				"thinking": "Only march-1 is selected now, since the click dropped march-2. Holding ctrl with a click isn't possible, so I'll move the files one at a time: invoice-march-1 to Invoices first, then march-2.\n\n"
+			},
+			{
+				"type": "text",
+				"text": "The Ctrl key wasn't held during the click, so only `invoice-march-1.txt` is selected. I'll move the files one at a time, starting with this one."
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01F5bYtLmP6q7Ww8D6WkdA48",
+				"name": "left_click_drag",
+				"input": {
+					"start_coordinate": [
+						900,
+						320
+					],
+					"coordinate": [
+						648,
+						318
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01X3q15g62icF8oBvwqeHAiW",
+				"name": "get_screenshot",
+				"input": {},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01F5bYtLmP6q7Ww8D6WkdA48",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01X3q15g62icF8oBvwqeHAiW",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-04.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "text",
+				"text": "The first file moved. Now I'll drag `invoice-march-2.txt` onto the Invoices folder."
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01WGJennJF6weXcKN5oPY3Tv",
+				"name": "left_click_drag",
+				"input": {
+					"start_coordinate": [
+						900,
+						320
+					],
+					"coordinate": [
+						648,
+						318
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01N513W86uvLwRfk9yJDUM64",
+				"name": "get_screenshot",
+				"input": {},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01WGJennJF6weXcKN5oPY3Tv",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01N513W86uvLwRfk9yJDUM64",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-05.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "thinking",
+				"thinking": "I want to check whether the files actually landed in Invoices. The drag-and-drop removed them from Inbox, so that's a good sign, but a quick look inside the folder will confirm it. Opening it by double-clicking is cheap, so I'll do that.\n\n"
+			},
+			{
+				"type": "text",
+				"text": "Both files have left Inbox. I'll open the Invoices folder to confirm they arrived there."
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01K8fuSB85Xxi3gkWFPScYV6",
+				"name": "double_click",
+				"input": {
+					"coordinate": [
+						648,
+						318
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_013i9WpiPetuHk2AZpXCUbLV",
+				"name": "get_screenshot",
+				"input": {},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01K8fuSB85Xxi3gkWFPScYV6",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_013i9WpiPetuHk2AZpXCUbLV",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-06.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "text",
+				"text": "I moved the two March invoices, `invoice-march-1.txt` and `invoice-march-2.txt`, from Inbox into the Invoices folder. I opened Invoices to confirm both are there.\n\nThe other six items are still in Inbox: `agenda-march.txt`, `invoice-february-1.txt`, `invoice-may-1.txt`, `photo-march.txt`, `receipt-march.txt`, and the Invoices folder itself."
+			}
+		]
+	}
+]

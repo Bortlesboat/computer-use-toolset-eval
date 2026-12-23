@@ -1,0 +1,917 @@
+[
+	{
+		"role": "user",
+		"content": "The browser is open on a sign-up form for a workshop. Fill it in and send it. Name: Robin Ellery. Email: robin.ellery@example.com. Workshop: Gear tuning. Experience: Some. They want to say \"I will bring a tandem.\" and need to borrow tools. They don't want the newsletter."
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "tool_use",
+				"id": "toolu_01XzAnms8S6SiBAphh8e7A6f",
+				"name": "computer",
+				"input": {
+					"action": "get_screenshot"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01W4xq8DA5sHdnnX4gMQeTng",
+				"name": "get_elements",
+				"input": {},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01XzAnms8S6SiBAphh8e7A6f",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-01.png"
+						}
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01W4xq8DA5sHdnnX4gMQeTng",
+				"content": [
+					{
+						"type": "text",
+						"text": "Window \"Workshop sign-up - Harbor Cycles — Mozilla Firefox\" (active)\ntoggle button \"Firefox View\" (15, 31) not checked\npage tab \"Workshop sign-up - Harbor Cycles\" (120, 31) selected\nbutton \"Close tab\" (194, 31)\nbutton \"Open a new tab (Ctrl+T)\" (221, 31)\nbutton \"List all tabs\" (1449, 31)\nbutton \"Back\" (16, 63) disabled\nbutton \"Forward\" (46, 63) disabled\nbutton \"Reload\" (73, 63)\nbutton \"Home\" (101, 63)\nbutton \"View site information\" (216, 63)\ncombo box \"Search or enter address\" (748, 64) contains \"http://localhost:8000/workshops/signup\"\nbutton \"Bookmark this page (Ctrl+D)\" (1276, 63)\nbutton \"Account\" (1391, 63)\nbutton \"Extensions\" (1418, 63)\nbutton \"Firefox\" (1448, 63)\nlink \"Home\" (212, 101)\nlink \"Repairs\" (283, 101)\nlink \"Stores\" (355, 101)\nlink \"Workshops\" (438, 101)\nheading \"Workshop sign-up\" (732, 161)\nentry \"Full name\" (572, 231) contains \"\"\nentry \"Email\" (572, 299) contains \"\"\ncombo box \"Workshop\" (564, 368)\nradio button \"First time\" (413, 435) not checked\nradio button \"Some\" (413, 457) not checked\nradio button \"A lot\" (413, 479) not checked\nentry \"Anything we should know?\" (572, 570) contains \"\"\ncheck box \"I need to borrow tools\" (413, 624) not checked\ncheck box \"Send me the newsletter\" (413, 646) checked\nbutton \"Sign up\" (451, 699)"
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "tool_use",
+				"id": "toolu_01QpYunBFp1DFp9ZnnMbNAFW",
+				"name": "computer",
+				"input": {
+					"action": "left_click",
+					"coordinate": [
+						572,
+						231
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01MBXcTM94xA5HqruFisEL4k",
+				"name": "computer",
+				"input": {
+					"action": "type",
+					"text": "Robin Ellery"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01Pwx8G23dEF8QyM1mrDJtV7",
+				"name": "computer",
+				"input": {
+					"action": "left_click",
+					"coordinate": [
+						572,
+						299
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_019ZJUFLysR9jFTJz172fGok",
+				"name": "computer",
+				"input": {
+					"action": "type",
+					"text": "robin.ellery@example.com"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01W626gMWrhfLpest6LBEDqY",
+				"name": "computer",
+				"input": {
+					"action": "left_click",
+					"coordinate": [
+						564,
+						368
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01DfkP6WtAfx4FUZ7jdQVrPR",
+				"name": "computer",
+				"input": {
+					"action": "get_screenshot"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01QpYunBFp1DFp9ZnnMbNAFW",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01MBXcTM94xA5HqruFisEL4k",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01Pwx8G23dEF8QyM1mrDJtV7",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_019ZJUFLysR9jFTJz172fGok",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01W626gMWrhfLpest6LBEDqY",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01DfkP6WtAfx4FUZ7jdQVrPR",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-02.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "text",
+				"text": "The dropdown didn't open visibly. I'll click it again."
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01DJV5p6LJquV3Bq7qKQX7Af",
+				"name": "computer",
+				"input": {
+					"action": "left_click",
+					"coordinate": [
+						564,
+						368
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01NXNa7G6B94MjiTis7g81Po",
+				"name": "get_screenshot",
+				"input": {},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01DJV5p6LJquV3Bq7qKQX7Af",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01NXNa7G6B94MjiTis7g81Po",
+				"content": [
+					{
+						"type": "text",
+						"text": "MCP error -32602: Tool get_screenshot not found"
+					}
+				],
+				"is_error": true
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "tool_use",
+				"id": "toolu_01Q9SGXEtcgWHeig59A2ju8z",
+				"name": "computer",
+				"input": {
+					"action": "get_screenshot"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01Q9SGXEtcgWHeig59A2ju8z",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-03.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "thinking",
+				"thinking": "The dropdown might be open without showing in the screenshot, or it may have toggled closed. The select could already have focus, so I'll press Escape and then pull the element options with get_elements.\n\n"
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01WeXcN7DwPkE1ixiZVT49N9",
+				"name": "computer",
+				"input": {
+					"action": "key",
+					"text": "Escape"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_014kDLWQRJtcWU5TCMNwo1m5",
+				"name": "get_elements",
+				"input": {},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01WeXcN7DwPkE1ixiZVT49N9",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_014kDLWQRJtcWU5TCMNwo1m5",
+				"content": [
+					{
+						"type": "text",
+						"text": "Window \"Workshop sign-up - Harbor Cycles — Mozilla Firefox\" (active)\ntoggle button \"Firefox View\" (15, 31) not checked\npage tab \"Workshop sign-up - Harbor Cycles\" (120, 31) selected\nbutton \"Close tab\" (194, 31)\nbutton \"Open a new tab (Ctrl+T)\" (221, 31)\nbutton \"List all tabs\" (1449, 31)\nbutton \"Back\" (16, 63) disabled\nbutton \"Forward\" (46, 63) disabled\nbutton \"Reload\" (73, 63)\nbutton \"Home\" (101, 63)\nbutton \"View site information\" (216, 63)\ncombo box \"Search or enter address\" (748, 64) contains \"http://localhost:8000/workshops/signup\"\nbutton \"Bookmark this page (Ctrl+D)\" (1276, 63)\nbutton \"Account\" (1391, 63)\nbutton \"Extensions\" (1418, 63)\nbutton \"Firefox\" (1448, 63)\nlandmark \"Harbor Cycles\" (732, 101)\nlink \"Home\" (212, 101)\nlink \"Repairs\" (283, 101)\nlink \"Stores\" (355, 101)\nlink \"Workshops\" (438, 101)\nheading \"Workshop sign-up\" (732, 161)\nentry \"Full name\" (572, 231) contains \"Robin Ellery\"\nentry \"Email\" (572, 299) contains \"robin.ellery@example.com\"\ncombo box \"Workshop\" (564, 368) focused\nradio button \"First time\" (413, 435) not checked\nradio button \"Some\" (413, 457) not checked\nradio button \"A lot\" (413, 479) not checked\nentry \"Anything we should know?\" (572, 570) contains \"\"\ncheck box \"I need to borrow tools\" (413, 624) not checked\ncheck box \"Send me the newsletter\" (413, 646) checked\nbutton \"Sign up\" (451, 699)"
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "thinking",
+				"thinking": "I'm looking at a focused select element whose options I can't see yet. I'll try alt+Down to open the list.\n\n"
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01VGbQgn2gBuShNvaRkvWmR5",
+				"name": "computer",
+				"input": {
+					"action": "key",
+					"text": "alt+Down"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01L47F5qA5V9uut8afYKNakq",
+				"name": "computer",
+				"input": {
+					"action": "get_screenshot"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01VGbQgn2gBuShNvaRkvWmR5",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01L47F5qA5V9uut8afYKNakq",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-04.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "thinking",
+				"thinking": "I suspect the dropdown popups aren't showing up in the screenshots, so I'll try pressing Down to cycle through the values and then check what the select element actually holds.\n\n"
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01BKZb74yabEuka7AUhMLYd2",
+				"name": "computer",
+				"input": {
+					"action": "key",
+					"text": "Down"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_018aGEJWJ591QDyauxJ5qSuD",
+				"name": "get_screenshot",
+				"input": {},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01BKZb74yabEuka7AUhMLYd2",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_018aGEJWJ591QDyauxJ5qSuD",
+				"content": [
+					{
+						"type": "text",
+						"text": "MCP error -32602: Tool get_screenshot not found"
+					}
+				],
+				"is_error": true
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "tool_use",
+				"id": "toolu_011o1882T5Sw9d2n9YfNYiS6",
+				"name": "computer",
+				"input": {
+					"action": "get_screenshot"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_011o1882T5Sw9d2n9YfNYiS6",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-05.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "text",
+				"text": "The list is open now. I'll select \"Gear tuning\"."
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01M9HJt7qYPGzJX9v8xBPuNR",
+				"name": "computer",
+				"input": {
+					"action": "left_click",
+					"coordinate": [
+						452,
+						464
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01Gcf7xaAXg28Bcn5AnVy5nx",
+				"name": "computer",
+				"input": {
+					"action": "left_click",
+					"coordinate": [
+						413,
+						456
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_015PDKcteeYF6D17vFpTAsPJ",
+				"name": "computer",
+				"input": {
+					"action": "left_click",
+					"coordinate": [
+						572,
+						570
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01UZqSFuNPgp2yFj5FfEAvri",
+				"name": "computer",
+				"input": {
+					"action": "type",
+					"text": "I will bring a tandem."
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01NcbGCQZY6iWtyxdJoZbvbv",
+				"name": "computer",
+				"input": {
+					"action": "left_click",
+					"coordinate": [
+						412,
+						624
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01XJaznATDyvkWz6j6uuVzUw",
+				"name": "computer",
+				"input": {
+					"action": "left_click",
+					"coordinate": [
+						412,
+						646
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01SmWPkHykWFptQxhpGUqstK",
+				"name": "get_screenshot",
+				"input": {},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01M9HJt7qYPGzJX9v8xBPuNR",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01Gcf7xaAXg28Bcn5AnVy5nx",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_015PDKcteeYF6D17vFpTAsPJ",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01UZqSFuNPgp2yFj5FfEAvri",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01NcbGCQZY6iWtyxdJoZbvbv",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01XJaznATDyvkWz6j6uuVzUw",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01SmWPkHykWFptQxhpGUqstK",
+				"content": [
+					{
+						"type": "text",
+						"text": "MCP error -32602: Tool get_screenshot not found"
+					}
+				],
+				"is_error": true
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "tool_use",
+				"id": "toolu_016fZU4gT7bg3E2Cuga91rDu",
+				"name": "computer",
+				"input": {
+					"action": "get_screenshot"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_016fZU4gT7bg3E2Cuga91rDu",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-06.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "text",
+				"text": "Everything is filled in and the newsletter box is now unchecked. Submitting the form."
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01PU75kB49aooHZgaJNv4JnG",
+				"name": "computer",
+				"input": {
+					"action": "left_click",
+					"coordinate": [
+						451,
+						698
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01D3fcCFEzHqfTAjQffgYzV8",
+				"name": "computer",
+				"input": {
+					"action": "get_screenshot"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01PU75kB49aooHZgaJNv4JnG",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01D3fcCFEzHqfTAjQffgYzV8",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-07.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "thinking",
+				"thinking": "The page looks the same, so I'm wondering whether the submit went through anyway or whether the click just didn't register, as earlier clicks sometimes needed a second try. I'll check again.\n\n"
+			},
+			{
+				"type": "text",
+				"text": "The page looks unchanged after clicking, so I'll check whether the submission went through before doing anything else."
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_014jGASMe1gDXBDmVGnftQGt",
+				"name": "computer",
+				"input": {
+					"action": "get_screenshot"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01DmU5bsRLqXpUPQpKLNVi1v",
+				"name": "get_elements",
+				"input": {},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_014jGASMe1gDXBDmVGnftQGt",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-08.png"
+						}
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01DmU5bsRLqXpUPQpKLNVi1v",
+				"content": [
+					{
+						"type": "text",
+						"text": "Window \"Thank you - Harbor Cycles — Mozilla Firefox\" (active)\ntoggle button \"Firefox View\" (15, 31) not checked\npage tab \"Thank you - Harbor Cycles\" (120, 31) selected\nbutton \"Close tab\" (194, 31)\nbutton \"Open a new tab (Ctrl+T)\" (221, 31)\nbutton \"List all tabs\" (1449, 31)\nbutton \"Back\" (16, 63)\nbutton \"Forward\" (46, 63) disabled\nbutton \"Reload\" (73, 63)\nbutton \"Home\" (101, 63)\nbutton \"View site information\" (216, 63)\ncombo box \"Search or enter address\" (748, 64) contains \"http://localhost:8000/workshops/thanks\"\nbutton \"Bookmark this page (Ctrl+D)\" (1276, 63)\nbutton \"Account\" (1391, 63)\nbutton \"Extensions\" (1418, 63)\nbutton \"Firefox\" (1448, 63)\nlandmark \"Harbor Cycles\" (732, 101)\nlink \"Home\" (212, 101)\nlink \"Repairs\" (283, 101)\nlink \"Stores\" (355, 101)\nlink \"Workshops\" (438, 101)\nheading \"Thank you\" (732, 161)\nparagraph \"You are signed up. See you on Saturday.\" (732, 202)"
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "text",
+				"text": "The workshop sign-up is submitted and the site confirmed it with \"Thank you — You are signed up. See you on Saturday.\"\n\nWhat I submitted:\n- **Name:** Robin Ellery\n- **Email:** robin.ellery@example.com\n- **Workshop:** Gear tuning\n- **Experience:** Some\n- **Note:** \"I will bring a tandem.\"\n- **Borrow tools:** checked\n- **Newsletter:** unchecked"
+			}
+		]
+	}
+]

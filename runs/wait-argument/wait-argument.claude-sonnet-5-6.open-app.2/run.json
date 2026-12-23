@@ -1,0 +1,50 @@
+{
+	"shape": "wait-argument",
+	"model": "claude-sonnet-5-6",
+	"task": "open-app",
+	"attempt": 2,
+	"pass": true,
+	"saw": "calculator window",
+	"stop": "end_turn",
+	"turns": 3,
+	"calls": [
+		{
+			"turn": 1,
+			"name": "computer",
+			"input": {
+				"action": "get_screenshot"
+			}
+		},
+		{
+			"turn": 2,
+			"name": "computer",
+			"input": {
+				"action": "double_click",
+				"coordinate": [
+					45,
+					40
+				]
+			}
+		},
+		{
+			"turn": 2,
+			"name": "computer",
+			"input": {
+				"action": "get_screenshot",
+				"wait_ms": 2000
+			}
+		}
+	],
+	"modelSeconds": 3.031619300000137,
+	"toolSeconds": 4.862834000000031,
+	"tokens": {
+		"input": 8,
+		"cacheWrite": 5289,
+		"cacheRead": 5225,
+		"output": 248
+	},
+	"cost": 0.016241,
+	"effort": "medium",
+	"commit": "0eb2061",
+	"finished": "2026-12-23T03:03:32.364Z"
+}

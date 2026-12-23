@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>per-action, Haiku 5.5, fill in a form, try 1</title><link rel="stylesheet" href="../../../style.css"></head>
+<body>
+<p><a href="../../../index.html">All runs</a></p>
+<h1>per-action, Haiku 5.5, fill in a form, try 1</h1>
+<p><b class="pass">Passed</b> · 25 calls · 32 s · $0.004</p>
+<blockquote>The browser is open on a sign-up form for a workshop. Fill it in and send it. Name: Robin Ellery. Email: robin.ellery@example.com. Workshop: Gear tuning. Experience: Some. They want to say &quot;I will bring a tandem.&quot; and need to borrow tools. They don't want the newsletter.</blockquote>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-01.png" alt="Screenshot" loading="lazy">
+<p class="call"><code>left_click 570, 230</code></p>
+<p class="call"><code>type “Robin Ellery”</code></p>
+<p class="call"><code>left_click 570, 298</code></p>
+<p class="call"><code>type “robin.ellery@example.com”</code></p>
+<p class="call"><code>left_click 563, 367</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-02.png" alt="Screenshot" loading="lazy">
+<p class="assistant">The dropdown didn't open. Let me click it again.</p>
+<p class="call"><code>left_click 563, 367</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-03.png" alt="Screenshot" loading="lazy">
+<p class="thinking">I'm thinking the dropdown might be open but not showing in the screenshot, or it may have toggled. I'll try the keyboard instead: focus the select, press Escape first, then try Down arrow or alt+Down, and take a screenshot after that.
+
+</p>
+<p class="assistant">The dropdown list isn't showing in the screenshot. I'll try opening it with the keyboard.</p>
+<p class="call"><code>key “alt+Down”</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-04.png" alt="Screenshot" loading="lazy">
+<p class="thinking">I'm not sure the select is actually open, since it could be hidden. Pressing Down and then Enter feels risky, so I'll press Down first and take a screenshot to see whether the value changes.
+
+</p>
+<p class="call"><code>key “Down”</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-05.png" alt="Screenshot" loading="lazy">
+<p class="assistant">The list is open now. I'll pick &quot;Gear tuning&quot;, then select &quot;Some&quot; and fill in the notes.</p>
+<p class="call"><code>left_click 452, 464</code></p>
+<p class="call"><code>left_click 413, 456</code></p>
+<p class="call"><code>left_click 570, 568</code></p>
+<p class="call"><code>type “I will bring a tandem.”</code></p>
+<p class="call"><code>left_click 412, 623</code></p>
+<p class="call"><code>left_click 412, 645</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-06.png" alt="Screenshot" loading="lazy">
+<p class="assistant">The newsletter box looks unchecked under the cursor. I'll move the cursor away to confirm before submitting.</p>
+<p class="call"><code>mouse_move 900, 500</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-07.png" alt="Screenshot" loading="lazy">
+<p class="assistant">All fields are correct. Submitting now.</p>
+<p class="call"><code>left_click 450, 697</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-08.png" alt="Screenshot" loading="lazy">
+<p class="thinking">The page looks the same as before, so either the form went through and the page reloaded with identical content, or the click never registered. I'll wait a moment and take another screenshot to see which it is.
+
+</p>
+<p class="assistant">The page looks unchanged after clicking, so I'll wait a moment and check whether the form went through.</p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-09.png" alt="Screenshot" loading="lazy">
+<p class="assistant">The workshop sign-up is submitted and the site shows &quot;Thank you. You are signed up. See you on Saturday.&quot;
+
+I entered Robin Ellery and robin.ellery@example.com, chose Gear tuning, and selected Some for experience. The notes say &quot;I will bring a tandem.&quot;, &quot;I need to borrow tools&quot; is checked, and the newsletter is unchecked.</p>
+</body></html>

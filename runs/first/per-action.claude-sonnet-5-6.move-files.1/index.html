@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>per-action, Sonnet 5.6, move files, try 1</title><link rel="stylesheet" href="../../../style.css"></head>
+<body>
+<p><a href="../../../index.html">All runs</a></p>
+<h1>per-action, Sonnet 5.6, move files, try 1</h1>
+<p><b class="pass">Passed</b> · 13 calls · 17 s · $0.052</p>
+<blockquote>The Inbox folder is open. Move the two March invoices into the Invoices folder and leave everything else where it is.</blockquote>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-01.png" alt="Screenshot" loading="lazy">
+<p class="thinking">I'll need both files selected together, and ctrl-clicking isn't an option here, so I'll try a rubber-band drag around them or select them one at a time and drag each into Invoices. The filenames point to March, though the contents might not match, which is fine for now.
+
+</p>
+<p class="call"><code>mouse_move 900, 330</code></p>
+<p class="call"><code>left_click_drag 648, 320</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-02.png" alt="Screenshot" loading="lazy">
+<p class="thinking">A drag might still be in progress, or the page may not have refreshed yet, so I'll take another screenshot before deciding anything.
+
+</p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-03.png" alt="Screenshot" loading="lazy">
+<p class="call"><code>mouse_move 900, 330</code></p>
+<p class="call"><code>left_click_drag 648, 320</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<p class="call"><code>double_click 648, 320</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-04.png" alt="Screenshot" loading="lazy">
+<img src="screenshot-05.png" alt="Screenshot" loading="lazy">
+<p class="thinking">I'm waiting for the page to finish loading, so I'll take another screenshot.
+
+</p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-06.png" alt="Screenshot" loading="lazy">
+<p class="thinking">I'm wrapping up this step, with a note that the Inbox can be revisited to restore state if needed, and then I'll use the Go up button.
+
+</p>
+<p class="call"><code>left_click 617, 268</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-07.png" alt="Screenshot" loading="lazy">
+<p class="assistant">I moved `invoice-march-1.txt` and `invoice-march-2.txt` into the Invoices folder, and checked that both are there.
+
+Everything else is still in the Inbox: `agenda-march.txt`, `invoice-february-1.txt`, `invoice-may-1.txt`, `photo-march.txt` and `receipt-march.txt`. I picked the invoices by filename and didn't open any files. The window is back on the Inbox.</p>
+</body></html>

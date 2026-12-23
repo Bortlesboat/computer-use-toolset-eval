@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>combined-drag, Haiku 5.5, move files, try 2</title><link rel="stylesheet" href="../../../style.css"></head>
+<body>
+<p><a href="../../../index.html">All runs</a></p>
+<h1>combined-drag, Haiku 5.5, move files, try 2</h1>
+<p><b class="pass">Passed</b> · 10 calls · 22 s · $0.002</p>
+<blockquote>The Inbox folder is open. Move the two March invoices into the Invoices folder and leave everything else where it is.</blockquote>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-01.png" alt="Screenshot" loading="lazy">
+<p class="thinking">I need the March invoices, invoice-march-1.txt and invoice-march-2.txt, and not the photo or receipt files. I'll select both with a click and ctrl-click, cut them, then paste them into the Invoices folder.
+
+Dragging is the safer option, so I'll make the selection first.
+
+</p>
+<p class="assistant">The two March invoices appear to be invoice-march-1.txt and invoice-march-2.txt. I'll select them.</p>
+<p class="call"><code>left_click 900, 320</code></p>
+<p class="call"><code>left_click 648, 400</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-02.png" alt="Screenshot" loading="lazy">
+<p class="thinking">Ctrl+click won't work here since I can't hold a modifier key during a click. Rubber-band selection or dragging each file to the Invoices folder one at a time would avoid that, and dragging each file separately seems simplest.
+
+Dragging the selected file onto the Invoices folder at (648,315) is the next step.
+
+</p>
+<p class="assistant">Only invoice-march-2 is selected. I'll drag it onto the Invoices folder, then handle invoice-march-1 the same way.</p>
+<p class="call"><code>left_click_drag 648, 400 → 648, 315</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-03.png" alt="Screenshot" loading="lazy">
+<p class="assistant">That worked: invoice-march-2 is gone from Inbox. Now the same for invoice-march-1.</p>
+<p class="call"><code>left_click_drag 900, 320 → 648, 315</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-04.png" alt="Screenshot" loading="lazy">
+<p class="thinking">I'll check that the files actually ended up in Invoices, so I'm opening that folder by double-clicking it.
+
+</p>
+<p class="assistant">Both files left the Inbox. I'll open the Invoices folder to confirm they arrived there.</p>
+<p class="call"><code>double_click 648, 315</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-05.png" alt="Screenshot" loading="lazy">
+<p class="assistant">I moved the two March invoices, invoice-march-1.txt and invoice-march-2.txt, from Inbox into the Invoices folder. Invoices now contains both files.
+
+The rest of Inbox is unchanged: agenda-march.txt, invoice-february-1.txt, invoice-may-1.txt, photo-march.txt, and receipt-march.txt are still there, along with the Invoices folder itself. I left photo-march.txt and receipt-march.txt in place because they are not invoices.</p>
+</body></html>

@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>no-crosshair, Sonnet 5.6, move files, try 1</title><link rel="stylesheet" href="../../../style.css"></head>
+<body>
+<p><a href="../../../index.html">All runs</a></p>
+<h1>no-crosshair, Sonnet 5.6, move files, try 1</h1>
+<p><b class="pass">Passed</b> · 30 calls · 31 s · $0.105</p>
+<blockquote>The Inbox folder is open. Move the two March invoices into the Invoices folder and leave everything else where it is.</blockquote>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-01.png" alt="Screenshot" loading="lazy">
+<p class="thinking">I'm planning to select the two March invoices, but ctrl-click may not be available, so I'm considering a rubber-band selection instead. They sit in different rows, so I'll just drag each one individually.
+
+</p>
+<p class="call"><code>left_click 900, 330</code></p>
+<p class="call"><code>left_click_drag 648, 320</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-02.png" alt="Screenshot" loading="lazy">
+<p class="thinking">I'm checking whether a single click is what activates the control, since it looks like a click-and-drag is being registered as a double click. I'll plan to cancel that line of thinking for now.
+
+</p>
+<p class="call"><code>left_click 796, 581</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-03.png" alt="Screenshot" loading="lazy">
+<p class="call"><code>key “Escape”</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-04.png" alt="Screenshot" loading="lazy">
+<p class="thinking">I can drag right away since the item is already selected, even though the cursor is somewhere else. If I need to start from the current cursor position instead, I'll first move the mouse to the file and then run the drag.
+
+</p>
+<p class="call"><code>mouse_move 900, 320</code></p>
+<p class="call"><code>left_click_drag 648, 320</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-05.png" alt="Screenshot" loading="lazy">
+<p class="thinking">The drag-and-drop didn't take, so I'm switching to cut and paste. I'll cut march-1 while it's still selected, open the Invoices folder, paste it there, and then go back up. There's also a &quot;Move to&quot; option in the right-click menu, but the keyboard route is quicker: ctrl+x, double-click Invoices, ctrl+v, then Alt+Up.
+
+</p>
+<p class="call"><code>key “ctrl+x”</code></p>
+<p class="call"><code>double_click 648, 320</code></p>
+<p class="call"><code>key “ctrl+v”</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-06.png" alt="Screenshot" loading="lazy">
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-07.png" alt="Screenshot" loading="lazy">
+<p class="call"><code>left_click 616, 268</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-08.png" alt="Screenshot" loading="lazy">
+<p class="thinking">Waiting on the page to finish loading, so I'll check the screenshot again.
+
+</p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-09.png" alt="Screenshot" loading="lazy">
+<p class="thinking">I'm going to select march-2 with one click, cut it with ctrl+x, and then double-click Invoices to open that folder.
+
+</p>
+<p class="call"><code>left_click 900, 330</code></p>
+<p class="call"><code>key “ctrl+x”</code></p>
+<p class="call"><code>double_click 648, 325</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-10.png" alt="Screenshot" loading="lazy">
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-11.png" alt="Screenshot" loading="lazy">
+<p class="call"><code>key “ctrl+v”</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-12.png" alt="Screenshot" loading="lazy">
+<img src="screenshot-13.png" alt="Screenshot" loading="lazy">
+<p class="thinking">I'm going to check the inbox to verify things.
+
+</p>
+<p class="call"><code>left_click 616, 268</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-14.png" alt="Screenshot" loading="lazy">
+<img src="screenshot-15.png" alt="Screenshot" loading="lazy">
+<p class="assistant">I moved `invoice-march-1.txt` and `invoice-march-2.txt` into the Invoices folder, and checked both folders afterwards.
+
+Everything else is still in Inbox: `agenda-march.txt`, `invoice-february-1.txt`, `invoice-may-1.txt`, `photo-march.txt` and `receipt-march.txt`. I picked the March invoices by filename. I left the March receipt where it was because it isn't named as an invoice.</p>
+</body></html>

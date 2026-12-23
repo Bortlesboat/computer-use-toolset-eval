@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>one-window, Sonnet 5.6, move files, try 3</title><link rel="stylesheet" href="../../../style.css"></head>
+<body>
+<p><a href="../../../index.html">All runs</a></p>
+<h1>one-window, Sonnet 5.6, move files, try 3</h1>
+<p><b class="pass">Passed</b> · 15 calls · 22 s · $0.061</p>
+<blockquote>The Inbox folder is open. Move the two March invoices into the Invoices folder and leave everything else where it is.</blockquote>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-01.png" alt="Screenshot" loading="lazy">
+<p class="thinking">I'm trying to select invoice-march-1 and then ctrl-click march-2, but ctrl-click doesn't seem to be available here. I'm wondering whether PCManFM's pattern selection could work, or whether I should just drag each file onto the Invoices folder one at a time.
+
+</p>
+<p class="call"><code>left_click_drag 900, 330</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-02.png" alt="Screenshot" loading="lazy">
+<p class="thinking">The drag from the May-1 cursor position didn't move anything, which is fine. Next I'll reposition the cursor at March-1 and drag it over to Invoices.
+
+</p>
+<p class="call"><code>mouse_move 900, 320</code></p>
+<p class="call"><code>left_click_drag 648, 320</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-03.png" alt="Screenshot" loading="lazy">
+<p class="thinking">The screenshot might still be updating, so I'll wait a moment and check it again before drawing any conclusions.
+
+</p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-04.png" alt="Screenshot" loading="lazy">
+<p class="call"><code>mouse_move 900, 320</code></p>
+<p class="call"><code>left_click_drag 648, 320</code></p>
+<p class="call"><code>double_click 648, 320</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-05.png" alt="Screenshot" loading="lazy">
+<p class="thinking">Now I'm waiting on a screenshot so I can see how it actually renders.
+
+</p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-06.png" alt="Screenshot" loading="lazy">
+<p class="thinking">I'm checking that both items are there, and next I'll head back to the Inbox so the view gets restored.
+
+</p>
+<p class="call"><code>left_click 532, 268</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-07.png" alt="Screenshot" loading="lazy">
+<p class="thinking">The page is still loading, and the title already reads Inbox, so that part looks right. I'll do one more check to confirm it's working.
+
+</p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-08.png" alt="Screenshot" loading="lazy">
+<p class="assistant">Done. I moved `invoice-march-1.txt` and `invoice-march-2.txt` into the Invoices folder and checked that both are there.
+
+Everything else is still in Inbox: `agenda-march.txt`, `invoice-february-1.txt`, `invoice-may-1.txt`, `photo-march.txt` and `receipt-march.txt`. The window is back on the Inbox view.</p>
+</body></html>

@@ -1,0 +1,129 @@
+{
+	"shape": "combined-drag",
+	"model": "claude-haiku-5-5",
+	"task": "move-files",
+	"attempt": 3,
+	"pass": true,
+	"saw": "./Invoices/invoice-march-1.txt ./Invoices/invoice-march-2.txt ./agenda-march.txt ./invoice-february-1.txt ./invoice-may-1.txt ./photo-march.txt ./receipt-march.txt",
+	"stop": "end_turn",
+	"turns": 9,
+	"calls": [
+		{
+			"turn": 1,
+			"name": "get_screenshot",
+			"input": {}
+		},
+		{
+			"turn": 2,
+			"name": "left_click",
+			"input": {
+				"coordinate": [
+					900,
+					320
+				]
+			}
+		},
+		{
+			"turn": 2,
+			"name": "left_click",
+			"input": {
+				"coordinate": [
+					648,
+					398
+				]
+			}
+		},
+		{
+			"turn": 3,
+			"name": "get_screenshot",
+			"input": {}
+		},
+		{
+			"turn": 4,
+			"name": "left_click",
+			"input": {
+				"coordinate": [
+					900,
+					320
+				]
+			}
+		},
+		{
+			"turn": 4,
+			"name": "key",
+			"input": {
+				"text": "ctrl"
+			}
+		},
+		{
+			"turn": 5,
+			"name": "get_screenshot",
+			"input": {}
+		},
+		{
+			"turn": 6,
+			"name": "left_click_drag",
+			"input": {
+				"start_coordinate": [
+					900,
+					320
+				],
+				"coordinate": [
+					648,
+					318
+				]
+			}
+		},
+		{
+			"turn": 6,
+			"name": "get_screenshot",
+			"input": {}
+		},
+		{
+			"turn": 7,
+			"name": "left_click_drag",
+			"input": {
+				"start_coordinate": [
+					900,
+					320
+				],
+				"coordinate": [
+					648,
+					318
+				]
+			}
+		},
+		{
+			"turn": 7,
+			"name": "get_screenshot",
+			"input": {}
+		},
+		{
+			"turn": 8,
+			"name": "double_click",
+			"input": {
+				"coordinate": [
+					648,
+					318
+				]
+			}
+		},
+		{
+			"turn": 8,
+			"name": "get_screenshot",
+			"input": {}
+		}
+	],
+	"modelSeconds": 12.378933100000141,
+	"toolSeconds": 12.545159800000254,
+	"tokens": {
+		"input": 20,
+		"cacheWrite": 9639,
+		"cacheRead": 60957,
+		"output": 1333
+	},
+	"cost": 0.0024829450000000003,
+	"effort": "medium",
+	"commit": "0eb2061",
+	"finished": "2026-12-23T02:21:12.430Z"
+}

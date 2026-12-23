@@ -1,0 +1,128 @@
+{
+	"shape": "per-action",
+	"model": "claude-opus-5-6",
+	"task": "change-setting",
+	"attempt": 3,
+	"pass": true,
+	"saw": "true uint32 3",
+	"stop": "end_turn",
+	"turns": 12,
+	"calls": [
+		{
+			"turn": 1,
+			"name": "get_screenshot",
+			"input": {}
+		},
+		{
+			"turn": 2,
+			"name": "left_click",
+			"input": {
+				"coordinate": [
+					533,
+					243
+				]
+			}
+		},
+		{
+			"turn": 2,
+			"name": "get_screenshot",
+			"input": {}
+		},
+		{
+			"turn": 3,
+			"name": "get_screenshot",
+			"input": {}
+		},
+		{
+			"turn": 4,
+			"name": "left_click",
+			"input": {
+				"coordinate": [
+					573,
+					532
+				]
+			}
+		},
+		{
+			"turn": 5,
+			"name": "get_screenshot",
+			"input": {}
+		},
+		{
+			"turn": 6,
+			"name": "left_click",
+			"input": {
+				"coordinate": [
+					615,
+					312
+				]
+			}
+		},
+		{
+			"turn": 6,
+			"name": "left_click",
+			"input": {
+				"coordinate": [
+					670,
+					267
+				]
+			}
+		},
+		{
+			"turn": 7,
+			"name": "get_screenshot",
+			"input": {}
+		},
+		{
+			"turn": 8,
+			"name": "key",
+			"input": {
+				"text": "ctrl+a"
+			}
+		},
+		{
+			"turn": 8,
+			"name": "type",
+			"input": {
+				"text": "3\t"
+			}
+		},
+		{
+			"turn": 9,
+			"name": "get_screenshot",
+			"input": {}
+		},
+		{
+			"turn": 10,
+			"name": "left_click",
+			"input": {
+				"coordinate": [
+					867,
+					244
+				]
+			}
+		},
+		{
+			"turn": 10,
+			"name": "get_screenshot",
+			"input": {}
+		},
+		{
+			"turn": 11,
+			"name": "get_screenshot",
+			"input": {}
+		}
+	],
+	"modelSeconds": 12.069147200000007,
+	"toolSeconds": 5.150185399999842,
+	"tokens": {
+		"input": 26,
+		"cacheWrite": 13939,
+		"cacheRead": 104015,
+		"output": 670
+	},
+	"cost": 0.104002,
+	"effort": "medium",
+	"commit": "2feb025",
+	"finished": "2026-12-23T01:39:09.709Z"
+}

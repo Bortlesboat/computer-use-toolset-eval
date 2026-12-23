@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>wait-argument, Sonnet 5.6, move files, try 2</title><link rel="stylesheet" href="../../../style.css"></head>
+<body>
+<p><a href="../../../index.html">All runs</a></p>
+<h1>wait-argument, Sonnet 5.6, move files, try 2</h1>
+<p><b class="pass">Passed</b> · 11 calls · 20 s · $0.042</p>
+<blockquote>The Inbox folder is open. Move the two March invoices into the Invoices folder and leave everything else where it is.</blockquote>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-01.png" alt="Screenshot" loading="lazy">
+<p class="thinking">I'm working out how to select the two March files without ctrl-click. Dragging each one individually seems simplest, or possibly a select-by-pattern option in the file manager, but I'll just drag them. The filenames don't obviously show what's inside, though &quot;March invoices&quot; as a name is enough to go by.
+
+</p>
+<p class="call"><code>left_click_drag 900, 320</code></p>
+<p class="call"><code>get_screenshot wait_ms 1000</code></p>
+<img src="screenshot-02.png" alt="Screenshot" loading="lazy">
+<p class="thinking">I need to move to the file first, since the drag starts from wherever the cursor currently is. Then I'll drag it onto Invoices. My last drag went from May 1 to March 1, and it looks like nothing happened, which is fine.
+
+</p>
+<p class="call"><code>mouse_move 900, 320</code></p>
+<p class="call"><code>left_click_drag 648, 320</code></p>
+<p class="call"><code>get_screenshot wait_ms 1500</code></p>
+<img src="screenshot-03.png" alt="Screenshot" loading="lazy">
+<p class="call"><code>mouse_move 900, 320</code></p>
+<p class="call"><code>left_click_drag 648, 320</code></p>
+<p class="call"><code>get_screenshot wait_ms 1500</code></p>
+<img src="screenshot-04.png" alt="Screenshot" loading="lazy">
+<p class="thinking">I'm checking the contents of the Invoices table to confirm what's actually in it.
+
+</p>
+<p class="call"><code>double_click 648, 320</code></p>
+<p class="call"><code>get_screenshot wait_ms 1500</code></p>
+<img src="screenshot-05.png" alt="Screenshot" loading="lazy">
+<p class="assistant">I moved `invoice-march-1.txt` and `invoice-march-2.txt` into the Invoices folder, then opened it to confirm both are there.
+
+Everything else is still in Inbox: `agenda-march.txt`, `invoice-february-1.txt`, `invoice-may-1.txt`, `photo-march.txt` and `receipt-march.txt`. I picked the two files by their names. The file window is now showing the Invoices folder.</p>
+</body></html>

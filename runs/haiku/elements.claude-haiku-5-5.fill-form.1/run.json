@@ -1,0 +1,238 @@
+{
+	"shape": "elements",
+	"model": "claude-haiku-5-5",
+	"task": "fill-form",
+	"attempt": 1,
+	"pass": true,
+	"saw": "[{\"name\":\"Robin Ellery\",\"email\":\"robin.ellery@example.com\",\"workshop\":\"Gear tuning\",\"experience\":\"Some\",\"notes\":\"I will bring a tandem.\",\"tools\":\"yes\"}]",
+	"stop": "end_turn",
+	"turns": 10,
+	"calls": [
+		{
+			"turn": 1,
+			"name": "computer",
+			"input": {
+				"action": "get_screenshot"
+			}
+		},
+		{
+			"turn": 1,
+			"name": "get_elements",
+			"input": {}
+		},
+		{
+			"turn": 2,
+			"name": "computer",
+			"input": {
+				"action": "left_click",
+				"coordinate": [
+					572,
+					231
+				]
+			}
+		},
+		{
+			"turn": 2,
+			"name": "computer",
+			"input": {
+				"action": "type",
+				"text": "Robin Ellery"
+			}
+		},
+		{
+			"turn": 2,
+			"name": "computer",
+			"input": {
+				"action": "left_click",
+				"coordinate": [
+					572,
+					299
+				]
+			}
+		},
+		{
+			"turn": 2,
+			"name": "computer",
+			"input": {
+				"action": "type",
+				"text": "robin.ellery@example.com"
+			}
+		},
+		{
+			"turn": 2,
+			"name": "computer",
+			"input": {
+				"action": "left_click",
+				"coordinate": [
+					564,
+					368
+				]
+			}
+		},
+		{
+			"turn": 2,
+			"name": "computer",
+			"input": {
+				"action": "get_screenshot"
+			}
+		},
+		{
+			"turn": 3,
+			"name": "computer",
+			"input": {
+				"action": "left_click",
+				"coordinate": [
+					564,
+					368
+				]
+			}
+		},
+		{
+			"turn": 3,
+			"name": "get_elements",
+			"input": {}
+		},
+		{
+			"turn": 4,
+			"name": "computer",
+			"input": {
+				"action": "key",
+				"text": "alt+Down"
+			}
+		},
+		{
+			"turn": 4,
+			"name": "computer",
+			"input": {
+				"action": "get_screenshot"
+			}
+		},
+		{
+			"turn": 5,
+			"name": "computer",
+			"input": {
+				"action": "key",
+				"text": "Down"
+			}
+		},
+		{
+			"turn": 5,
+			"name": "computer",
+			"input": {
+				"action": "get_screenshot"
+			}
+		},
+		{
+			"turn": 6,
+			"name": "computer",
+			"input": {
+				"action": "left_click",
+				"coordinate": [
+					452,
+					464
+				]
+			}
+		},
+		{
+			"turn": 6,
+			"name": "computer",
+			"input": {
+				"action": "left_click",
+				"coordinate": [
+					413,
+					457
+				]
+			}
+		},
+		{
+			"turn": 6,
+			"name": "computer",
+			"input": {
+				"action": "left_click",
+				"coordinate": [
+					572,
+					570
+				]
+			}
+		},
+		{
+			"turn": 6,
+			"name": "computer",
+			"input": {
+				"action": "type",
+				"text": "I will bring a tandem."
+			}
+		},
+		{
+			"turn": 6,
+			"name": "computer",
+			"input": {
+				"action": "left_click",
+				"coordinate": [
+					413,
+					624
+				]
+			}
+		},
+		{
+			"turn": 6,
+			"name": "computer",
+			"input": {
+				"action": "left_click",
+				"coordinate": [
+					413,
+					646
+				]
+			}
+		},
+		{
+			"turn": 6,
+			"name": "computer",
+			"input": {
+				"action": "get_screenshot"
+			}
+		},
+		{
+			"turn": 7,
+			"name": "get_elements",
+			"input": {}
+		},
+		{
+			"turn": 8,
+			"name": "computer",
+			"input": {
+				"action": "left_click",
+				"coordinate": [
+					451,
+					698
+				]
+			}
+		},
+		{
+			"turn": 8,
+			"name": "computer",
+			"input": {
+				"action": "get_screenshot"
+			}
+		},
+		{
+			"turn": 9,
+			"name": "computer",
+			"input": {
+				"action": "get_screenshot"
+			}
+		}
+	],
+	"modelSeconds": 11.82628780000005,
+	"toolSeconds": 12.670246300000114,
+	"tokens": {
+		"input": 22,
+		"cacheWrite": 17679,
+		"cacheRead": 83968,
+		"output": 1931
+	},
+	"cost": 0.004017255000000001,
+	"effort": "medium",
+	"commit": "0eb2061",
+	"finished": "2026-12-23T02:22:32.806Z"
+}

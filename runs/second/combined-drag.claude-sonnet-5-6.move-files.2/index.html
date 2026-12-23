@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>combined-drag, Sonnet 5.6, move files, try 2</title><link rel="stylesheet" href="../../../style.css"></head>
+<body>
+<p><a href="../../../index.html">All runs</a></p>
+<h1>combined-drag, Sonnet 5.6, move files, try 2</h1>
+<p><b class="pass">Passed</b> · 6 calls · 12 s · $0.021</p>
+<blockquote>The Inbox folder is open. Move the two March invoices into the Invoices folder and leave everything else where it is.</blockquote>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-01.png" alt="Screenshot" loading="lazy">
+<p class="thinking">The filenames already point to March invoices, so I don't need to open them to tell what they are. Ctrl-click isn't an option here, and a rubber-band drag won't catch both since they aren't next to each other. I'll either select them one at a time or look for a select-by-pattern option.
+
+</p>
+<p class="call"><code>left_click_drag 900, 328 → 648, 320</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-02.png" alt="Screenshot" loading="lazy">
+<p class="call"><code>left_click_drag 900, 328 → 648, 320</code></p>
+<p class="call"><code>double_click 648, 320</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-03.png" alt="Screenshot" loading="lazy">
+<p class="assistant">I moved `invoice-march-1.txt` and `invoice-march-2.txt` into the Invoices folder, and opened the folder to confirm both are there. I picked them by filename and didn't open the files to check their contents.
+
+Everything else is still in Inbox, including the February and May invoices and the other March files (agenda, photo and receipt). The file window is currently showing the Invoices folder.</p>
+</body></html>

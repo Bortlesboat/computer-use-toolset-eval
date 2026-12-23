@@ -1,0 +1,173 @@
+{
+	"shape": "one-window",
+	"model": "claude-sonnet-5-6",
+	"task": "move-files",
+	"attempt": 2,
+	"pass": true,
+	"saw": "./Invoices/invoice-march-1.txt ./Invoices/invoice-march-2.txt ./agenda-march.txt ./invoice-february-1.txt ./invoice-may-1.txt ./photo-march.txt ./receipt-march.txt",
+	"stop": "end_turn",
+	"turns": 8,
+	"calls": [
+		{
+			"turn": 1,
+			"name": "computer",
+			"input": {
+				"action": "get_screenshot"
+			}
+		},
+		{
+			"turn": 1,
+			"name": "list_windows",
+			"input": {}
+		},
+		{
+			"turn": 2,
+			"name": "computer",
+			"input": {
+				"action": "left_click_drag",
+				"coordinate": [
+					900,
+					330
+				]
+			}
+		},
+		{
+			"turn": 2,
+			"name": "computer",
+			"input": {
+				"action": "get_screenshot"
+			}
+		},
+		{
+			"turn": 3,
+			"name": "computer",
+			"input": {
+				"action": "left_click",
+				"coordinate": [
+					800,
+					510
+				]
+			}
+		},
+		{
+			"turn": 3,
+			"name": "computer",
+			"input": {
+				"action": "mouse_move",
+				"coordinate": [
+					900,
+					315
+				]
+			}
+		},
+		{
+			"turn": 3,
+			"name": "computer",
+			"input": {
+				"action": "left_click_drag",
+				"coordinate": [
+					648,
+					315
+				]
+			}
+		},
+		{
+			"turn": 3,
+			"name": "computer",
+			"input": {
+				"action": "get_screenshot"
+			}
+		},
+		{
+			"turn": 4,
+			"name": "computer",
+			"input": {
+				"action": "get_screenshot"
+			}
+		},
+		{
+			"turn": 5,
+			"name": "computer",
+			"input": {
+				"action": "mouse_move",
+				"coordinate": [
+					900,
+					315
+				]
+			}
+		},
+		{
+			"turn": 5,
+			"name": "computer",
+			"input": {
+				"action": "left_click_drag",
+				"coordinate": [
+					648,
+					315
+				]
+			}
+		},
+		{
+			"turn": 5,
+			"name": "computer",
+			"input": {
+				"action": "get_screenshot"
+			}
+		},
+		{
+			"turn": 5,
+			"name": "computer",
+			"input": {
+				"action": "double_click",
+				"coordinate": [
+					648,
+					315
+				]
+			}
+		},
+		{
+			"turn": 5,
+			"name": "computer",
+			"input": {
+				"action": "get_screenshot"
+			}
+		},
+		{
+			"turn": 6,
+			"name": "computer",
+			"input": {
+				"action": "get_screenshot"
+			}
+		},
+		{
+			"turn": 7,
+			"name": "computer",
+			"input": {
+				"action": "left_click",
+				"coordinate": [
+					533,
+					268
+				]
+			}
+		},
+		{
+			"turn": 7,
+			"name": "computer",
+			"input": {
+				"action": "get_screenshot"
+			}
+		}
+	],
+	"modelSeconds": 13.196756900000151,
+	"toolSeconds": 9.906718899999746,
+	"tokens": {
+		"input": 18,
+		"cacheWrite": 14757,
+		"cacheRead": 58514,
+		"output": 1387
+	},
+	"cost": 0.0566499,
+	"effort": "medium",
+	"commit": "2feb025",
+	"finished": "2026-12-23T01:46:15.123Z"
+}

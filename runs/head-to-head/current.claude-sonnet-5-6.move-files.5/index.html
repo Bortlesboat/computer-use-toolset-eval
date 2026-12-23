@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>current, Sonnet 5.6, move files, try 5</title><link rel="stylesheet" href="../../../style.css"></head>
+<body>
+<p><a href="../../../index.html">All runs</a></p>
+<h1>current, Sonnet 5.6, move files, try 5</h1>
+<p><b class="pass">Passed</b> · 11 calls · 17 s · $0.031</p>
+<blockquote>The Inbox folder is open. Move the two March invoices into the Invoices folder and leave everything else where it is.</blockquote>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-01.png" alt="Screenshot" loading="lazy">
+<p class="thinking">I'm thinking about selecting the two March invoices, but there's no ctrl-click here, so I'm weighing a pattern-select shortcut in PCManFM against just dragging each file one at a time, which is simple enough.
+
+</p>
+<p class="call"><code>left_click_drag 900, 330</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-02.png" alt="Screenshot" loading="lazy">
+<p class="thinking">I'll start the drag from where the cursor currently sits, so I need to move to the file first and then drag it onto the folder. The earlier attempt from may-1 to march-1 had no effect because it was dropped onto the file, so I'll do a mouse move before the drag this time.
+
+</p>
+<p class="call"><code>mouse_move 900, 320</code></p>
+<p class="call"><code>left_click_drag 648, 318</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-03.png" alt="Screenshot" loading="lazy">
+<p class="call"><code>mouse_move 900, 320</code></p>
+<p class="call"><code>left_click_drag 648, 318</code></p>
+<p class="call"><code>double_click 648, 318</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-04.png" alt="Screenshot" loading="lazy">
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-05.png" alt="Screenshot" loading="lazy">
+<p class="assistant">I moved `invoice-march-1.txt` and `invoice-march-2.txt` into the Invoices folder, and opened the folder to confirm both are there. It contains just those two files.
+
+I didn't move anything else. The file window is now showing the Invoices folder.</p>
+</body></html>

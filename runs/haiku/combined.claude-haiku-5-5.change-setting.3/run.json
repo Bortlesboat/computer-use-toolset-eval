@@ -1,0 +1,133 @@
+{
+	"shape": "combined",
+	"model": "claude-haiku-5-5",
+	"task": "change-setting",
+	"attempt": 3,
+	"pass": true,
+	"saw": "true uint32 3",
+	"stop": "end_turn",
+	"turns": 7,
+	"calls": [
+		{
+			"turn": 1,
+			"name": "get_screenshot",
+			"input": {}
+		},
+		{
+			"turn": 2,
+			"name": "left_click",
+			"input": {
+				"coordinate": [
+					612,
+					243
+				]
+			}
+		},
+		{
+			"turn": 2,
+			"name": "get_screenshot",
+			"input": {}
+		},
+		{
+			"turn": 3,
+			"name": "left_click",
+			"input": {
+				"coordinate": [
+					650,
+					301
+				]
+			}
+		},
+		{
+			"turn": 3,
+			"name": "left_click",
+			"input": {
+				"coordinate": [
+					662,
+					243
+				]
+			}
+		},
+		{
+			"turn": 3,
+			"name": "get_screenshot",
+			"input": {}
+		},
+		{
+			"turn": 4,
+			"name": "left_click",
+			"input": {
+				"coordinate": [
+					672,
+					300
+				]
+			}
+		},
+		{
+			"turn": 4,
+			"name": "get_screenshot",
+			"input": {}
+		},
+		{
+			"turn": 5,
+			"name": "left_click",
+			"input": {
+				"coordinate": [
+					878,
+					319
+				]
+			}
+		},
+		{
+			"turn": 5,
+			"name": "left_click",
+			"input": {
+				"coordinate": [
+					662,
+					243
+				]
+			}
+		},
+		{
+			"turn": 5,
+			"name": "left_click",
+			"input": {
+				"coordinate": [
+					672,
+					300
+				]
+			}
+		},
+		{
+			"turn": 5,
+			"name": "get_screenshot",
+			"input": {}
+		},
+		{
+			"turn": 6,
+			"name": "key",
+			"input": {
+				"text": "Escape"
+			}
+		},
+		{
+			"turn": 6,
+			"name": "key",
+			"input": {
+				"text": "Escape"
+			}
+		}
+	],
+	"modelSeconds": 7.004502499999944,
+	"toolSeconds": 9.310653000000167,
+	"tokens": {
+		"input": 16,
+		"cacheWrite": 12003,
+		"cacheRead": 42826,
+		"output": 801
+	},
+	"cost": 0.002330735,
+	"effort": "medium",
+	"commit": "0eb2061",
+	"finished": "2026-12-23T02:29:21.713Z"
+}

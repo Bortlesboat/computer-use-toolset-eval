@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>waits, Sonnet 5.6, move files, try 1</title><link rel="stylesheet" href="../../../style.css"></head>
+<body>
+<p><a href="../../../index.html">All runs</a></p>
+<h1>waits, Sonnet 5.6, move files, try 1</h1>
+<p><b class="pass">Passed</b> · 10 calls · 16 s · $0.026</p>
+<blockquote>The Inbox folder is open. Move the two March invoices into the Invoices folder and leave everything else where it is.</blockquote>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-01.png" alt="Screenshot" loading="lazy">
+<p class="thinking">I can't select multiple files with ctrl-click here, so I'm considering PCManFM's Select by Pattern option or dragging each file onto the Invoices folder one at a time.
+
+</p>
+<p class="call"><code>left_click_drag 900, 327</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-02.png" alt="Screenshot" loading="lazy">
+<p class="thinking">I need to move to the source first, since the drag starts from wherever the cursor currently is. Then I'll drag it to Invoices. My earlier attempt dropped may-1 onto march-1, which is a file, so nothing moved. That's a good sign, and I'll verify it again.
+
+</p>
+<p class="call"><code>mouse_move 900, 320</code></p>
+<p class="call"><code>left_click_drag 648, 318</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-03.png" alt="Screenshot" loading="lazy">
+<p class="call"><code>mouse_move 900, 320</code></p>
+<p class="call"><code>left_click_drag 648, 318</code></p>
+<p class="call"><code>double_click 648, 318</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-04.png" alt="Screenshot" loading="lazy">
+<p class="assistant">I moved `invoice-march-1.txt` and `invoice-march-2.txt` into the Invoices folder, and opened it to confirm both are there. Everything else is still in Inbox, including the other March files (agenda, photo and receipt) and the February and May invoices.
+
+The file window is currently showing the Invoices folder.</p>
+</body></html>

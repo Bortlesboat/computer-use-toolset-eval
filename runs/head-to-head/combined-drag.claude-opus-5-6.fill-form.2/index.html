@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>combined-drag, Opus 5.6, fill in a form, try 2</title><link rel="stylesheet" href="../../../style.css"></head>
+<body>
+<p><a href="../../../index.html">All runs</a></p>
+<h1>combined-drag, Opus 5.6, fill in a form, try 2</h1>
+<p><b class="pass">Passed</b> · 15 calls · 13 s · $0.021</p>
+<blockquote>The browser is open on a sign-up form for a workshop. Fill it in and send it. Name: Robin Ellery. Email: robin.ellery@example.com. Workshop: Gear tuning. Experience: Some. They want to say &quot;I will bring a tandem.&quot; and need to borrow tools. They don't want the newsletter.</blockquote>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-01.png" alt="Screenshot" loading="lazy">
+<p class="call"><code>left_click 571, 231</code></p>
+<p class="call"><code>type “Robin Ellery”</code></p>
+<p class="call"><code>left_click 571, 299</code></p>
+<p class="call"><code>type “robin.ellery@example.com”</code></p>
+<p class="call"><code>key “Tab”</code></p>
+<p class="call"><code>type “Gear”</code></p>
+<p class="call"><code>left_click 413, 457</code></p>
+<p class="call"><code>left_click 571, 569</code></p>
+<p class="call"><code>type “I will bring a tandem.”</code></p>
+<p class="call"><code>left_click 412, 624</code></p>
+<p class="call"><code>left_click 412, 646</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-02.png" alt="Screenshot" loading="lazy">
+<p class="call"><code>left_click 451, 698</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-03.png" alt="Screenshot" loading="lazy">
+<p class="assistant">Done. Robin Ellery is signed up for the Gear tuning workshop, and the site confirmed it with &quot;You are signed up. See you on Saturday.&quot;
+
+The form went in with experience set to Some, the note &quot;I will bring a tandem.&quot;, and the box for borrowing tools ticked. The newsletter box was ticked by default, so I unticked it before sending.</p>
+</body></html>

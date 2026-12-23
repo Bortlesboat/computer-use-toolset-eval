@@ -1,0 +1,129 @@
+{
+	"shape": "wait-argument",
+	"model": "claude-sonnet-5-6",
+	"task": "move-files",
+	"attempt": 2,
+	"pass": true,
+	"saw": "./Invoices/invoice-march-1.txt ./Invoices/invoice-march-2.txt ./agenda-march.txt ./invoice-february-1.txt ./invoice-may-1.txt ./photo-march.txt ./receipt-march.txt",
+	"stop": "end_turn",
+	"turns": 6,
+	"calls": [
+		{
+			"turn": 1,
+			"name": "computer",
+			"input": {
+				"action": "get_screenshot"
+			}
+		},
+		{
+			"turn": 2,
+			"name": "computer",
+			"input": {
+				"action": "left_click_drag",
+				"coordinate": [
+					900,
+					320
+				]
+			}
+		},
+		{
+			"turn": 2,
+			"name": "computer",
+			"input": {
+				"action": "get_screenshot",
+				"wait_ms": 1000
+			}
+		},
+		{
+			"turn": 3,
+			"name": "computer",
+			"input": {
+				"action": "mouse_move",
+				"coordinate": [
+					900,
+					320
+				]
+			}
+		},
+		{
+			"turn": 3,
+			"name": "computer",
+			"input": {
+				"action": "left_click_drag",
+				"coordinate": [
+					648,
+					320
+				]
+			}
+		},
+		{
+			"turn": 3,
+			"name": "computer",
+			"input": {
+				"action": "get_screenshot",
+				"wait_ms": 1500
+			}
+		},
+		{
+			"turn": 4,
+			"name": "computer",
+			"input": {
+				"action": "mouse_move",
+				"coordinate": [
+					900,
+					320
+				]
+			}
+		},
+		{
+			"turn": 4,
+			"name": "computer",
+			"input": {
+				"action": "left_click_drag",
+				"coordinate": [
+					648,
+					320
+				]
+			}
+		},
+		{
+			"turn": 4,
+			"name": "computer",
+			"input": {
+				"action": "get_screenshot",
+				"wait_ms": 1500
+			}
+		},
+		{
+			"turn": 5,
+			"name": "computer",
+			"input": {
+				"action": "double_click",
+				"coordinate": [
+					648,
+					320
+				]
+			}
+		},
+		{
+			"turn": 5,
+			"name": "computer",
+			"input": {
+				"action": "get_screenshot",
+				"wait_ms": 1500
+			}
+		}
+	],
+	"modelSeconds": 10.03516439999998,
+	"toolSeconds": 10.361011200000005,
+	"tokens": {
+		"input": 14,
+		"cacheWrite": 11226,
+		"cacheRead": 27509,
+		"output": 1140
+	},
+	"cost": 0.042243899999999994,
+	"effort": "medium",
+	"commit": "0eb2061",
+	"finished": "2026-12-23T02:51:12.254Z"
+}

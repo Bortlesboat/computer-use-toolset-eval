@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>waits-no-crosshair, Haiku 5.5, move files, try 1</title><link rel="stylesheet" href="../../../style.css"></head>
+<body>
+<p><a href="../../../index.html">All runs</a></p>
+<h1>waits-no-crosshair, Haiku 5.5, move files, try 1</h1>
+<p><b class="pass">Passed</b> · 14 calls · 15 s · $0.002</p>
+<blockquote>The Inbox folder is open. Move the two March invoices into the Invoices folder and leave everything else where it is.</blockquote>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-01.png" alt="Screenshot" loading="lazy">
+<p class="thinking">I'm sorting out which March files count as invoices: invoice-march-1.txt and invoice-march-2.txt, leaving out the photo and the receipt. My plan is to select the two invoices with a click and ctrl-click, cut them with ctrl+x, open the Invoices folder, and paste with ctrl+v, or drag them over instead.
+
+</p>
+<p class="assistant">The two March invoices are invoice-march-1.txt and invoice-march-2.txt. I'll select both, cut them, and paste them into Invoices.</p>
+<p class="call"><code>left_click 900, 320</code></p>
+<p class="call"><code>left_click 648, 400 “ctrl”</code></p>
+<p class="call"><code>key “ctrl+x”</code></p>
+<p class="call"><code>double_click 648, 320</code></p>
+<p class="call"><code>key “ctrl+v”</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-02.png" alt="Screenshot" loading="lazy">
+<p class="thinking">I'm only seeing invoice-march-1.txt in the Invoices folder, so I'm wondering whether invoice-march-2 was ever pasted. The single item might mean the ctrl-click didn't register and only one file got cut. I'll check the Inbox next and then go back to the parent folder.
+
+</p>
+<p class="assistant">Only invoice-march-1.txt reached Invoices, so the second file may not have been selected. I'll go back to Inbox to check.</p>
+<p class="call"><code>left_click 616, 268</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-03.png" alt="Screenshot" loading="lazy">
+<p class="thinking">The invoice-march-2 file is still in Inbox, so I'll drag it to the Invoices folder at 648,315. Cut and paste would work too, but dragging is simpler, so I'll go with that and check the pasted file afterward.
+
+</p>
+<p class="assistant">invoice-march-1.txt moved, but invoice-march-2.txt is still in Inbox. I'll move that one now.</p>
+<p class="call"><code>left_click 900, 320</code></p>
+<p class="call"><code>key “ctrl+x”</code></p>
+<p class="call"><code>double_click 648, 320</code></p>
+<p class="call"><code>key “ctrl+v”</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-04.png" alt="Screenshot" loading="lazy">
+<p class="assistant">Both March invoices are now in the Invoices folder: invoice-march-1.txt and invoice-march-2.txt. The Inbox has the other six items left in place: agenda-march.txt, invoice-february-1.txt, invoice-may-1.txt, photo-march.txt, receipt-march.txt, and the Invoices folder itself.</p>
+</body></html>

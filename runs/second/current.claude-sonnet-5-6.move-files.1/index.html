@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>current, Sonnet 5.6, move files, try 1</title><link rel="stylesheet" href="../../../style.css"></head>
+<body>
+<p><a href="../../../index.html">All runs</a></p>
+<h1>current, Sonnet 5.6, move files, try 1</h1>
+<p><b class="pass">Passed</b> · 20 calls · 27 s · $0.078</p>
+<blockquote>The Inbox folder is open. Move the two March invoices into the Invoices folder and leave everything else where it is.</blockquote>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-01.png" alt="Screenshot" loading="lazy">
+<p class="thinking">I'm weighing how to select the two invoice files without a ctrl-click tool. PCManFM might have a select-by-pattern option, and if not, I can just drag them one at a time.
+
+</p>
+<p class="call"><code>left_click_drag 900, 327</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-02.png" alt="Screenshot" loading="lazy">
+<p class="thinking">I'll move the cursor to the source first, since the drag starts from wherever it currently sits. Then I'll drag over to Invoices and confirm that May is still in place.
+
+</p>
+<p class="call"><code>mouse_move 900, 320</code></p>
+<p class="call"><code>left_click_drag 648, 320</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-03.png" alt="Screenshot" loading="lazy">
+<p class="thinking">The drag may not have registered or the view may just be stale. I could fall back to cutting it, selecting the item, pressing ctrl+x, opening Invoices, and pasting with ctrl+v. Otherwise I'll wait a moment and check again.
+
+</p>
+<p class="assistant">The drag didn't move the file, so I'll use cut and paste instead.</p>
+<p class="call"><code>key “ctrl+x”</code></p>
+<p class="call"><code>double_click 648, 320</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-04.png" alt="Screenshot" loading="lazy">
+<p class="thinking">The first file is already gone, so the drag must have worked even though the view hadn't refreshed. The ctrl+x may have had nothing to cut. The window is now heading to Invoices, and the second file is at (900,320). I'm not sure the earlier ctrl+x actually selected anything, so I want to check that before going further.
+
+</p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-05.png" alt="Screenshot" loading="lazy">
+<p class="thinking">I'm going back to drag march-2 now.
+
+</p>
+<p class="call"><code>left_click 617, 268</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-06.png" alt="Screenshot" loading="lazy">
+<p class="call"><code>mouse_move 900, 320</code></p>
+<p class="call"><code>left_click_drag 648, 320</code></p>
+<p class="call"><code>double_click 648, 320</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-07.png" alt="Screenshot" loading="lazy">
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-08.png" alt="Screenshot" loading="lazy">
+<p class="thinking">Both changes are in, so next I'll go back to the Inbox to check that they went through.
+
+</p>
+<p class="call"><code>left_click 617, 268</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-09.png" alt="Screenshot" loading="lazy">
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-10.png" alt="Screenshot" loading="lazy">
+<p class="assistant">Done. `invoice-march-1.txt` and `invoice-march-2.txt` are now in `Inbox/Invoices`, and I checked both folders afterwards.
+
+Everything else is still in the Inbox: `agenda-march.txt`, `invoice-february-1.txt`, `invoice-may-1.txt`, `photo-march.txt` and `receipt-march.txt`.</p>
+</body></html>

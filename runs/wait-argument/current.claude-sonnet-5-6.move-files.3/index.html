@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>current, Sonnet 5.6, move files, try 3</title><link rel="stylesheet" href="../../../style.css"></head>
+<body>
+<p><a href="../../../index.html">All runs</a></p>
+<h1>current, Sonnet 5.6, move files, try 3</h1>
+<p><b class="pass">Passed</b> · 24 calls · 31 s · $0.067</p>
+<blockquote>The Inbox folder is open. Move the two March invoices into the Invoices folder and leave everything else where it is.</blockquote>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-01.png" alt="Screenshot" loading="lazy">
+<p class="thinking">I'm going to select invoice-march-1, then ctrl-click march-2 to add it. If ctrl-click isn't supported, I could try the keyboard route, or use Ctrl+S &quot;select by pattern&quot; in PCManFM or Thunar. Failing that, I'd drag each file one at a time.
+
+</p>
+<p class="call"><code>left_click 900, 330</code></p>
+<p class="call"><code>left_click_drag 648, 320</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-02.png" alt="Screenshot" loading="lazy">
+<p class="thinking">The double-click registered as a click followed by a drag press, so I'm cancelling it.
+
+</p>
+<p class="call"><code>left_click 796, 581</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-03.png" alt="Screenshot" loading="lazy">
+<p class="thinking">I'll try the drag by first moving the mouse to the start point, then dragging, without clicking beforehand.
+
+</p>
+<p class="call"><code>mouse_move 900, 320</code></p>
+<p class="call"><code>left_click_drag 648, 320</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-04.png" alt="Screenshot" loading="lazy">
+<p class="thinking">The drag didn't register, so I'll try the keyboard instead: select the file, cut it, open the Invoices folder, and paste. The file I need, march-1, is already selected, so I can go ahead with that.
+
+</p>
+<p class="call"><code>key “ctrl+x”</code></p>
+<p class="call"><code>double_click 648, 320</code></p>
+<p class="call"><code>key “ctrl+v”</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-05.png" alt="Screenshot" loading="lazy">
+<p class="call"><code>key “alt+Up”</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-06.png" alt="Screenshot" loading="lazy">
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-07.png" alt="Screenshot" loading="lazy">
+<p class="call"><code>left_click 900, 330</code></p>
+<p class="call"><code>key “ctrl+x”</code></p>
+<p class="call"><code>double_click 648, 320</code></p>
+<p class="call"><code>key “ctrl+v”</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-08.png" alt="Screenshot" loading="lazy">
+<p class="thinking">I need to go back to the Inbox and check that.
+
+</p>
+<p class="call"><code>key “alt+Up”</code></p>
+<p class="call"><code>mouse_move 800, 520</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-09.png" alt="Screenshot" loading="lazy">
+<p class="assistant">Done. I moved `invoice-march-1.txt` and `invoice-march-2.txt` into the Invoices folder, and checked that both are there.
+
+The Inbox still has the Invoices folder plus `agenda-march.txt`, `invoice-february-1.txt`, `invoice-may-1.txt`, `photo-march.txt` and `receipt-march.txt`.
+
+One side effect: my first drag attempt opened a &quot;Choose Application&quot; dialog for a text file. I cancelled it, so no default application was changed.</p>
+</body></html>

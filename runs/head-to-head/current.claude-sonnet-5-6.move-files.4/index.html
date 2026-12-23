@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>current, Sonnet 5.6, move files, try 4</title><link rel="stylesheet" href="../../../style.css"></head>
+<body>
+<p><a href="../../../index.html">All runs</a></p>
+<h1>current, Sonnet 5.6, move files, try 4</h1>
+<p><b class="pass">Passed</b> · 12 calls · 23 s · $0.052</p>
+<blockquote>The Inbox folder is open. Move the two March invoices into the Invoices folder and leave everything else where it is.</blockquote>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-01.png" alt="Screenshot" loading="lazy">
+<p class="thinking">I'm weighing how to select the two invoice files. Ctrl-clicking may not be available, so I'm checking whether Ctrl+S, select by pattern, works in this file manager: it does in Thunar but probably not in PCManFM. If it doesn't, I'll just drag each file one at a time.
+
+</p>
+<p class="call"><code>left_click_drag 900, 328</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-02.png" alt="Screenshot" loading="lazy">
+<p class="thinking">I tried a drag from the May-1 cursor position to the March-1 spot, but it dropped onto a file and nothing changed, so the list still shows 8 items. Now I'll drag from the current cursor position, which is at March-1, over to Invoices.
+
+</p>
+<p class="call"><code>left_click_drag 648, 320</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-03.png" alt="Screenshot" loading="lazy">
+<p class="thinking">The screen might not have refreshed yet, so I'll take another screenshot before deciding anything.
+
+</p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-04.png" alt="Screenshot" loading="lazy">
+<p class="thinking">The march-2 marker is now at position (900, 328).
+
+</p>
+<p class="call"><code>mouse_move 900, 328</code></p>
+<p class="call"><code>left_click_drag 648, 320</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-05.png" alt="Screenshot" loading="lazy">
+<p class="call"><code>double_click 648, 320</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-06.png" alt="Screenshot" loading="lazy">
+<p class="thinking">The status shows 6 items, but that probably matches the old Inbox count, so it may be stale. I'll hold off and wait for a fresher reading.
+
+</p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-07.png" alt="Screenshot" loading="lazy">
+<p class="assistant">I moved `invoice-march-1.txt` and `invoice-march-2.txt` into the Invoices folder. I opened the folder afterwards and both are there.
+
+Everything else stayed in Inbox, including the February and May invoices and the other March files (agenda, photo and receipt). The file window is currently showing the Invoices folder.</p>
+</body></html>

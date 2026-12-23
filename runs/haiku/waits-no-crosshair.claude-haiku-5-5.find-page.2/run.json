@@ -1,0 +1,142 @@
+{
+	"shape": "waits-no-crosshair",
+	"model": "claude-haiku-5-5",
+	"task": "find-page",
+	"attempt": 2,
+	"pass": true,
+	"saw": "/stores/oakdale/hours",
+	"stop": "end_turn",
+	"turns": 8,
+	"calls": [
+		{
+			"turn": 1,
+			"name": "computer",
+			"input": {
+				"action": "get_screenshot"
+			}
+		},
+		{
+			"turn": 2,
+			"name": "computer",
+			"input": {
+				"action": "left_click",
+				"coordinate": [
+					354,
+					100
+				]
+			}
+		},
+		{
+			"turn": 2,
+			"name": "computer",
+			"input": {
+				"action": "get_screenshot"
+			}
+		},
+		{
+			"turn": 3,
+			"name": "computer",
+			"input": {
+				"action": "scroll",
+				"coordinate": [
+					730,
+					500
+				],
+				"text": "down:500"
+			}
+		},
+		{
+			"turn": 3,
+			"name": "computer",
+			"input": {
+				"action": "get_screenshot"
+			}
+		},
+		{
+			"turn": 4,
+			"name": "computer",
+			"input": {
+				"action": "scroll",
+				"coordinate": [
+					730,
+					500
+				],
+				"text": "down:500"
+			}
+		},
+		{
+			"turn": 4,
+			"name": "computer",
+			"input": {
+				"action": "get_screenshot"
+			}
+		},
+		{
+			"turn": 5,
+			"name": "computer",
+			"input": {
+				"action": "scroll",
+				"coordinate": [
+					730,
+					500
+				],
+				"text": "down:300"
+			}
+		},
+		{
+			"turn": 5,
+			"name": "computer",
+			"input": {
+				"action": "get_screenshot"
+			}
+		},
+		{
+			"turn": 6,
+			"name": "computer",
+			"input": {
+				"action": "left_click",
+				"coordinate": [
+					446,
+					600
+				]
+			}
+		},
+		{
+			"turn": 6,
+			"name": "computer",
+			"input": {
+				"action": "get_screenshot"
+			}
+		},
+		{
+			"turn": 7,
+			"name": "computer",
+			"input": {
+				"action": "left_click",
+				"coordinate": [
+					560,
+					210
+				]
+			}
+		},
+		{
+			"turn": 7,
+			"name": "computer",
+			"input": {
+				"action": "get_screenshot"
+			}
+		}
+	],
+	"modelSeconds": 7.531315299999436,
+	"toolSeconds": 19.42264800000004,
+	"tokens": {
+		"input": 18,
+		"cacheWrite": 9152,
+		"cacheRead": 53518,
+		"output": 979
+	},
+	"cost": 0.00217048,
+	"effort": "medium",
+	"commit": "0eb2061",
+	"finished": "2026-12-23T02:30:06.432Z"
+}

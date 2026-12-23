@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>combined-drag, Sonnet 5.6, move files, try 5</title><link rel="stylesheet" href="../../../style.css"></head>
+<body>
+<p><a href="../../../index.html">All runs</a></p>
+<h1>combined-drag, Sonnet 5.6, move files, try 5</h1>
+<p><b class="pass">Passed</b> · 6 calls · 13 s · $0.027</p>
+<blockquote>The Inbox folder is open. Move the two March invoices into the Invoices folder and leave everything else where it is.</blockquote>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-01.png" alt="Screenshot" loading="lazy">
+<p class="thinking">I'm checking whether I can select both files with ctrl-click, which doesn't seem to work here, so I'll look at pattern selection or just dragging each file onto the folder, since dragging is simplest. I also want to see whether the file contents matter, but the &quot;March invoices&quot; names already tell me what they are, so that's fine.
+
+</p>
+<p class="call"><code>left_click_drag 900, 320 → 648, 320</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-02.png" alt="Screenshot" loading="lazy">
+<p class="call"><code>left_click_drag 900, 320 → 648, 320</code></p>
+<p class="call"><code>double_click 648, 320</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-03.png" alt="Screenshot" loading="lazy">
+<p class="assistant">I moved the two March invoices, `invoice-march-1.txt` and `invoice-march-2.txt`, into the Invoices folder. I opened the folder afterwards and both are there.
+
+I didn't move anything else, so the February and May invoices and the other March files (agenda, photo and receipt) are still in Inbox. The file window is now showing the Invoices folder.</p>
+</body></html>

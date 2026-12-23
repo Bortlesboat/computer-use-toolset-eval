@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>current, Haiku 5.5, move files, try 2</title><link rel="stylesheet" href="../../../style.css"></head>
+<body>
+<p><a href="../../../index.html">All runs</a></p>
+<h1>current, Haiku 5.5, move files, try 2</h1>
+<p><b class="pass">Passed</b> · 19 calls · 22 s · $0.003</p>
+<blockquote>The Inbox folder is open. Move the two March invoices into the Invoices folder and leave everything else where it is.</blockquote>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-01.png" alt="Screenshot" loading="lazy">
+<p class="thinking">I'm sorting out which two March invoices to pick, leaving out the photo, receipt and agenda files. I'll select the two invoice files and move them into the Invoices folder, either by dragging or by cutting and pasting. I'm weighing whether cutting is the better option.
+
+I'm weighing drag versus cut and paste for moving the two invoice files, and I'm leaning toward cut and paste.
+
+</p>
+<p class="assistant">The two March invoices are `invoice-march-1.txt` and `invoice-march-2.txt`. I'll select both and cut them.</p>
+<p class="call"><code>left_click 900, 330</code></p>
+<p class="call"><code>left_click 648, 400</code></p>
+<p class="call"><code>key “ctrl+x”</code></p>
+<p class="thinking">I clicked the second item without holding Ctrl, so my selection probably replaced the first one and only one item is selected. I need to check that.
+
+</p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-02.png" alt="Screenshot" loading="lazy">
+<p class="thinking">I've got only invoice-march-2 selected and cut, so the cut may have hit just that one file. Next I'll ctrl+click invoice-march-1 to add it to the selection and cut again.
+
+</p>
+<p class="assistant">Only `invoice-march-2.txt` is selected. I'll add `invoice-march-1.txt` with Ctrl+click and cut again.</p>
+<p class="call"><code>left_click 900, 330 “ctrl”</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-03.png" alt="Screenshot" loading="lazy">
+<p class="thinking">I tried a ctrl-click to add the second file, but it seems to have replaced the selection instead. The modifier may not have registered. Selecting both isn't an option since they aren't next to each other, so I'll move them one at a time with cut and paste. invoice-march-1 is selected now, so I'll cut it, open Invoices, and paste it there.
+
+Next I'll drag march-2 into the Invoices folder and check whether that's faster than cutting and pasting it.
+
+</p>
+<p class="assistant">The Ctrl+click replaced the selection instead of adding to it, so I'll move the two files one at a time. Starting with `invoice-march-1.txt`, which is selected now.</p>
+<p class="call"><code>key “ctrl+x”</code></p>
+<p class="call"><code>double_click 648, 315</code></p>
+<p class="call"><code>key “ctrl+v”</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-04.png" alt="Screenshot" loading="lazy">
+<p class="thinking">I'm going back to the Inbox, either with alt+Left or by clicking the up arrow at (617,268).
+
+</p>
+<p class="assistant">`invoice-march-1.txt` is now in Invoices. Next I'll go back to Inbox for `invoice-march-2.txt`.</p>
+<p class="call"><code>left_click 617, 268</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-05.png" alt="Screenshot" loading="lazy">
+<p class="thinking">The folder view shows &quot;1 item&quot; but appears empty, so it may still be loading. I'll take another screenshot to check.
+
+</p>
+<p class="assistant">The Inbox view looks empty, which may just be a loading delay. I'll take another screenshot to check.</p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-06.png" alt="Screenshot" loading="lazy">
+<p class="assistant">Inbox now shows 7 items, and `invoice-march-2.txt` is at the top right. I'll select it, cut it, and paste it into Invoices.</p>
+<p class="call"><code>left_click 900, 320</code></p>
+<p class="call"><code>key “ctrl+x”</code></p>
+<p class="call"><code>double_click 648, 315</code></p>
+<p class="call"><code>key “ctrl+v”</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-07.png" alt="Screenshot" loading="lazy">
+<p class="assistant">Both March invoices, `invoice-march-1.txt` and `invoice-march-2.txt`, are now in the Invoices folder. The other files stayed in Inbox, which now shows 6 items plus the Invoices folder.</p>
+</body></html>

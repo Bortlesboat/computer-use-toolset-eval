@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>hybrid, Haiku 5.5, fill in a form, try 2</title><link rel="stylesheet" href="../../../style.css"></head>
+<body>
+<p><a href="../../../index.html">All runs</a></p>
+<h1>hybrid, Haiku 5.5, fill in a form, try 2</h1>
+<p><b class="pass">Passed</b> · 19 calls · 17 s · $0.003</p>
+<blockquote>The browser is open on a sign-up form for a workshop. Fill it in and send it. Name: Robin Ellery. Email: robin.ellery@example.com. Workshop: Gear tuning. Experience: Some. They want to say &quot;I will bring a tandem.&quot; and need to borrow tools. They don't want the newsletter.</blockquote>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-01.png" alt="Screenshot" loading="lazy">
+<p class="call"><code>left_click 571, 230</code></p>
+<p class="call"><code>type “Robin Ellery”</code></p>
+<p class="call"><code>left_click 571, 298</code></p>
+<p class="call"><code>type “robin.ellery@example.com”</code></p>
+<p class="call"><code>left_click 563, 367</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<pre class="error">MCP error -32602: Input validation error: Invalid arguments for tool input: Invalid option: expected one of &quot;key&quot;|&quot;type&quot;|&quot;mouse_move&quot;|&quot;left_click&quot;|&quot;left_click_drag&quot;|&quot;right_click&quot;|&quot;middle_click&quot;|&quot;double_click&quot;|&quot;scroll&quot;|&quot;get_cursor_position&quot; at action</pre>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-02.png" alt="Screenshot" loading="lazy">
+<p class="call"><code>left_click 452, 464</code></p>
+<p class="call"><code>left_click 413, 456</code></p>
+<p class="call"><code>left_click 571, 568</code></p>
+<p class="call"><code>type “I will bring a tandem.”</code></p>
+<p class="call"><code>left_click 412, 623</code></p>
+<p class="call"><code>left_click 412, 645</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-03.png" alt="Screenshot" loading="lazy">
+<p class="assistant">The newsletter box appears unchecked now, but the cursor is covering it. I'll move the mouse away and confirm before submitting.</p>
+<p class="call"><code>mouse_move 900, 600</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-04.png" alt="Screenshot" loading="lazy">
+<p class="assistant">All fields are correct. Submitting now.</p>
+<p class="call"><code>left_click 450, 697</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-05.png" alt="Screenshot" loading="lazy">
+<p class="thinking">The page title now reads &quot;Thank you - Harbor Cycles,&quot; even though the form is still showing, so the submission most likely went through. I'll report it as done and note that the form still being visible is worth mentioning.
+
+</p>
+<p class="assistant">I submitted the workshop sign-up for Robin Ellery. The form was filled in as you asked:
+
+- **Name:** Robin Ellery
+- **Email:** robin.ellery@example.com
+- **Workshop:** Gear tuning
+- **Experience:** Some
+- **Note:** &quot;I will bring a tandem.&quot;
+- **Borrow tools:** checked
+- **Newsletter:** unchecked
+
+The window title changed to &quot;Thank you - Harbor Cycles&quot;, which suggests the submission went through. The page still shows the filled-in form, though, so I can't fully confirm it from the screen.</p>
+</body></html>

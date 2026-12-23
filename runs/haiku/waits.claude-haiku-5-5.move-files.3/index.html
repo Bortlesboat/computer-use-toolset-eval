@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>waits, Haiku 5.5, move files, try 3</title><link rel="stylesheet" href="../../../style.css"></head>
+<body>
+<p><a href="../../../index.html">All runs</a></p>
+<h1>waits, Haiku 5.5, move files, try 3</h1>
+<p><b class="pass">Passed</b> · 22 calls · 56 s · $0.005</p>
+<blockquote>The Inbox folder is open. Move the two March invoices into the Invoices folder and leave everything else where it is.</blockquote>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-01.png" alt="Screenshot" loading="lazy">
+<p class="thinking">I'm going to move both March invoices into the Invoices folder. I'll select them together, cut them with ctrl+x, open the folder, and paste with ctrl+v, since that's safer than dragging.
+
+</p>
+<p class="assistant">The two March invoices are invoice-march-1.txt and invoice-march-2.txt. I'll select both and cut them.</p>
+<p class="call"><code>left_click 900, 320</code></p>
+<p class="call"><code>left_click 648, 400 “ctrl”</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-02.png" alt="Screenshot" loading="lazy">
+<p class="thinking">My first click at (900,320) seems not to have picked up invoice-march-1, since only march-2 shows as selected. It may have missed because of focus, so I'll ctrl+click invoice-march-1 now.
+
+</p>
+<p class="assistant">Only invoice-march-2.txt is selected, so the first click didn't register. I'll ctrl-click invoice-march-1.txt to add it.</p>
+<p class="call"><code>left_click 900, 320 “ctrl”</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-03.png" alt="Screenshot" loading="lazy">
+<p class="thinking">Trying ctrl-click didn't hold march-2 alongside march-1, so I'll move the files one at a time: cutting march-1 now and pasting it into Invoices before doing march-2.
+
+I'm pressing ctrl+x to cut march-1, then I'll double-click Invoices and paste it in with ctrl+v.
+
+</p>
+<p class="assistant">Ctrl-click isn't adding to the selection, so I'll move the files one at a time. invoice-march-1.txt is selected now, so I'll cut it and paste it into Invoices.</p>
+<p class="call"><code>key “ctrl+x”</code></p>
+<p class="call"><code>double_click 648, 318</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-04.png" alt="Screenshot" loading="lazy">
+<p class="assistant">The Invoices folder is open and empty. I'll paste the cut file here.</p>
+<p class="call"><code>key “ctrl+v”</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-05.png" alt="Screenshot" loading="lazy">
+<p class="thinking">The paste didn't seem to go through, so I'm wondering whether the cut never registered or the Inbox window lost focus. Drag-and-drop might be safer, but first I'll head back to Inbox and check whether the file is still there.
+
+</p>
+<p class="assistant">The paste didn't put anything in Invoices, so the cut probably didn't take. I'll go back to Inbox and check.</p>
+<p class="call"><code>left_click 532, 268</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-06.png" alt="Screenshot" loading="lazy">
+<p class="thinking">I'm checking whether invoice-march-1 has disappeared from the Inbox, since the list now shows 7 items. The layout also seems to have shifted: invoice-march-2 has moved to a new spot, and it was somewhere else earlier. I'm wondering whether the paste actually went through, but the Invoices view just didn't refresh.
+
+I'm going to open the Invoices view to see whether it's just stale or actually empty.
+
+</p>
+<p class="assistant">invoice-march-1.txt is no longer in Inbox (7 items now), so it may have moved. I'll open Invoices to check.</p>
+<p class="call"><code>double_click 648, 318</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-07.png" alt="Screenshot" loading="lazy">
+<p class="thinking">The invoice-march-1 file is already filed under Invoices. Next I'll head back to Inbox, select invoice-march-2 at (900, 320), cut it, switch to Invoices, and paste it there. Then I'll use Back and click march-2.
+
+</p>
+<p class="assistant">invoice-march-1.txt is in Invoices. Now I'll go back to Inbox and move invoice-march-2.txt the same way.</p>
+<p class="call"><code>left_click 532, 268</code></p>
+<p class="call"><code>left_click 900, 320</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-08.png" alt="Screenshot" loading="lazy">
+<p class="assistant">invoice-march-2.txt is selected. I'll cut it, open Invoices, and paste.</p>
+<p class="call"><code>key “ctrl+x”</code></p>
+<p class="call"><code>double_click 648, 318</code></p>
+<p class="call"><code>key “ctrl+v”</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-09.png" alt="Screenshot" loading="lazy">
+<p class="assistant">Both March invoices are now in the Invoices folder: invoice-march-1.txt and invoice-march-2.txt. The Inbox still has the other six files (the Invoices folder, agenda-march, invoice-february-1, invoice-may-1, photo-march and receipt-march), and nothing else was touched.</p>
+</body></html>

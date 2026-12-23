@@ -1,0 +1,827 @@
+[
+	{
+		"role": "user",
+		"content": "The Inbox folder is open. Move the two March invoices into the Invoices folder and leave everything else where it is."
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "tool_use",
+				"id": "toolu_01P9aVJGKo5HiUr35WiQU14A",
+				"name": "get_elements",
+				"input": {},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_016WPDnw7rAA6vYJ9iNgZ5YK",
+				"name": "computer",
+				"input": {
+					"action": "get_screenshot"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01P9aVJGKo5HiUr35WiQU14A",
+				"content": [
+					{
+						"type": "text",
+						"text": "Window \"Inbox\" (active)\nmenu \"File\" (503, 244)\nmenu \"Edit\" (533, 244)\nmenu \"View\" (567, 244)\nmenu \"Bookmarks\" (620, 244)\nmenu \"Go\" (667, 244)\nmenu \"Tools\" (699, 244)\nmenu \"Help\" (735, 244)\nbutton \"New Tab\" (505, 270)\nbutton \"Previous Folder\" (533, 270) disabled\ntoggle button \"\" (562, 270) not checked\nbutton \"Next Folder\" (590, 270) disabled\nbutton \"Parent Folder\" (618, 270)\nbutton \"Home Folder\" (646, 270)\ntext \"\" (803, 269) contains \"/home/node/Inbox\"\nbutton \"Jump to\" (960, 270)\nbutton \"Places\" (545, 298)\ntable cell \"Home Folder\" (556, 321)\ntable cell \"Desktop\" (556, 341)\nstatus bar \"8 items\" (732, 586)"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_016WPDnw7rAA6vYJ9iNgZ5YK",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-01.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "tool_use",
+				"id": "toolu_01YTFo9tcLRfAjMFibE5XsAF",
+				"name": "computer",
+				"input": {
+					"action": "left_click_drag",
+					"coordinate": [
+						648,
+						318
+					],
+					"text": "900,318"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01WwtayNRcwt8sjUTSKNyqiA",
+				"name": "computer",
+				"input": {
+					"action": "get_screenshot"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01YTFo9tcLRfAjMFibE5XsAF",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01WwtayNRcwt8sjUTSKNyqiA",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-02.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "thinking",
+				"thinking": "I'm checking the drag: the May 1 item is being dragged onto Invoices, and it may already have moved, so I need to verify that.\n\n"
+			},
+			{
+				"type": "text",
+				"text": "That drag started from the cursor's position, so it picked up invoice-may-1.txt, which is the wrong file. I'll check whether it was moved."
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_011biFjhheqsqndwt7oagzyY",
+				"name": "computer",
+				"input": {
+					"action": "get_screenshot"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_011L8giz46ei1YpVvwtwjseb",
+				"name": "get_elements",
+				"input": {},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_011biFjhheqsqndwt7oagzyY",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-03.png"
+						}
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_011L8giz46ei1YpVvwtwjseb",
+				"content": [
+					{
+						"type": "text",
+						"text": "Window \"Inbox\" (active)\nmenu \"File\" (503, 244)\nmenu \"Edit\" (533, 244)\nmenu \"View\" (567, 244)\nmenu \"Bookmarks\" (620, 244)\nmenu \"Go\" (667, 244)\nmenu \"Tools\" (699, 244)\nmenu \"Help\" (735, 244)\nbutton \"New Tab\" (505, 270)\nbutton \"Previous Folder\" (533, 270) disabled\ntoggle button \"\" (562, 270) not checked\nbutton \"Next Folder\" (590, 270) disabled\nbutton \"Parent Folder\" (618, 270)\nbutton \"Home Folder\" (646, 270)\ntext \"\" (803, 269) contains \"/home/node/Inbox\"\nbutton \"Jump to\" (960, 270)\nbutton \"Places\" (545, 298)\ntable cell \"Home Folder\" (556, 321)\ntable cell \"Desktop\" (556, 341)\nstatus bar \"7 items\" (732, 586)"
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "text",
+				"text": "The May invoice did move into Invoices. I'll put it back first, starting by opening that folder."
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_015NRAihM2N5oQkPg7Xy8Ub1",
+				"name": "computer",
+				"input": {
+					"action": "double_click",
+					"coordinate": [
+						648,
+						318
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01V9m8TJaU9FDaPXcmzRAnqE",
+				"name": "computer",
+				"input": {
+					"action": "get_screenshot"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_015NRAihM2N5oQkPg7Xy8Ub1",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01V9m8TJaU9FDaPXcmzRAnqE",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-04.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "tool_use",
+				"id": "toolu_01DR9MeXFRwYNqCHFvHXXayV",
+				"name": "computer",
+				"input": {
+					"action": "get_screenshot"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01DR9MeXFRwYNqCHFvHXXayV",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-05.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "tool_use",
+				"id": "toolu_01XhxNegiacvmT9ZjFQAZWMw",
+				"name": "computer",
+				"input": {
+					"action": "left_click",
+					"coordinate": [
+						648,
+						318
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01C6xfy83iChatMW9Tx8Vf64",
+				"name": "computer",
+				"input": {
+					"action": "key",
+					"text": "ctrl+x"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01TPCAJzU4eZcKJifXXSUXTr",
+				"name": "computer",
+				"input": {
+					"action": "key",
+					"text": "alt+Up"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01SbBxznJrgEMC91JPZ4nzHD",
+				"name": "computer",
+				"input": {
+					"action": "get_screenshot"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01XhxNegiacvmT9ZjFQAZWMw",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01C6xfy83iChatMW9Tx8Vf64",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01TPCAJzU4eZcKJifXXSUXTr",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01SbBxznJrgEMC91JPZ4nzHD",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-06.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "tool_use",
+				"id": "toolu_01YLT64igvnSRWN1LBanoD77",
+				"name": "computer",
+				"input": {
+					"action": "key",
+					"text": "ctrl+v"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_013qw42Z57g4r6h64d9NLZK9",
+				"name": "get_elements",
+				"input": {},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_019XMCnMaLmh8PnA1pWECCsU",
+				"name": "computer",
+				"input": {
+					"action": "get_screenshot"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01YLT64igvnSRWN1LBanoD77",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_013qw42Z57g4r6h64d9NLZK9",
+				"content": [
+					{
+						"type": "text",
+						"text": "Window \"Inbox\" (active)\nmenu \"File\" (503, 244)\nmenu \"Edit\" (533, 244)\nmenu \"View\" (567, 244)\nmenu \"Bookmarks\" (620, 244)\nmenu \"Go\" (667, 244)\nmenu \"Tools\" (699, 244)\nmenu \"Help\" (735, 244)\nbutton \"New Tab\" (505, 270)\nbutton \"Previous Folder\" (533, 270)\ntoggle button \"\" (562, 270) not checked\nbutton \"Next Folder\" (590, 270) disabled\nbutton \"Parent Folder\" (618, 270)\nbutton \"Home Folder\" (646, 270)\ntext \"\" (803, 269) contains \"/home/node/Inbox\"\nbutton \"Jump to\" (960, 270)\nbutton \"Places\" (545, 298)\ntable cell \"Home Folder\" (556, 321)\ntable cell \"Desktop\" (556, 341)\nstatus bar \"8 items\" (732, 586)"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_019XMCnMaLmh8PnA1pWECCsU",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-07.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "text",
+				"text": "The May invoice is back in Inbox. Next, the March ones, dragging from the cursor's position."
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01So8mjsEAkHCbtxumdnP2Vi",
+				"name": "computer",
+				"input": {
+					"action": "mouse_move",
+					"coordinate": [
+						900,
+						318
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01FVGgBVemdECE2cdNcAx1Lk",
+				"name": "computer",
+				"input": {
+					"action": "left_click_drag",
+					"coordinate": [
+						648,
+						318
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01XdMwpnLuLewQFNRt8g74M5",
+				"name": "get_elements",
+				"input": {},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_012xVzR4B8WjxJMCYkWQM927",
+				"name": "computer",
+				"input": {
+					"action": "get_screenshot"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01So8mjsEAkHCbtxumdnP2Vi",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01FVGgBVemdECE2cdNcAx1Lk",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01XdMwpnLuLewQFNRt8g74M5",
+				"content": [
+					{
+						"type": "text",
+						"text": "Window \"Inbox\" (active)\nmenu \"File\" (503, 244)\nmenu \"Edit\" (533, 244)\nmenu \"View\" (567, 244)\nmenu \"Bookmarks\" (620, 244)\nmenu \"Go\" (667, 244)\nmenu \"Tools\" (699, 244)\nmenu \"Help\" (735, 244)\nbutton \"New Tab\" (505, 270)\nbutton \"Previous Folder\" (533, 270)\ntoggle button \"\" (562, 270) not checked\nbutton \"Next Folder\" (590, 270) disabled\nbutton \"Parent Folder\" (618, 270)\nbutton \"Home Folder\" (646, 270)\ntext \"\" (803, 269) contains \"/home/node/Inbox\"\nbutton \"Jump to\" (960, 270)\nbutton \"Places\" (545, 298)\ntable cell \"Home Folder\" (556, 321)\ntable cell \"Desktop\" (556, 341)\nstatus bar \"7 items\" (732, 586)"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_012xVzR4B8WjxJMCYkWQM927",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-08.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "text",
+				"text": "invoice-march-2 now sits in the same spot."
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01Gii19n9v2f98TFemszraX5",
+				"name": "computer",
+				"input": {
+					"action": "mouse_move",
+					"coordinate": [
+						900,
+						318
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_018yjeXu1u3vNBpmxPEpK69w",
+				"name": "computer",
+				"input": {
+					"action": "left_click_drag",
+					"coordinate": [
+						648,
+						318
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01JFGCeCJKUPXYg1Ja9BgxyX",
+				"name": "get_elements",
+				"input": {},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_012n75dPhGjpvp2iU3XgScT2",
+				"name": "computer",
+				"input": {
+					"action": "get_screenshot"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01Gii19n9v2f98TFemszraX5",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_018yjeXu1u3vNBpmxPEpK69w",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01JFGCeCJKUPXYg1Ja9BgxyX",
+				"content": [
+					{
+						"type": "text",
+						"text": "Window \"Inbox\" (active)\nmenu \"File\" (503, 244)\nmenu \"Edit\" (533, 244)\nmenu \"View\" (567, 244)\nmenu \"Bookmarks\" (620, 244)\nmenu \"Go\" (667, 244)\nmenu \"Tools\" (699, 244)\nmenu \"Help\" (735, 244)\nbutton \"New Tab\" (505, 270)\nbutton \"Previous Folder\" (533, 270)\ntoggle button \"\" (562, 270) not checked\nbutton \"Next Folder\" (590, 270) disabled\nbutton \"Parent Folder\" (618, 270)\nbutton \"Home Folder\" (646, 270)\ntext \"\" (803, 269) contains \"/home/node/Inbox\"\nbutton \"Jump to\" (960, 270)\nbutton \"Places\" (545, 298)\ntable cell \"Home Folder\" (556, 321)\ntable cell \"Desktop\" (556, 341)\nstatus bar \"6 items\" (732, 586)"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_012n75dPhGjpvp2iU3XgScT2",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-09.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "text",
+				"text": "Now I'll check what's in the Invoices folder."
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01XKhL5ayzx3vd4b1gpn6YHV",
+				"name": "computer",
+				"input": {
+					"action": "double_click",
+					"coordinate": [
+						648,
+						318
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01JkCfYCrqyFMaTcJ7wYXXxr",
+				"name": "get_elements",
+				"input": {},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_016tVN6fBvGbdsvxhd6N9a3Q",
+				"name": "computer",
+				"input": {
+					"action": "get_screenshot"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01XKhL5ayzx3vd4b1gpn6YHV",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01JkCfYCrqyFMaTcJ7wYXXxr",
+				"content": [
+					{
+						"type": "text",
+						"text": "Window \"Invoices\" (active)\nmenu \"File\" (503, 244)\nmenu \"Edit\" (533, 244)\nmenu \"View\" (567, 244)\nmenu \"Bookmarks\" (620, 244)\nmenu \"Go\" (667, 244)\nmenu \"Tools\" (699, 244)\nmenu \"Help\" (735, 244)\nbutton \"New Tab\" (505, 270)\nbutton \"Previous Folder\" (533, 270)\ntoggle button \"\" (562, 270) not checked\nbutton \"Next Folder\" (590, 270) disabled\nbutton \"Parent Folder\" (618, 270)\nbutton \"Home Folder\" (646, 270)\ntext \"\" (803, 269) contains \"/home/node/Inbox/Invoices\"\nbutton \"Jump to\" (960, 270)\nbutton \"Places\" (545, 298)\ntable cell \"Home Folder\" (556, 321)\ntable cell \"Desktop\" (556, 341)\nstatus bar \"2 items\" (732, 586)"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_016tVN6fBvGbdsvxhd6N9a3Q",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-10.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "text",
+				"text": "Done. `invoice-march-1.txt` and `invoice-march-2.txt` are now in the Invoices folder, and they're the only files in it.\n\nMy first drag moved `invoice-may-1.txt` into Invoices by mistake. I moved it back to Inbox, so everything else is where it was. The file window is currently showing the Invoices folder rather than Inbox."
+			}
+		]
+	}
+]

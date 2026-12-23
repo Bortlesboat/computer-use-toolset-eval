@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>hybrid, Sonnet 5.6, move files, try 2</title><link rel="stylesheet" href="../../../style.css"></head>
+<body>
+<p><a href="../../../index.html">All runs</a></p>
+<h1>hybrid, Sonnet 5.6, move files, try 2</h1>
+<p><b class="pass">Passed</b> · 16 calls · 20 s · $0.064</p>
+<blockquote>The Inbox folder is open. Move the two March invoices into the Invoices folder and leave everything else where it is.</blockquote>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-01.png" alt="Screenshot" loading="lazy">
+<p class="thinking">I'm going to drag the files one at a time, since ctrl-click isn't an option here, and the file names don't show the year anyway, so I'll just move on.
+
+</p>
+<p class="call"><code>left_click_drag 900, 328</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-02.png" alt="Screenshot" loading="lazy">
+<p class="thinking">The drag started from the may-1 cursor position and ended at march-1, though nothing seems to have moved since it dropped onto a file. So the drag effectively begins from where the cursor is now. I'll move to march-1 first, then drag over to Invoices.
+
+</p>
+<p class="call"><code>mouse_move 900, 328</code></p>
+<p class="call"><code>left_click_drag 648, 320</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-03.png" alt="Screenshot" loading="lazy">
+<p class="thinking">I'm checking whether the task is still in progress, so I'll take another screenshot to see the current state.
+
+</p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-04.png" alt="Screenshot" loading="lazy">
+<p class="call"><code>mouse_move 900, 328</code></p>
+<p class="call"><code>left_click_drag 648, 320</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-05.png" alt="Screenshot" loading="lazy">
+<p class="thinking">I'll check the result by opening the Invoices folder.
+
+</p>
+<p class="call"><code>double_click 648, 320</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-06.png" alt="Screenshot" loading="lazy">
+<p class="thinking">I'm waiting on the view to finish loading before I can work through this.
+
+</p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-07.png" alt="Screenshot" loading="lazy">
+<p class="thinking">I'm heading back to the Inbox to check things over and restore them.
+
+</p>
+<p class="call"><code>left_click 533, 268</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-08.png" alt="Screenshot" loading="lazy">
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-09.png" alt="Screenshot" loading="lazy">
+<p class="assistant">I moved `invoice-march-1.txt` and `invoice-march-2.txt` into the Invoices folder, and checked that both are there.
+
+Everything else is still in the Inbox: `agenda-march.txt`, `invoice-february-1.txt`, `invoice-may-1.txt`, `photo-march.txt` and `receipt-march.txt`. The file window is back on the Inbox.</p>
+</body></html>

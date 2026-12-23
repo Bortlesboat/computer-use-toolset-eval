@@ -1,0 +1,634 @@
+[
+	{
+		"role": "user",
+		"content": "The Inbox folder is open. Move the two March invoices into the Invoices folder and leave everything else where it is."
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "tool_use",
+				"id": "toolu_01Tzow3xCTZdwTK9kK94J2UP",
+				"name": "list_windows",
+				"input": {},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01XAJdP7g3gnhZWj9NtzwpP6",
+				"name": "computer",
+				"input": {
+					"action": "get_screenshot"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01Tzow3xCTZdwTK9kK94J2UP",
+				"content": [
+					{
+						"type": "text",
+						"text": "4194336 \"Inbox\" 489x384 active"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01XAJdP7g3gnhZWj9NtzwpP6",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-01.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "tool_use",
+				"id": "toolu_015ZdwUWnXoefQ9M1oumSCT1",
+				"name": "computer",
+				"input": {
+					"action": "get_screenshot",
+					"window": 4194336
+				},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_015ZdwUWnXoefQ9M1oumSCT1",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":489,\"image_height\":384}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-02.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "thinking",
+				"thinking": "I'll drag the march-2 file first, since moving it lets march-1 stay where it is without the list reflowing under me. I'm moving the cursor and then using left_click_drag from its current spot, though cut and paste is the backup if a menu pops up instead. After the first move I'll check whether PCManFM actually did the move on the same filesystem.\n\n"
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01KjpQ6rMehccbLNwxqZM8vC",
+				"name": "computer",
+				"input": {
+					"action": "left_click",
+					"window": 4194336,
+					"coordinate": [
+						161,
+						178
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01Y4Tijs3fAEPDjNLi4n2gGs",
+				"name": "computer",
+				"input": {
+					"action": "key",
+					"window": 4194336,
+					"text": "ctrl+x"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01VQ88qkM5Zrya8FGkgYiuWP",
+				"name": "computer",
+				"input": {
+					"action": "get_screenshot",
+					"window": 4194336
+				},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01KjpQ6rMehccbLNwxqZM8vC",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01Y4Tijs3fAEPDjNLi4n2gGs",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01VQ88qkM5Zrya8FGkgYiuWP",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":489,\"image_height\":384}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-03.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "thinking",
+				"thinking": "I'm weighing how to select both march files: a rubber-band selection is awkward here, and shift-click isn't an option, so I'll reach for the keyboard shift-plus-arrow approach instead. Doing them one at a time looks like the simplest route.\n\n"
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01ERjpjtJncfscjABZak2sLX",
+				"name": "computer",
+				"input": {
+					"action": "double_click",
+					"window": 4194336,
+					"coordinate": [
+						161,
+						98
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01YWLLE1yxPCTCbfvzmGqBzJ",
+				"name": "computer",
+				"input": {
+					"action": "get_screenshot",
+					"window": 4194336
+				},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01ERjpjtJncfscjABZak2sLX",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01YWLLE1yxPCTCbfvzmGqBzJ",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":489,\"image_height\":384}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-04.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "tool_use",
+				"id": "toolu_01Ao8i2qavsmjdVGG8prUKpH",
+				"name": "computer",
+				"input": {
+					"action": "key",
+					"window": 4194336,
+					"text": "ctrl+v"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_0186YbKfgbarV9JKuhDMbcBn",
+				"name": "computer",
+				"input": {
+					"action": "get_screenshot",
+					"window": 4194336
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01Epi5rgjgE6MhqbscXv3GpN",
+				"name": "computer",
+				"input": {
+					"action": "key",
+					"window": 4194336,
+					"text": "alt+Up"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01JRRK5STXoAt4XuW7i53AqA",
+				"name": "computer",
+				"input": {
+					"action": "get_screenshot",
+					"window": 4194336
+				},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01Ao8i2qavsmjdVGG8prUKpH",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_0186YbKfgbarV9JKuhDMbcBn",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":489,\"image_height\":384}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-05.png"
+						}
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01Epi5rgjgE6MhqbscXv3GpN",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01JRRK5STXoAt4XuW7i53AqA",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":489,\"image_height\":384}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-06.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "tool_use",
+				"id": "toolu_0192sbDhNhZ9ectERn1oSy52",
+				"name": "computer",
+				"input": {
+					"action": "left_click",
+					"window": 4194336,
+					"coordinate": [
+						413,
+						98
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01NFX5nqwc7795Cn3yLViCW2",
+				"name": "computer",
+				"input": {
+					"action": "key",
+					"window": 4194336,
+					"text": "ctrl+x"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_0146SUwCmFuPqfsr9crqJYn9",
+				"name": "computer",
+				"input": {
+					"action": "double_click",
+					"window": 4194336,
+					"coordinate": [
+						161,
+						98
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_0151Uo7L7iHvwjmkirJF265j",
+				"name": "computer",
+				"input": {
+					"action": "get_screenshot",
+					"window": 4194336
+				},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_0192sbDhNhZ9ectERn1oSy52",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01NFX5nqwc7795Cn3yLViCW2",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_0146SUwCmFuPqfsr9crqJYn9",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_0151Uo7L7iHvwjmkirJF265j",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":489,\"image_height\":384}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-07.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "tool_use",
+				"id": "toolu_01TUy9oqaf78Sj5bstexJnFj",
+				"name": "computer",
+				"input": {
+					"action": "key",
+					"window": 4194336,
+					"text": "ctrl+v"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01ARKCe3RT2ouMBYM5PSvdET",
+				"name": "computer",
+				"input": {
+					"action": "get_screenshot",
+					"window": 4194336
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01B1gucYM4fbz6KfjHWcr3RT",
+				"name": "computer",
+				"input": {
+					"action": "key",
+					"window": 4194336,
+					"text": "alt+Up"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_019UdWPepcqjdmTuRuCFiQKG",
+				"name": "computer",
+				"input": {
+					"action": "get_screenshot",
+					"window": 4194336
+				},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01TUy9oqaf78Sj5bstexJnFj",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01ARKCe3RT2ouMBYM5PSvdET",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":489,\"image_height\":384}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-08.png"
+						}
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01B1gucYM4fbz6KfjHWcr3RT",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_019UdWPepcqjdmTuRuCFiQKG",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":489,\"image_height\":384}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-09.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "text",
+				"text": "Done. `invoice-march-1.txt` and `invoice-march-2.txt` are now in the Invoices folder.\n\nEverything else is still in the Inbox: the February and May invoices, plus the March agenda, photo and receipt files."
+			}
+		]
+	}
+]

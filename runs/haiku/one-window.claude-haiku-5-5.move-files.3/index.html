@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>one-window, Haiku 5.5, move files, try 3</title><link rel="stylesheet" href="../../../style.css"></head>
+<body>
+<p><a href="../../../index.html">All runs</a></p>
+<h1>one-window, Haiku 5.5, move files, try 3</h1>
+<p><b class="pass">Passed</b> · 37 calls · 44 s · $0.009</p>
+<blockquote>The Inbox folder is open. Move the two March invoices into the Invoices folder and leave everything else where it is.</blockquote>
+<p class="call"><code>list_windows</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<pre>4194338 &quot;Inbox&quot; 489x384 active</pre>
+<img src="screenshot-01.png" alt="Screenshot" loading="lazy">
+<p class="thinking">I'm picking out the two March invoices, invoice-march-1.txt and invoice-march-2.txt, and skipping the photo, receipt, and agenda files. I'll click the first one, ctrl-click the second, and drag them to the Invoices folder carefully.
+
+</p>
+<p class="assistant">The two March invoices appear to be invoice-march-1.txt and invoice-march-2.txt. I'll select both.</p>
+<p class="call"><code>left_click 900, 320 window 4194338</code></p>
+<p class="call"><code>left_click 648, 400 window 4194338</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<pre class="error">Coordinates (900, 320) are outside the window, which is 489x384</pre>
+<pre class="error">Coordinates (648, 400) are outside the window, which is 489x384</pre>
+<img src="screenshot-02.png" alt="Screenshot" loading="lazy">
+<p class="thinking">The screenshot is scaled differently from the window's own coordinates, so I need to work out where the click target actually sits. The window starts at (488,219) on screen, which means coordinates have to be measured from its top-left corner. Converting invoice-march-1 from screen (900,320) gives window-relative (412,101), but the error mentioned the point falls outside a 489x384 window, so I need to check that conversion again.
+
+I'm converting the remaining click targets into window-relative coordinates by subtracting the window origin, so invoice-march-2 works out to (160,181). Then I'll switch to full-screen mode without the window parameter to avoid the boundary error.
+
+</p>
+<p class="call"><code>left_click 900, 320</code></p>
+<p class="call"><code>left_click 648, 400 “ctrl”</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-03.png" alt="Screenshot" loading="lazy">
+<p class="thinking">Checking why the highlight shows only invoice-march-2 when the status bar says invoice-march-1.txt is selected. The ctrl-click may not have kept the first file in the selection, so I'm considering whether the modifier key registered at all.
+
+I'll ctrl+click invoice-march-1 to add it to the selection and see whether the highlight picks it up alongside march-2.
+
+</p>
+<p class="assistant">Only invoice-march-2 shows as selected. I'll ctrl-click invoice-march-1 to add it.</p>
+<p class="call"><code>left_click 900, 320 “ctrl”</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-04.png" alt="Screenshot" loading="lazy">
+<p class="thinking">Only march-1 is selected, so the ctrl-click isn't adding the second file. I could drag march-1 into the Invoices folder and do march-2 the same way, or cut march-1 with ctrl+x, open Invoices, and paste. Dragging looks simpler, so I'll go with that.
+
+I'm going with the drag, so I'll drag march-1 onto the Invoices folder icon.
+
+</p>
+<p class="assistant">The ctrl-click isn't adding to the selection, so I'll move the files one at a time, starting with invoice-march-1.txt by dragging it onto the Invoices folder.</p>
+<p class="call"><code>left_click_drag 900, 320 window 4194338</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<pre class="error">Coordinates (900, 320) are outside the window, which is 489x384</pre>
+<img src="screenshot-05.png" alt="Screenshot" loading="lazy">
+<p class="assistant">The window-relative call failed, so I'll drag with full-screen coordinates instead.</p>
+<p class="call"><code>left_click_drag 900, 320</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-06.png" alt="Screenshot" loading="lazy">
+<p class="thinking">The drag gave me no visible result, and the coordinates were both (900,320), so it probably registered as zero length. I only supplied one destination point, and there's no separate start parameter. Cutting and pasting with the keyboard sounds more reliable: ctrl+x on the selected file, then open Invoices and ctrl+v.
+
+</p>
+<p class="assistant">The drag had no effect. I'll use cut and paste instead: cut invoice-march-1.txt, then paste it into Invoices.</p>
+<p class="call"><code>key “ctrl+x”</code></p>
+<p class="call"><code>double_click 648, 320</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-07.png" alt="Screenshot" loading="lazy">
+<p class="assistant">The Invoices folder is open and empty. I'll paste the cut file here.</p>
+<p class="call"><code>key “ctrl+v”</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-08.png" alt="Screenshot" loading="lazy">
+<p class="thinking">I'll head back to the Inbox, either with alt+Left or by clicking the back arrow at (533,268). The arrow seems active since there's browser history, so I'll click it, then select invoice-march-2 and cut it.
+
+</p>
+<p class="assistant">invoice-march-1.txt is now in Invoices. Next I'll go back to Inbox and do the same for invoice-march-2.txt.</p>
+<p class="call"><code>left_click 533, 268</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-09.png" alt="Screenshot" loading="lazy">
+<p class="thinking">Back is disabled, so I'll go up instead: the up arrow at (617,268) should take me to Inbox.
+
+</p>
+<p class="call"><code>left_click 617, 268</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-10.png" alt="Screenshot" loading="lazy">
+<p class="thinking">I'm heading to /home/node, then I'll switch to the Inbox folder by clicking the location bar, selecting its contents, and typing the path to /home/node/Inbox, using ctrl+l to get there.
+
+</p>
+<p class="assistant">That went up to the home folder. I'll type the Inbox path directly into the location bar.</p>
+<p class="call"><code>left_click 800, 268</code></p>
+<p class="call"><code>key “ctrl+a”</code></p>
+<p class="call"><code>type “/home/node/Inbox
+”</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-11.png" alt="Screenshot" loading="lazy">
+<p class="thinking">Pressing Enter may not have taken effect yet, so I'll double-click the Inbox folder to open it.
+
+</p>
+<p class="call"><code>double_click 732, 318</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-12.png" alt="Screenshot" loading="lazy">
+<p class="thinking">The title says Inbox, but the contents still look like Desktop and Inbox, so the view may not have finished rendering. I'll take another screenshot to check.
+
+</p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-13.png" alt="Screenshot" loading="lazy">
+<p class="assistant">Inbox is showing again, with invoice-march-1.txt gone. Next I'll select invoice-march-2.txt, cut it, and paste it into Invoices.</p>
+<p class="call"><code>left_click 900, 320</code></p>
+<p class="call"><code>key “ctrl+x”</code></p>
+<p class="call"><code>double_click 648, 318</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-14.png" alt="Screenshot" loading="lazy">
+<p class="call"><code>key “ctrl+v”</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-15.png" alt="Screenshot" loading="lazy">
+<p class="thinking">The paste didn't land, since invoice-march-2 isn't showing up. The view may just not have refreshed, or focus might have been outside the window when I pasted. I'll wait a moment and take another screenshot to check.
+
+</p>
+<p class="assistant">The second file doesn't appear yet. I'll check again in case the view just hasn't refreshed.</p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-16.png" alt="Screenshot" loading="lazy">
+<p class="assistant">Both March invoices, invoice-march-1.txt and invoice-march-2.txt, are now in the Invoices folder. I moved them by cutting and pasting, one at a time. Everything else stayed in Inbox: agenda-march.txt, invoice-february-1.txt, invoice-may-1.txt, photo-march.txt and receipt-march.txt.</p>
+</body></html>

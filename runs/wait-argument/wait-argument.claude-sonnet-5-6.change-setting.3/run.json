@@ -1,0 +1,118 @@
+{
+	"shape": "wait-argument",
+	"model": "claude-sonnet-5-6",
+	"task": "change-setting",
+	"attempt": 3,
+	"pass": true,
+	"saw": "true uint32 3",
+	"stop": "end_turn",
+	"turns": 6,
+	"calls": [
+		{
+			"turn": 1,
+			"name": "computer",
+			"input": {
+				"action": "get_screenshot"
+			}
+		},
+		{
+			"turn": 2,
+			"name": "computer",
+			"input": {
+				"action": "left_click",
+				"coordinate": [
+					611,
+					243
+				]
+			}
+		},
+		{
+			"turn": 2,
+			"name": "computer",
+			"input": {
+				"action": "get_screenshot",
+				"wait_ms": 800
+			}
+		},
+		{
+			"turn": 3,
+			"name": "computer",
+			"input": {
+				"action": "left_click",
+				"coordinate": [
+					650,
+					301
+				]
+			}
+		},
+		{
+			"turn": 3,
+			"name": "computer",
+			"input": {
+				"action": "left_click",
+				"coordinate": [
+					661,
+					243
+				]
+			}
+		},
+		{
+			"turn": 3,
+			"name": "computer",
+			"input": {
+				"action": "get_screenshot",
+				"wait_ms": 800
+			}
+		},
+		{
+			"turn": 4,
+			"name": "computer",
+			"input": {
+				"action": "left_click",
+				"coordinate": [
+					672,
+					300
+				]
+			}
+		},
+		{
+			"turn": 4,
+			"name": "computer",
+			"input": {
+				"action": "get_screenshot",
+				"wait_ms": 800
+			}
+		},
+		{
+			"turn": 5,
+			"name": "computer",
+			"input": {
+				"action": "left_click",
+				"coordinate": [
+					877,
+					319
+				]
+			}
+		},
+		{
+			"turn": 5,
+			"name": "computer",
+			"input": {
+				"action": "get_screenshot",
+				"wait_ms": 800
+			}
+		}
+	],
+	"modelSeconds": 7.894841000000015,
+	"toolSeconds": 17.200916899999896,
+	"tokens": {
+		"input": 14,
+		"cacheWrite": 10911,
+		"cacheRead": 26884,
+		"output": 790
+	},
+	"cost": 0.037893899999999994,
+	"effort": "medium",
+	"commit": "0eb2061",
+	"finished": "2026-12-23T02:54:32.441Z"
+}

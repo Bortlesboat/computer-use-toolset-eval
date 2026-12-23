@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>elements, Haiku 5.5, fill in a form, try 1</title><link rel="stylesheet" href="../../../style.css"></head>
+<body>
+<p><a href="../../../index.html">All runs</a></p>
+<h1>elements, Haiku 5.5, fill in a form, try 1</h1>
+<p><b class="pass">Passed</b> · 25 calls · 24 s · $0.004</p>
+<blockquote>The browser is open on a sign-up form for a workshop. Fill it in and send it. Name: Robin Ellery. Email: robin.ellery@example.com. Workshop: Gear tuning. Experience: Some. They want to say &quot;I will bring a tandem.&quot; and need to borrow tools. They don't want the newsletter.</blockquote>
+<p class="call"><code>get_screenshot</code></p>
+<p class="call"><code>get_elements</code></p>
+<img src="screenshot-01.png" alt="Screenshot" loading="lazy">
+<pre>Window &quot;Workshop sign-up - Harbor Cycles — Mozilla Firefox&quot; (active)
+toggle button &quot;Firefox View&quot; (15, 31) not checked
+page tab &quot;Workshop sign-up - Harbor Cycles&quot; (120, 31) selected
+button &quot;Close tab&quot; (194, 31)
+button &quot;Open a new tab (Ctrl+T)&quot; (221, 31)
+button &quot;List all tabs&quot; (1449, 31)
+button &quot;Back&quot; (16, 63) disabled
+button &quot;Forward&quot; (46, 63) disabled
+button &quot;Reload&quot; (73, 63)
+button &quot;Home&quot; (101, 63)
+button &quot;View site information&quot; (216, 63)
+combo box &quot;Search or enter address&quot; (748, 64) contains &quot;http://localhost:8000/workshops/signup&quot;
+button &quot;Bookmark this page (Ctrl+D)&quot; (1276, 63)
+button &quot;Account&quot; (1391, 63)
+button &quot;Extensions&quot; (1418, 63)
+button &quot;Firefox&quot; (1448, 63)
+link &quot;Home&quot; (212, 101)
+link &quot;Repairs&quot; (283, 101)
+link &quot;Stores&quot; (355, 101)
+link &quot;Workshops&quot; (438, 101)
+heading &quot;Workshop sign-up&quot; (732, 161)
+entry &quot;Full name&quot; (572, 231) contains &quot;&quot;
+entry &quot;Email&quot; (572, 299) contains &quot;&quot;
+combo box &quot;Workshop&quot; (564, 368)
+radio button &quot;First time&quot; (413, 435) not checked
+radio button &quot;Some&quot; (413, 457) not checked
+radio button &quot;A lot&quot; (413, 479) not checked
+entry &quot;Anything we should know?&quot; (572, 570) contains &quot;&quot;
+check box &quot;I need to borrow tools&quot; (413, 624) not checked
+check box &quot;Send me the newsletter&quot; (413, 646) checked
+button &quot;Sign up&quot; (451, 699)</pre>
+<p class="call"><code>left_click 572, 231</code></p>
+<p class="call"><code>type “Robin Ellery”</code></p>
+<p class="call"><code>left_click 572, 299</code></p>
+<p class="call"><code>type “robin.ellery@example.com”</code></p>
+<p class="call"><code>left_click 564, 368</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-02.png" alt="Screenshot" loading="lazy">
+<p class="assistant">The dropdown didn't open. I'll click it again to see the options.</p>
+<p class="call"><code>left_click 564, 368</code></p>
+<p class="call"><code>get_elements</code></p>
+<pre>Window &quot;Workshop sign-up - Harbor Cycles — Mozilla Firefox&quot; (active)
+toggle button &quot;Firefox View&quot; (15, 31) not checked
+page tab &quot;Workshop sign-up - Harbor Cycles&quot; (120, 31) selected
+button &quot;Close tab&quot; (194, 31)
+button &quot;Open a new tab (Ctrl+T)&quot; (221, 31)
+button &quot;List all tabs&quot; (1449, 31)
+button &quot;Back&quot; (16, 63) disabled
+button &quot;Forward&quot; (46, 63) disabled
+button &quot;Reload&quot; (73, 63)
+button &quot;Home&quot; (101, 63)
+button &quot;View site information&quot; (216, 63)
+combo box &quot;Search or enter address&quot; (748, 64) contains &quot;http://localhost:8000/workshops/signup&quot;
+button &quot;Bookmark this page (Ctrl+D)&quot; (1276, 63)
+button &quot;Account&quot; (1391, 63)
+button &quot;Extensions&quot; (1418, 63)
+button &quot;Firefox&quot; (1448, 63)
+landmark &quot;Harbor Cycles&quot; (732, 101)
+link &quot;Home&quot; (212, 101)
+link &quot;Repairs&quot; (283, 101)
+link &quot;Stores&quot; (355, 101)
+link &quot;Workshops&quot; (438, 101)
+heading &quot;Workshop sign-up&quot; (732, 161)
+entry &quot;Full name&quot; (572, 231) contains &quot;Robin Ellery&quot;
+entry &quot;Email&quot; (572, 299) contains &quot;robin.ellery@example.com&quot;
+combo box &quot;Workshop&quot; (564, 368) focused
+radio button &quot;First time&quot; (413, 435) not checked
+radio button &quot;Some&quot; (413, 457) not checked
+radio button &quot;A lot&quot; (413, 479) not checked
+entry &quot;Anything we should know?&quot; (572, 570) contains &quot;&quot;
+check box &quot;I need to borrow tools&quot; (413, 624) not checked
+check box &quot;Send me the newsletter&quot; (413, 646) checked
+button &quot;Sign up&quot; (451, 699)</pre>
+<p class="assistant">The select is focused but closed. I'll use the keyboard to open it and look at the options.</p>
+<p class="call"><code>key “alt+Down”</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-03.png" alt="Screenshot" loading="lazy">
+<p class="thinking">I'm checking whether the dropdown opens visibly, so I'll try pressing the Down arrow to see if the options cycle.
+
+</p>
+<p class="assistant">The list still isn't showing. I'll step through the options with the Down key and check the value each time.</p>
+<p class="call"><code>key “Down”</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-04.png" alt="Screenshot" loading="lazy">
+<p class="assistant">The list is open now. I'll click &quot;Gear tuning&quot;, then select &quot;Some&quot; and the borrow-tools box.</p>
+<p class="call"><code>left_click 452, 464</code></p>
+<p class="call"><code>left_click 413, 457</code></p>
+<p class="call"><code>left_click 572, 570</code></p>
+<p class="call"><code>type “I will bring a tandem.”</code></p>
+<p class="call"><code>left_click 413, 624</code></p>
+<p class="call"><code>left_click 413, 646</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-05.png" alt="Screenshot" loading="lazy">
+<p class="assistant">The newsletter checkbox is obscured by the cursor, so I'll confirm its state before submitting.</p>
+<p class="call"><code>get_elements</code></p>
+<pre>Window &quot;Workshop sign-up - Harbor Cycles — Mozilla Firefox&quot; (active)
+toggle button &quot;Firefox View&quot; (15, 31) not checked
+page tab &quot;Workshop sign-up - Harbor Cycles&quot; (120, 31) selected
+button &quot;Close tab&quot; (194, 31)
+button &quot;Open a new tab (Ctrl+T)&quot; (221, 31)
+button &quot;List all tabs&quot; (1449, 31)
+button &quot;Back&quot; (16, 63) disabled
+button &quot;Forward&quot; (46, 63) disabled
+button &quot;Reload&quot; (73, 63)
+button &quot;Home&quot; (101, 63)
+button &quot;View site information&quot; (216, 63)
+combo box &quot;Search or enter address&quot; (748, 64) contains &quot;http://localhost:8000/workshops/signup&quot;
+button &quot;Bookmark this page (Ctrl+D)&quot; (1276, 63)
+button &quot;Account&quot; (1391, 63)
+button &quot;Extensions&quot; (1418, 63)
+button &quot;Firefox&quot; (1448, 63)
+landmark &quot;Harbor Cycles&quot; (732, 101)
+link &quot;Home&quot; (212, 101)
+link &quot;Repairs&quot; (283, 101)
+link &quot;Stores&quot; (355, 101)
+link &quot;Workshops&quot; (438, 101)
+heading &quot;Workshop sign-up&quot; (732, 161)
+entry &quot;Full name&quot; (572, 231) contains &quot;Robin Ellery&quot;
+entry &quot;Email&quot; (572, 299) contains &quot;robin.ellery@example.com&quot;
+combo box &quot;Workshop&quot; (564, 368)
+radio button &quot;First time&quot; (413, 435) not checked
+radio button &quot;Some&quot; (413, 457) checked
+radio button &quot;A lot&quot; (413, 479) not checked
+entry &quot;Anything we should know?&quot; (572, 570) contains &quot;I will bring a tandem.&quot;
+check box &quot;I need to borrow tools&quot; (413, 624) checked
+check box &quot;Send me the newsletter&quot; (413, 646) not checked focused
+button &quot;Sign up&quot; (451, 699)</pre>
+<p class="assistant">All fields are set correctly. Submitting now.</p>
+<p class="call"><code>left_click 451, 698</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-06.png" alt="Screenshot" loading="lazy">
+<p class="thinking">The page looks the same as before, so the submit may still be processing. I'll take another screenshot to check.
+
+</p>
+<p class="assistant">The page looks unchanged after clicking, so I'll check again to see whether the form submitted.</p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-07.png" alt="Screenshot" loading="lazy">
+<p class="assistant">The workshop sign-up is submitted and the page now reads &quot;Thank you. You are signed up. See you on Saturday.&quot;
+
+I entered:
+- **Name:** Robin Ellery
+- **Email:** robin.ellery@example.com
+- **Workshop:** Gear tuning
+- **Experience:** Some
+- **Note:** &quot;I will bring a tandem.&quot;
+- **Borrow tools:** checked
+- **Newsletter:** unchecked (I unticked the default)</p>
+</body></html>

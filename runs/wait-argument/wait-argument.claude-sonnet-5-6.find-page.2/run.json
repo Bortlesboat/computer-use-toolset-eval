@@ -1,0 +1,108 @@
+{
+	"shape": "wait-argument",
+	"model": "claude-sonnet-5-6",
+	"task": "find-page",
+	"attempt": 2,
+	"pass": true,
+	"saw": "/stores/oakdale/hours",
+	"stop": "end_turn",
+	"turns": 6,
+	"calls": [
+		{
+			"turn": 1,
+			"name": "computer",
+			"input": {
+				"action": "get_screenshot"
+			}
+		},
+		{
+			"turn": 2,
+			"name": "computer",
+			"input": {
+				"action": "left_click",
+				"coordinate": [
+					354,
+					100
+				]
+			}
+		},
+		{
+			"turn": 2,
+			"name": "computer",
+			"input": {
+				"action": "get_screenshot",
+				"wait_ms": 1500
+			}
+		},
+		{
+			"turn": 3,
+			"name": "computer",
+			"input": {
+				"action": "scroll",
+				"coordinate": [
+					732,
+					500
+				],
+				"text": "down:1500"
+			}
+		},
+		{
+			"turn": 3,
+			"name": "computer",
+			"input": {
+				"action": "get_screenshot",
+				"wait_ms": 1000
+			}
+		},
+		{
+			"turn": 4,
+			"name": "computer",
+			"input": {
+				"action": "left_click",
+				"coordinate": [
+					446,
+					426
+				]
+			}
+		},
+		{
+			"turn": 4,
+			"name": "computer",
+			"input": {
+				"action": "get_screenshot",
+				"wait_ms": 1500
+			}
+		},
+		{
+			"turn": 5,
+			"name": "computer",
+			"input": {
+				"action": "left_click",
+				"coordinate": [
+					560,
+					210
+				]
+			}
+		},
+		{
+			"turn": 5,
+			"name": "computer",
+			"input": {
+				"action": "get_screenshot",
+				"wait_ms": 1500
+			}
+		}
+	],
+	"modelSeconds": 9.029979899999995,
+	"toolSeconds": 10.768360399999999,
+	"tokens": {
+		"input": 14,
+		"cacheWrite": 10848,
+		"cacheRead": 26807,
+		"output": 775
+	},
+	"cost": 0.0375787,
+	"effort": "medium",
+	"commit": "0eb2061",
+	"finished": "2026-12-23T02:48:28.138Z"
+}

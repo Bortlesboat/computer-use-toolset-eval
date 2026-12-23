@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>elements, Haiku 5.5, move files, try 2</title><link rel="stylesheet" href="../../../style.css"></head>
+<body>
+<p><a href="../../../index.html">All runs</a></p>
+<h1>elements, Haiku 5.5, move files, try 2</h1>
+<p><b class="pass">Passed</b> · 16 calls · 25 s · $0.003</p>
+<blockquote>The Inbox folder is open. Move the two March invoices into the Invoices folder and leave everything else where it is.</blockquote>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-01.png" alt="Screenshot" loading="lazy">
+<p class="thinking">I'm picking out the March invoice files, invoice-march-1.txt and invoice-march-2.txt, and skipping the photo, receipt and agenda files. I'll click the first one at (900,320), then ctrl-click the second to add it to the selection.
+
+I'm dragging both selected invoice files onto the Invoices folder at (648,315), with the second file ctrl-clicked at (648,396).
+
+</p>
+<p class="assistant">The two March invoices are `invoice-march-1.txt` and `invoice-march-2.txt`. I'll select both and drag them onto the Invoices folder.</p>
+<p class="call"><code>left_click 900, 320</code></p>
+<p class="call"><code>left_click 648, 396 “ctrl”</code></p>
+<p class="call"><code>left_click_drag 648, 316</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-02.png" alt="Screenshot" loading="lazy">
+<p class="thinking">Looks like the files have shifted and there are seven items now. Invoice-march-1 is still showing, though invoice-march-2 is gone, so it seems only one of them actually moved. My guess is the ctrl+click at that spot selected invoice-march-2, but I'm not sure yet.
+
+Only one of the two invoice files actually moved, so the click at 900,320 probably didn't register. I'll check the Invoices folder contents later, and for now I'm dragging invoice-march-1 over.
+
+</p>
+<p class="assistant">Only one file appears to have moved (the count dropped from 8 to 7, and `invoice-march-1.txt` is still in Inbox). I'll drag that one across now.</p>
+<p class="call"><code>left_click_drag 648, 316</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-03.png" alt="Screenshot" loading="lazy">
+<p class="thinking">The drag just selected the Invoices folder instead of moving the file, so I'll switch to cut and paste: select invoice-march-1, cut it, then paste it into Invoices. First I want to see what's actually in Invoices. The file count also dropped from 8 to 7, so the first drag may have moved invoice-march-2 somewhere, and I need to check that.
+
+I'll double-click the Invoices folder to see what's actually in it before I try moving anything.
+
+</p>
+<p class="assistant">The drag didn't move the file; it only selected the Invoices folder. I'll open Invoices to see what's already there.</p>
+<p class="call"><code>double_click 648, 316</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-04.png" alt="Screenshot" loading="lazy">
+<p class="thinking">The invoice-march-2 file is already in Invoices, so now the invoice-march-1 file needs to move too. I'll head back to Inbox with the Up arrow, cut invoice-march-1 there, then paste it into Invoices. I could also use the path bar in the Invoices window instead.
+
+Let's go with the plan.
+
+</p>
+<p class="assistant">`invoice-march-2.txt` is already in Invoices. Now I'll go back up to Inbox to move `invoice-march-1.txt`.</p>
+<p class="call"><code>left_click 617, 268</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-05.png" alt="Screenshot" loading="lazy">
+<p class="assistant">Now I'll select `invoice-march-1.txt`, cut it, and paste it into Invoices.</p>
+<p class="call"><code>left_click 900, 316</code></p>
+<p class="call"><code>key “ctrl+x”</code></p>
+<p class="call"><code>double_click 648, 316</code></p>
+<p class="call"><code>key “ctrl+v”</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-06.png" alt="Screenshot" loading="lazy">
+<p class="thinking">I'm checking the Inbox count: six files plus the Invoices folder makes seven items before the move, and after moving invoice-march-1 out it should be five files plus the folder, so six. That matches what I expected from the earlier screenshot, so it looks right.
+
+</p>
+<p class="assistant">Both March invoices (`invoice-march-1.txt` and `invoice-march-2.txt`) are now in the Invoices folder. The other files stayed in Inbox: the agenda, the February invoice, the May invoice, the March photo, and the March receipt.</p>
+</body></html>

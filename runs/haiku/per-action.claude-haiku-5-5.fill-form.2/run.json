@@ -1,0 +1,204 @@
+{
+	"shape": "per-action",
+	"model": "claude-haiku-5-5",
+	"task": "fill-form",
+	"attempt": 2,
+	"pass": true,
+	"saw": "[{\"name\":\"Robin Ellery\",\"email\":\"robin.ellery@example.com\",\"workshop\":\"Gear tuning\",\"experience\":\"Some\",\"notes\":\"I will bring a tandem.\",\"tools\":\"yes\"}]",
+	"stop": "end_turn",
+	"turns": 8,
+	"calls": [
+		{
+			"turn": 1,
+			"name": "get_screenshot",
+			"input": {}
+		},
+		{
+			"turn": 2,
+			"name": "left_click",
+			"input": {
+				"coordinate": [
+					571,
+					230
+				]
+			}
+		},
+		{
+			"turn": 2,
+			"name": "type",
+			"input": {
+				"text": "Robin Ellery"
+			}
+		},
+		{
+			"turn": 2,
+			"name": "left_click",
+			"input": {
+				"coordinate": [
+					571,
+					298
+				]
+			}
+		},
+		{
+			"turn": 2,
+			"name": "type",
+			"input": {
+				"text": "robin.ellery@example.com"
+			}
+		},
+		{
+			"turn": 2,
+			"name": "left_click",
+			"input": {
+				"coordinate": [
+					563,
+					367
+				]
+			}
+		},
+		{
+			"turn": 2,
+			"name": "get_screenshot",
+			"input": {}
+		},
+		{
+			"turn": 3,
+			"name": "left_click",
+			"input": {
+				"coordinate": [
+					563,
+					367
+				]
+			}
+		},
+		{
+			"turn": 3,
+			"name": "get_screenshot",
+			"input": {}
+		},
+		{
+			"turn": 4,
+			"name": "left_click",
+			"input": {
+				"coordinate": [
+					452,
+					464
+				]
+			}
+		},
+		{
+			"turn": 4,
+			"name": "left_click",
+			"input": {
+				"coordinate": [
+					413,
+					456
+				]
+			}
+		},
+		{
+			"turn": 4,
+			"name": "left_click",
+			"input": {
+				"coordinate": [
+					571,
+					568
+				]
+			}
+		},
+		{
+			"turn": 4,
+			"name": "type",
+			"input": {
+				"text": "I will bring a tandem."
+			}
+		},
+		{
+			"turn": 4,
+			"name": "left_click",
+			"input": {
+				"coordinate": [
+					412,
+					623
+				]
+			}
+		},
+		{
+			"turn": 4,
+			"name": "left_click",
+			"input": {
+				"coordinate": [
+					412,
+					645
+				]
+			}
+		},
+		{
+			"turn": 4,
+			"name": "get_screenshot",
+			"input": {}
+		},
+		{
+			"turn": 5,
+			"name": "left_click",
+			"input": {
+				"coordinate": [
+					571,
+					298
+				]
+			}
+		},
+		{
+			"turn": 5,
+			"name": "key",
+			"input": {
+				"text": "Tab"
+			}
+		},
+		{
+			"turn": 5,
+			"name": "type",
+			"input": {
+				"text": "Gear"
+			}
+		},
+		{
+			"turn": 5,
+			"name": "get_screenshot",
+			"input": {}
+		},
+		{
+			"turn": 6,
+			"name": "left_click",
+			"input": {
+				"coordinate": [
+					450,
+					697
+				]
+			}
+		},
+		{
+			"turn": 6,
+			"name": "get_screenshot",
+			"input": {}
+		},
+		{
+			"turn": 7,
+			"name": "get_screenshot",
+			"input": {}
+		}
+	],
+	"modelSeconds": 12.126756900000036,
+	"toolSeconds": 9.278789500000421,
+	"tokens": {
+		"input": 18,
+		"cacheWrite": 16460,
+		"cacheRead": 61348,
+		"output": 1573
+	},
+	"cost": 0.00345928,
+	"effort": "medium",
+	"commit": "0eb2061",
+	"finished": "2026-12-23T02:18:47.555Z"
+}

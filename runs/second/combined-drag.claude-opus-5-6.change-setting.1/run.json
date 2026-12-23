@@ -1,0 +1,99 @@
+{
+	"shape": "combined-drag",
+	"model": "claude-opus-5-6",
+	"task": "change-setting",
+	"attempt": 1,
+	"pass": true,
+	"saw": "true uint32 3",
+	"stop": "end_turn",
+	"turns": 6,
+	"calls": [
+		{
+			"turn": 1,
+			"name": "get_screenshot",
+			"input": {}
+		},
+		{
+			"turn": 2,
+			"name": "left_click",
+			"input": {
+				"coordinate": [
+					612,
+					244
+				]
+			}
+		},
+		{
+			"turn": 2,
+			"name": "get_screenshot",
+			"input": {}
+		},
+		{
+			"turn": 3,
+			"name": "left_click",
+			"input": {
+				"coordinate": [
+					650,
+					302
+				]
+			}
+		},
+		{
+			"turn": 3,
+			"name": "left_click",
+			"input": {
+				"coordinate": [
+					662,
+					244
+				]
+			}
+		},
+		{
+			"turn": 3,
+			"name": "get_screenshot",
+			"input": {}
+		},
+		{
+			"turn": 4,
+			"name": "left_click",
+			"input": {
+				"coordinate": [
+					673,
+					301
+				]
+			}
+		},
+		{
+			"turn": 4,
+			"name": "get_screenshot",
+			"input": {}
+		},
+		{
+			"turn": 5,
+			"name": "left_click",
+			"input": {
+				"coordinate": [
+					878,
+					320
+				]
+			}
+		},
+		{
+			"turn": 5,
+			"name": "get_screenshot",
+			"input": {}
+		}
+	],
+	"modelSeconds": 8.768725699999996,
+	"toolSeconds": 9.013095199999997,
+	"tokens": {
+		"input": 14,
+		"cacheWrite": 7163,
+		"cacheRead": 35885,
+		"output": 468
+	},
+	"cost": 0.052407999999999996,
+	"effort": "medium",
+	"commit": "0eb2061",
+	"finished": "2026-12-23T02:05:45.697Z"
+}

@@ -1,0 +1,86 @@
+{
+	"shape": "auto-screenshot",
+	"model": "claude-opus-5-6",
+	"task": "change-setting",
+	"attempt": 1,
+	"pass": true,
+	"saw": "true uint32 3",
+	"stop": "end_turn",
+	"turns": 7,
+	"calls": [
+		{
+			"turn": 1,
+			"name": "computer",
+			"input": {
+				"action": "get_screenshot"
+			}
+		},
+		{
+			"turn": 2,
+			"name": "computer",
+			"input": {
+				"action": "left_click",
+				"coordinate": [
+					612,
+					244
+				]
+			}
+		},
+		{
+			"turn": 3,
+			"name": "computer",
+			"input": {
+				"action": "left_click",
+				"coordinate": [
+					650,
+					302
+				]
+			}
+		},
+		{
+			"turn": 4,
+			"name": "computer",
+			"input": {
+				"action": "left_click",
+				"coordinate": [
+					662,
+					244
+				]
+			}
+		},
+		{
+			"turn": 5,
+			"name": "computer",
+			"input": {
+				"action": "left_click",
+				"coordinate": [
+					673,
+					301
+				]
+			}
+		},
+		{
+			"turn": 6,
+			"name": "computer",
+			"input": {
+				"action": "left_click",
+				"coordinate": [
+					878,
+					320
+				]
+			}
+		}
+	],
+	"modelSeconds": 14.8174804,
+	"toolSeconds": 8.441932100000326,
+	"tokens": {
+		"input": 16,
+		"cacheWrite": 12065,
+		"cacheRead": 36185,
+		"output": 504
+	},
+	"cost": 0.07770600000000001,
+	"effort": "medium",
+	"commit": "2feb025",
+	"finished": "2026-12-23T01:55:39.650Z"
+}

@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>current, Haiku 5.5, change a setting, try 1</title><link rel="stylesheet" href="../../../style.css"></head>
+<body>
+<p><a href="../../../index.html">All runs</a></p>
+<h1>current, Haiku 5.5, change a setting, try 1</h1>
+<p><b class="pass">Passed</b> · 34 calls · 51 s · $0.008</p>
+<blockquote>In the text editor, turn on line numbers and set the tab width to 3.</blockquote>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-01.png" alt="Screenshot" loading="lazy">
+<p class="assistant">Mousepad is open. Line numbers and tab width are usually under the View and Document menus, so I'll check View first.</p>
+<p class="call"><code>left_click 612, 243</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-02.png" alt="Screenshot" loading="lazy">
+<p class="assistant">The View menu didn't open, so I'll click it again.</p>
+<p class="call"><code>left_click 612, 243</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-03.png" alt="Screenshot" loading="lazy">
+<p class="thinking">The menu might be opening and closing too fast for the screenshot to catch, or popups just aren't showing up in it. I'll try clicking Document directly instead.
+
+</p>
+<p class="assistant">The View menu still isn't showing in the screenshot. I'll try the Document menu instead.</p>
+<p class="call"><code>left_click 662, 243</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-04.png" alt="Screenshot" loading="lazy">
+<p class="thinking">I'm wondering whether the menus just aren't showing up in screenshots, or whether my clicks are toggling them shut. My guess is the menu opened and my second click closed it. I already tried a single click on View and took a screenshot, but no menu appeared, so maybe it's just rendering slowly. I'll wait a bit before taking the screenshot.
+
+</p>
+<p class="assistant">Neither menu shows up in the screenshot. I'll wait a moment and open View again to see whether the menu just renders slowly.</p>
+<p class="call"><code>left_click 612, 243</code></p>
+<p class="call"><code>scroll 612, 243 “down:1”</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-05.png" alt="Screenshot" loading="lazy">
+<p class="assistant">The View menu is open now and shows Line Numbers. I'll turn it on, then open the Document menu to find the tab width setting.</p>
+<p class="call"><code>left_click 650, 301</code></p>
+<p class="call"><code>left_click 662, 243</code></p>
+<p class="call"><code>scroll 662, 243 “down:1”</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-06.png" alt="Screenshot" loading="lazy">
+<p class="assistant">Line numbers are on. The Document menu is open, so I'll hover over Tab Size to open its submenu.</p>
+<p class="call"><code>left_click 700, 300</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-07.png" alt="Screenshot" loading="lazy">
+<p class="call"><code>key “Right”</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-08.png" alt="Screenshot" loading="lazy">
+<p class="assistant">The Tab Size submenu lists 3 as an option, so I'll select it.</p>
+<p class="call"><code>left_click 879, 319</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-09.png" alt="Screenshot" loading="lazy">
+<p class="thinking">The menu is still open and the radio for 8 is still selected, so the click probably didn't register, much like the first-click problem from earlier. Since 3 is highlighted, I'll try pressing Return.
+
+</p>
+<p class="assistant">The menu is still open and 8 is still the selected size, so the click didn't register. I'll press Enter on the highlighted 3 instead.</p>
+<p class="call"><code>key “Return”</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-10.png" alt="Screenshot" loading="lazy">
+<p class="thinking">The text seems to have changed: a blank line now sits at the top, and &quot;def total&quot; has moved down to line 2. My earlier click may have landed in the editor, and the Return key probably inserted that newline before the &quot;def&quot; line. The title shows an unsaved &quot;*&quot;, so I'll undo the Return with ctrl+z.
+
+The tab size now reads as 3, so the indentation is displaying three columns wide. I'll undo the inserted newline with ctrl+z.
+
+</p>
+<p class="assistant">Enter also went into the document: it inserted a blank line at the top (the title now shows an unsaved change). I'll undo that with Ctrl+Z and check the result.</p>
+<p class="call"><code>key “ctrl+z”</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-11.png" alt="Screenshot" loading="lazy">
+<p class="thinking">The undo brought back the original content, and the title no longer shows an asterisk. Next I'll confirm the tab size is set to 3 by opening the Document menu and checking Tab Size, using the click-then-scroll approach since menus have been unreliable.
+
+</p>
+<p class="assistant">The undo restored the original text, and the unsaved marker is gone. Next I'll confirm the tab size is set to 3 by reopening the Tab Size submenu.</p>
+<p class="call"><code>left_click 662, 243</code></p>
+<p class="call"><code>scroll 662, 243 “down:1”</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-12.png" alt="Screenshot" loading="lazy">
+<p class="call"><code>mouse_move 720, 300</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-13.png" alt="Screenshot" loading="lazy">
+<p class="call"><code>key “Right”</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-14.png" alt="Screenshot" loading="lazy">
+<p class="assistant">Tab size 3 is confirmed as selected. I'll close the menu with Escape.</p>
+<p class="call"><code>key “Escape”</code></p>
+<p class="call"><code>key “Escape”</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-15.png" alt="Screenshot" loading="lazy">
+<p class="assistant">Line numbers are on and the tab width is set to 3 in Mousepad, with `total.py` open.
+
+I accidentally inserted a blank line at the top of the file while selecting the tab size, then undid it. The file is back to its original text and shows no unsaved changes. I did not save the file.</p>
+</body></html>

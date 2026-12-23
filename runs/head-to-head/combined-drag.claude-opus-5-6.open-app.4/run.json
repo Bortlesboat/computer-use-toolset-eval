@@ -1,0 +1,44 @@
+{
+	"shape": "combined-drag",
+	"model": "claude-opus-5-6",
+	"task": "open-app",
+	"attempt": 4,
+	"pass": true,
+	"saw": "calculator window",
+	"stop": "end_turn",
+	"turns": 4,
+	"calls": [
+		{
+			"turn": 1,
+			"name": "get_screenshot",
+			"input": {}
+		},
+		{
+			"turn": 2,
+			"name": "double_click",
+			"input": {
+				"coordinate": [
+					45,
+					32
+				]
+			}
+		},
+		{
+			"turn": 3,
+			"name": "get_screenshot",
+			"input": {}
+		}
+	],
+	"modelSeconds": 3.4211724000000103,
+	"toolSeconds": 2.537815100000007,
+	"tokens": {
+		"input": 10,
+		"cacheWrite": 0,
+		"cacheRead": 17914,
+		"output": 135
+	},
+	"cost": 0.0063228,
+	"effort": "medium",
+	"commit": "0eb2061",
+	"finished": "2026-12-23T02:39:42.269Z"
+}

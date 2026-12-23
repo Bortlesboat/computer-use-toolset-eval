@@ -1,0 +1,708 @@
+[
+	{
+		"role": "user",
+		"content": "The Inbox folder is open. Move the two March invoices into the Invoices folder and leave everything else where it is."
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "tool_use",
+				"id": "toolu_01CSfAkh5n3HLkPoFQGiniKB",
+				"name": "computer",
+				"input": {
+					"action": "get_screenshot"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01CSfAkh5n3HLkPoFQGiniKB",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-01.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "thinking",
+				"thinking": "I need the March invoices, invoice-march-1.txt and invoice-march-2.txt, and not the photo, receipt, or agenda files. I'll click the first one, ctrl-click the second, and drag them into the Invoices folder. Cut and paste with ctrl+x and ctrl+v would also work, but dragging is simpler.\n\n"
+			},
+			{
+				"type": "text",
+				"text": "The two March invoices are invoice-march-1.txt and invoice-march-2.txt. I'll select both, then drag them onto the Invoices folder."
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01MMVB4oso7HHi9GJ93D6zmm",
+				"name": "computer",
+				"input": {
+					"action": "left_click",
+					"coordinate": [
+						900,
+						320
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01KgV6TVPE2QJs3hA5FK6f8W",
+				"name": "computer",
+				"input": {
+					"action": "left_click",
+					"coordinate": [
+						648,
+						398
+					],
+					"text": "ctrl"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01GhiuZzEjK8HcdppiueUADp",
+				"name": "computer",
+				"input": {
+					"action": "get_screenshot"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01MMVB4oso7HHi9GJ93D6zmm",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01KgV6TVPE2QJs3hA5FK6f8W",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01GhiuZzEjK8HcdppiueUADp",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-02.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "thinking",
+				"thinking": "The ctrl-click didn't seem to keep invoice-march-1 selected; after the first click only invoice-march-2 looks highlighted, which is odd. Maybe the modifier was read as a plain click, so I'll try ctrl-clicking invoice-march-1 again.\n\n"
+			},
+			{
+				"type": "text",
+				"text": "The selection shows only invoice-march-2.txt highlighted, so the modifier click didn't add to the selection. I'll ctrl-click invoice-march-1.txt to add it."
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_011WsWakENmdJS8VjhjQysR7",
+				"name": "computer",
+				"input": {
+					"action": "left_click",
+					"coordinate": [
+						900,
+						320
+					],
+					"text": "ctrl"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01SNvm72H47gZBEMjUXLzQtQ",
+				"name": "computer",
+				"input": {
+					"action": "get_screenshot"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_011WsWakENmdJS8VjhjQysR7",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01SNvm72H47gZBEMjUXLzQtQ",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-03.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "thinking",
+				"thinking": "Multi-select with Ctrl doesn't seem to be working, so I'll move the invoices one at a time. Dragging invoice-march-1 onto Invoices is the simplest route, and cut-and-paste is a fallback if that fails.\n\n"
+			},
+			{
+				"type": "text",
+				"text": "Multi-select isn't registering with ctrl-click, so I'll move the files one at a time. Starting with invoice-march-1.txt, I'll drag it onto the Invoices folder."
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_019RZWRgi1b9suXhGFSzxzzv",
+				"name": "computer",
+				"input": {
+					"action": "left_click_drag",
+					"coordinate": [
+						648,
+						318
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_014omgeZDLAGGe5aFcwqeCoa",
+				"name": "computer",
+				"input": {
+					"action": "get_screenshot"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_019RZWRgi1b9suXhGFSzxzzv",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_014omgeZDLAGGe5aFcwqeCoa",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-04.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "thinking",
+				"thinking": "I'm not sure where invoice-march-1 went. My first thought was that the drag moved it into the Invoices folder, but the start point I recorded doesn't match that file, so I'm rechecking which item I actually grabbed.\n\nI'm checking the Invoices folder's contents by opening it, since invoice-march-1 is missing from the view and I can't yet tell where the drag put it.\n\n"
+			},
+			{
+				"type": "text",
+				"text": "The file count dropped from 8 to 7, and invoice-march-1.txt is no longer in the Inbox. I'll open the Invoices folder to see where it went."
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_012XVvsGMMh34DZqtnt9624a",
+				"name": "computer",
+				"input": {
+					"action": "double_click",
+					"coordinate": [
+						648,
+						318
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01Tt96F3Zsy4Y4SSFZL96UaF",
+				"name": "computer",
+				"input": {
+					"action": "get_screenshot"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_012XVvsGMMh34DZqtnt9624a",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01Tt96F3Zsy4Y4SSFZL96UaF",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-05.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "thinking",
+				"thinking": "The status shows 7 items but the view is blank, so it could just be rendering lag. I'll retake the screenshot to check.\n\n"
+			},
+			{
+				"type": "text",
+				"text": "The Invoices window looks empty but reports 7 items, which may be a rendering delay. I'll take another screenshot."
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_018yAN6Q5sNxVVDyRkzcpdw8",
+				"name": "computer",
+				"input": {
+					"action": "get_screenshot"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_018yAN6Q5sNxVVDyRkzcpdw8",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-06.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "thinking",
+				"thinking": "The invoice-march-1 file is already in Invoices. Next I'm moving invoice-march-2 out of Inbox, so I'll use the up arrow to get back to the Inbox view. The Invoices folder isn't showing there, so I'm weighing another route: going up from the Invoices window and dragging march-2 onto the Invoices icon.\n\nRather than dragging the file onto the Invoices icon, which seems to have grabbed the wrong file last time, I'll use cut and paste instead. I'll select invoice-march-2 in Inbox, cut it, then open Invoices and paste it there.\n\n"
+			},
+			{
+				"type": "text",
+				"text": "invoice-march-1.txt is now in Invoices. Next I'll go back up to Inbox to handle invoice-march-2.txt."
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01AUgUDJwgTDCBxzXcpqt7ph",
+				"name": "computer",
+				"input": {
+					"action": "left_click",
+					"coordinate": [
+						617,
+						268
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01DdzzFv1ovorDc4QMjoQPPi",
+				"name": "computer",
+				"input": {
+					"action": "get_screenshot"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01AUgUDJwgTDCBxzXcpqt7ph",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01DdzzFv1ovorDc4QMjoQPPi",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-07.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "text",
+				"text": "Back in Inbox. I'll select invoice-march-2.txt and cut it with Ctrl+X, then paste it into Invoices."
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01KeiB8Y79NMa6BPGsmaKe23",
+				"name": "computer",
+				"input": {
+					"action": "left_click",
+					"coordinate": [
+						900,
+						318
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01GrYBm3RPPv8zNDcBSCsdUk",
+				"name": "computer",
+				"input": {
+					"action": "key",
+					"text": "ctrl+x"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01BiQ5rv9aw2ZT7mBeWVA1Uv",
+				"name": "computer",
+				"input": {
+					"action": "double_click",
+					"coordinate": [
+						648,
+						318
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01CRDrriZQMUa3gxNh7Dzn2A",
+				"name": "computer",
+				"input": {
+					"action": "get_screenshot"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01KeiB8Y79NMa6BPGsmaKe23",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01GrYBm3RPPv8zNDcBSCsdUk",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01BiQ5rv9aw2ZT7mBeWVA1Uv",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01CRDrriZQMUa3gxNh7Dzn2A",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-08.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "thinking",
+				"thinking": "The Invoices window is open now, so I'll paste with ctrl+v. I need it focused first, and clicking an empty area should do that.\n\n"
+			},
+			{
+				"type": "text",
+				"text": "The Invoices window is open. I'll click an empty area to focus it, then paste."
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_012wie7j1suWH2vMPBHAWUTT",
+				"name": "computer",
+				"input": {
+					"action": "left_click",
+					"coordinate": [
+						800,
+						480
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01BHr2ZXfhvJR6Zpd6qBwaBa",
+				"name": "computer",
+				"input": {
+					"action": "key",
+					"text": "ctrl+v"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_017WkVbivkzU8URL3LEVzoe9",
+				"name": "computer",
+				"input": {
+					"action": "get_screenshot"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_012wie7j1suWH2vMPBHAWUTT",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01BHr2ZXfhvJR6Zpd6qBwaBa",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_017WkVbivkzU8URL3LEVzoe9",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-09.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "text",
+				"text": "Both March invoices, invoice-march-1.txt and invoice-march-2.txt, are now in the Invoices folder. The Inbox still holds the other six items: the Invoices folder, agenda-march.txt, invoice-february-1.txt, invoice-may-1.txt, photo-march.txt and receipt-march.txt."
+			}
+		]
+	}
+]

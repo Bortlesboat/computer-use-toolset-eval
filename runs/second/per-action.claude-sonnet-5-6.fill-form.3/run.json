@@ -1,0 +1,133 @@
+{
+	"shape": "per-action",
+	"model": "claude-sonnet-5-6",
+	"task": "fill-form",
+	"attempt": 3,
+	"pass": true,
+	"saw": "[{\"name\":\"Robin Ellery\",\"email\":\"robin.ellery@example.com\",\"workshop\":\"Gear tuning\",\"experience\":\"Some\",\"notes\":\"I will bring a tandem.\",\"tools\":\"yes\"}]",
+	"stop": "end_turn",
+	"turns": 6,
+	"calls": [
+		{
+			"turn": 1,
+			"name": "get_screenshot",
+			"input": {}
+		},
+		{
+			"turn": 2,
+			"name": "left_click",
+			"input": {
+				"coordinate": [
+					570,
+					230
+				]
+			}
+		},
+		{
+			"turn": 2,
+			"name": "type",
+			"input": {
+				"text": "Robin Ellery\trobin.ellery@example.com\tGear tuning"
+			}
+		},
+		{
+			"turn": 2,
+			"name": "left_click",
+			"input": {
+				"coordinate": [
+					413,
+					456
+				]
+			}
+		},
+		{
+			"turn": 2,
+			"name": "left_click",
+			"input": {
+				"coordinate": [
+					570,
+					568
+				]
+			}
+		},
+		{
+			"turn": 2,
+			"name": "type",
+			"input": {
+				"text": "I will bring a tandem."
+			}
+		},
+		{
+			"turn": 2,
+			"name": "left_click",
+			"input": {
+				"coordinate": [
+					412,
+					623
+				]
+			}
+		},
+		{
+			"turn": 2,
+			"name": "left_click",
+			"input": {
+				"coordinate": [
+					412,
+					645
+				]
+			}
+		},
+		{
+			"turn": 2,
+			"name": "get_screenshot",
+			"input": {}
+		},
+		{
+			"turn": 3,
+			"name": "mouse_move",
+			"input": {
+				"coordinate": [
+					900,
+					600
+				]
+			}
+		},
+		{
+			"turn": 3,
+			"name": "get_screenshot",
+			"input": {}
+		},
+		{
+			"turn": 4,
+			"name": "left_click",
+			"input": {
+				"coordinate": [
+					450,
+					697
+				]
+			}
+		},
+		{
+			"turn": 4,
+			"name": "get_screenshot",
+			"input": {}
+		},
+		{
+			"turn": 5,
+			"name": "get_screenshot",
+			"input": {}
+		}
+	],
+	"modelSeconds": 8.467027000000002,
+	"toolSeconds": 5.448028500000045,
+	"tokens": {
+		"input": 14,
+		"cacheWrite": 5250,
+		"cacheRead": 40686,
+		"output": 840
+	},
+	"cost": 0.0256216,
+	"effort": "medium",
+	"commit": "2feb025",
+	"finished": "2026-12-23T01:35:19.051Z"
+}

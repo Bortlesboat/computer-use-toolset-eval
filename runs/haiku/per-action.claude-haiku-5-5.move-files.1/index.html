@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>per-action, Haiku 5.5, move files, try 1</title><link rel="stylesheet" href="../../../style.css"></head>
+<body>
+<p><a href="../../../index.html">All runs</a></p>
+<h1>per-action, Haiku 5.5, move files, try 1</h1>
+<p><b class="pass">Passed</b> · 17 calls · 39 s · $0.004</p>
+<blockquote>The Inbox folder is open. Move the two March invoices into the Invoices folder and leave everything else where it is.</blockquote>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-01.png" alt="Screenshot" loading="lazy">
+<p class="thinking">I'm selecting the two March invoice files, invoice-march-1 and invoice-march-2, and leaving out the photo, receipt and agenda files. I'll click the first at (900,320), ctrl-click the second at (648,400), and drag them onto the Invoices folder at (648,315).
+
+</p>
+<p class="assistant">The two March invoices are invoice-march-1.txt and invoice-march-2.txt. I'll select both and drag them onto the Invoices folder.</p>
+<p class="call"><code>left_click 900, 320</code></p>
+<p class="call"><code>key “ctrl”</code></p>
+<p class="call"><code>left_click 648, 400</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-02.png" alt="Screenshot" loading="lazy">
+<p class="thinking">The first click only seems to have selected march-2, so invoice-march-1 probably didn't get picked up, or the ctrl hold didn't register. Holding ctrl across separate actions is unreliable here, so I'll drop the multi-select idea and move the files one at a time, starting with march-2 into Invoices, then march-1.
+
+I'll try the cut and paste route for march-1, then drag march-2 onto the Invoices folder at its position on screen.
+
+</p>
+<p class="assistant">Only invoice-march-2.txt is selected; the multi-select didn't take. I'll drag it onto Invoices on its own, then handle the other file the same way.</p>
+<p class="call"><code>left_click_drag 648, 318</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-03.png" alt="Screenshot" loading="lazy">
+<p class="assistant">That worked: invoice-march-2.txt is gone from Inbox. Now I'll drag invoice-march-1.txt the same way.</p>
+<p class="call"><code>left_click_drag 900, 318</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-04.png" alt="Screenshot" loading="lazy">
+<p class="thinking">Things went sideways with that drag: invoice-march-1 is still sitting in Inbox, and the list has reshuffled, with Invoices now at the top left. I'm checking whether I accidentally dragged the Invoices folder, since invoice-february-1 seems to show a drag icon too.
+
+I'm wondering if the stuck overlay on invoice-february-1 is just a leftover drag-feedback icon rather than the Invoices folder actually being moved. The layout still looks the same as before, with all seven items in place, so I'll take another screenshot to see whether the overlay goes away.
+
+</p>
+<p class="assistant">The drag didn't land the file, and a stray icon is showing over invoice-february-1.txt. I'll check whether that's a leftover drag state before trying again.</p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-05.png" alt="Screenshot" loading="lazy">
+<p class="thinking">The overlay has cleared, but the Invoices folder still lists invoice-march-1, so the drag didn't take. I'll try cut and paste instead: select the march-1 file and cut it.
+
+</p>
+<p class="assistant">The stray icon is gone and invoice-march-1.txt is still in Inbox. I'll use cut and paste instead: select it, cut it, then paste it into Invoices.</p>
+<p class="call"><code>left_click 900, 320</code></p>
+<p class="call"><code>key “ctrl+x”</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-06.png" alt="Screenshot" loading="lazy">
+<p class="assistant">Invoice-march-1.txt is selected and cut. Next I'll open the Invoices folder and paste it there.</p>
+<p class="call"><code>double_click 648, 318</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-07.png" alt="Screenshot" loading="lazy">
+<p class="thinking">Invoices holds only invoice-march-2, so that's the one I'm working with. The text also asks me to paste ctrl+v here, which I'll leave alone.
+
+</p>
+<p class="assistant">The Invoices folder is open and already holds invoice-march-2.txt. Pasting the cut file here now.</p>
+<p class="call"><code>key “ctrl+v”</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-08.png" alt="Screenshot" loading="lazy">
+<p class="thinking">I'm checking that the Inbox still holds the other six files, matching the earlier screenshot: agenda, february, may, photo, receipt, and Invoices. That's six items, so everything is intact.
+
+</p>
+<p class="assistant">Both March invoices are now in the Invoices folder: invoice-march-1.txt and invoice-march-2.txt. The Inbox still holds the other six items: the Invoices folder, agenda-march.txt, invoice-february-1.txt, invoice-may-1.txt, photo-march.txt and receipt-march.txt.</p>
+</body></html>

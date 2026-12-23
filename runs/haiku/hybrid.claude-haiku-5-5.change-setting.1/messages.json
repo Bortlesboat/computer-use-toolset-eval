@@ -1,0 +1,867 @@
+[
+	{
+		"role": "user",
+		"content": "In the text editor, turn on line numbers and set the tab width to 3."
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "tool_use",
+				"id": "toolu_01FSRnTBBKwnDadGGzMpBHdf",
+				"name": "get_screenshot",
+				"input": {},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01FSRnTBBKwnDadGGzMpBHdf",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-01.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "text",
+				"text": "Mousepad is open. Line numbers and tab width are in the View and Document menus, so I'll start with View."
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01BZRQA1j6MH1CyMkyYkYor6",
+				"name": "input",
+				"input": {
+					"action": "left_click",
+					"coordinate": [
+						612,
+						243
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01TNQvE7r6s2JQeUG75aRyKp",
+				"name": "get_screenshot",
+				"input": {},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01BZRQA1j6MH1CyMkyYkYor6",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01TNQvE7r6s2JQeUG75aRyKp",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-02.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "text",
+				"text": "The View menu didn't open on that click, so I'll click it again."
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01FhfGQuw6Cxczpc9R8Ss4r9",
+				"name": "input",
+				"input": {
+					"action": "left_click",
+					"coordinate": [
+						612,
+						243
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01CUbTn9DPFPqjvvVDArh2Rt",
+				"name": "get_screenshot",
+				"input": {},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01FhfGQuw6Cxczpc9R8Ss4r9",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01CUbTn9DPFPqjvvVDArh2Rt",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-03.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "thinking",
+				"thinking": "I'm wondering whether the menu isn't showing up in the screenshots, or whether it opened and closed before the capture. I'll try opening the Document menu instead, since it might be the one that's actually visible, and check whether the screenshot catches it this time.\n\n"
+			},
+			{
+				"type": "text",
+				"text": "The View menu still isn't showing in the screenshot. I'll try the Document menu instead."
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01P2b2Fks9BSGyuU3h3A3EC3",
+				"name": "input",
+				"input": {
+					"action": "left_click",
+					"coordinate": [
+						662,
+						243
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01Q9Kns3wApp4ZL7yZeLKajm",
+				"name": "get_screenshot",
+				"input": {},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01P2b2Fks9BSGyuU3h3A3EC3",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01Q9Kns3wApp4ZL7yZeLKajm",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-04.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "thinking",
+				"thinking": "The menus aren't showing up in the screenshot, so maybe they open and close on each click. The first click may have opened View and the second closed it, but the screenshot after the first click showed nothing, so the popups might just not be captured. I'll try the keyboard route instead, pressing alt+v, and take a screenshot.\n\n"
+			},
+			{
+				"type": "text",
+				"text": "Menus aren't appearing in the screenshots, so I'll try the keyboard shortcut for the View menu."
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01PpNqbi2SguLzyWqgZo7WMg",
+				"name": "input",
+				"input": {
+					"action": "key",
+					"text": "alt+v"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01BDjysZEQvqcXW7eLne7ExX",
+				"name": "get_screenshot",
+				"input": {},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01PpNqbi2SguLzyWqgZo7WMg",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01BDjysZEQvqcXW7eLne7ExX",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-05.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "thinking",
+				"thinking": "The Document menu is open now, after my earlier click finally registered. Tab Size is in the list, so I'll click it.\n\n"
+			},
+			{
+				"type": "text",
+				"text": "The Document menu is open now and contains Tab Size. I'll open that submenu."
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01NSSHmrSPwYQos6tzWnBp4J",
+				"name": "input",
+				"input": {
+					"action": "left_click",
+					"coordinate": [
+						700,
+						300
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01ERLyvvePP1WF837gj2mmM6",
+				"name": "get_screenshot",
+				"input": {},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01NSSHmrSPwYQos6tzWnBp4J",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01ERLyvvePP1WF837gj2mmM6",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-06.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "text",
+				"text": "The Tab Size item is highlighted but its submenu hasn't opened yet. I'll press the Right arrow key to open it."
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01BfnFpv1e3ym2pHdqCNiMmE",
+				"name": "input",
+				"input": {
+					"action": "key",
+					"text": "Right"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01FsE231fSZ2PkSHkLAdVkqL",
+				"name": "get_screenshot",
+				"input": {},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01BfnFpv1e3ym2pHdqCNiMmE",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01FsE231fSZ2PkSHkLAdVkqL",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-07.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "text",
+				"text": "The Tab Size submenu is open and currently set to 8. I'll select 3."
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01TDikRTWxpNDmwYnuqXK2WD",
+				"name": "input",
+				"input": {
+					"action": "left_click",
+					"coordinate": [
+						879,
+						319
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01NUwcEKbcagXwetVjV16qRf",
+				"name": "input",
+				"input": {
+					"action": "key",
+					"text": "alt+v"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_0142M85iiD8f6jehMJoMqSU8",
+				"name": "get_screenshot",
+				"input": {},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01TDikRTWxpNDmwYnuqXK2WD",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01NUwcEKbcagXwetVjV16qRf",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_0142M85iiD8f6jehMJoMqSU8",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-08.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "text",
+				"text": "The tab width now appears to be 3, and the View menu is open. I'll click Line Numbers."
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01K962DAxqD5ij4Z2a6KJ3SJ",
+				"name": "input",
+				"input": {
+					"action": "left_click",
+					"coordinate": [
+						650,
+						301
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01FvqRgu62DZqPyHyGZe56wh",
+				"name": "get_screenshot",
+				"input": {},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01K962DAxqD5ij4Z2a6KJ3SJ",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01FvqRgu62DZqPyHyGZe56wh",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-09.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "thinking",
+				"thinking": "The screenshot looks like it hasn't caught up yet, since the menu is still open and Line Numbers is unchecked. I'll take another screenshot to see the current state.\n\n"
+			},
+			{
+				"type": "text",
+				"text": "The screenshot may be lagging, since Line Numbers still looks unchecked. I'll take another one to confirm."
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01AK936qbtL8GvjiMXTtEnK8",
+				"name": "get_screenshot",
+				"input": {},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01AK936qbtL8GvjiMXTtEnK8",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-10.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "thinking",
+				"thinking": "I've turned line numbers on, and the indentation looks narrower than it should, so the tab width may have changed. I'll check it under Document > Tab Size, which is quick to open with alt+d and then the arrow keys.\n\n"
+			},
+			{
+				"type": "text",
+				"text": "Line numbers are on. I'll reopen the Tab Size submenu to confirm the width is set to 3."
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_016JyjrkzpcYwpxCUpuWkBb7",
+				"name": "input",
+				"input": {
+					"action": "key",
+					"text": "alt+d"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_0196kDHxoY6L6c3CcRhA4gCd",
+				"name": "input",
+				"input": {
+					"action": "key",
+					"text": "Down"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01BwRmxJVWjGaMu69b4mFwbA",
+				"name": "input",
+				"input": {
+					"action": "key",
+					"text": "Right"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01RyrC7LhuHv2du6t2deNNnH",
+				"name": "get_screenshot",
+				"input": {},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_016JyjrkzpcYwpxCUpuWkBb7",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_0196kDHxoY6L6c3CcRhA4gCd",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01BwRmxJVWjGaMu69b4mFwbA",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01RyrC7LhuHv2du6t2deNNnH",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-11.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "thinking",
+				"thinking": "I got the Help menu open by mistake, since Right moved there instead of the Document menu. I'll close it with Escape and check the Document menu again, though that may not be needed because the indentation already looks like it changed from 8 characters to 3.\n\n"
+			},
+			{
+				"type": "text",
+				"text": "That keystroke opened the Help menu instead, so I'll close it with Escape and leave the settings as they are."
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_016PgSC1CGnp3o1mmDFw4Y1X",
+				"name": "input",
+				"input": {
+					"action": "key",
+					"text": "Escape"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01MjR1RWWS4xxHeBDSXMyxPu",
+				"name": "input",
+				"input": {
+					"action": "key",
+					"text": "Escape"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01McmyEbjosRZuKXcRbkpWxn",
+				"name": "get_screenshot",
+				"input": {},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_016PgSC1CGnp3o1mmDFw4Y1X",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01MjR1RWWS4xxHeBDSXMyxPu",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01McmyEbjosRZuKXcRbkpWxn",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-12.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "text",
+				"text": "Line numbers are on and the tab width is set to 3 in Mousepad (the editor with total.py open). The line numbers show in the gutter, and the indented `return` line shifted to match a 3-column tab."
+			}
+		]
+	}
+]

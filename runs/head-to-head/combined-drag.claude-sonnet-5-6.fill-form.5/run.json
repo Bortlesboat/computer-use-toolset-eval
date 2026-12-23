@@ -1,0 +1,113 @@
+{
+	"shape": "combined-drag",
+	"model": "claude-sonnet-5-6",
+	"task": "fill-form",
+	"attempt": 5,
+	"pass": true,
+	"saw": "[{\"name\":\"Robin Ellery\",\"email\":\"robin.ellery@example.com\",\"workshop\":\"Gear tuning\",\"experience\":\"Some\",\"notes\":\"I will bring a tandem.\",\"tools\":\"yes\"}]",
+	"stop": "end_turn",
+	"turns": 4,
+	"calls": [
+		{
+			"turn": 1,
+			"name": "get_screenshot",
+			"input": {}
+		},
+		{
+			"turn": 2,
+			"name": "left_click",
+			"input": {
+				"coordinate": [
+					570,
+					230
+				]
+			}
+		},
+		{
+			"turn": 2,
+			"name": "type",
+			"input": {
+				"text": "Robin Ellery\trobin.ellery@example.com\tGear tuning"
+			}
+		},
+		{
+			"turn": 2,
+			"name": "left_click",
+			"input": {
+				"coordinate": [
+					413,
+					456
+				]
+			}
+		},
+		{
+			"turn": 2,
+			"name": "left_click",
+			"input": {
+				"coordinate": [
+					570,
+					568
+				]
+			}
+		},
+		{
+			"turn": 2,
+			"name": "type",
+			"input": {
+				"text": "I will bring a tandem."
+			}
+		},
+		{
+			"turn": 2,
+			"name": "left_click",
+			"input": {
+				"coordinate": [
+					412,
+					623
+				]
+			}
+		},
+		{
+			"turn": 2,
+			"name": "left_click",
+			"input": {
+				"coordinate": [
+					412,
+					645
+				]
+			}
+		},
+		{
+			"turn": 2,
+			"name": "get_screenshot",
+			"input": {}
+		},
+		{
+			"turn": 3,
+			"name": "left_click",
+			"input": {
+				"coordinate": [
+					450,
+					697
+				]
+			}
+		},
+		{
+			"turn": 3,
+			"name": "get_screenshot",
+			"input": {}
+		}
+	],
+	"modelSeconds": 7.173185300000011,
+	"toolSeconds": 8.86265919999998,
+	"tokens": {
+		"input": 10,
+		"cacheWrite": 8609,
+		"cacheRead": 14259,
+		"output": 676
+	},
+	"cost": 0.029728400000000002,
+	"effort": "medium",
+	"commit": "0eb2061",
+	"finished": "2026-12-23T02:37:50.752Z"
+}

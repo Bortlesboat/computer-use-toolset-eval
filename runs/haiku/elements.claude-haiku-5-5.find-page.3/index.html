@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>elements, Haiku 5.5, find a page, try 3</title><link rel="stylesheet" href="../../../style.css"></head>
+<body>
+<p><a href="../../../index.html">All runs</a></p>
+<h1>elements, Haiku 5.5, find a page, try 3</h1>
+<p><b class="pass">Passed</b> · 15 calls · 23 s · $0.003</p>
+<blockquote>The browser is open on the website of a bike shop. Find the opening hours of the Oakdale store and leave that page on the screen.</blockquote>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-01.png" alt="Screenshot" loading="lazy">
+<p class="call"><code>left_click 354, 100</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-02.png" alt="Screenshot" loading="lazy">
+<p class="assistant">The page hasn't changed yet, so I'll wait a moment and check again.</p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-03.png" alt="Screenshot" loading="lazy">
+<p class="assistant">Oakdale isn't visible yet; I'll scroll down the list.</p>
+<p class="call"><code>scroll 731, 500 “down:500”</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-04.png" alt="Screenshot" loading="lazy">
+<p class="thinking">The scroll looks minimal, so I'll use find through get_elements to locate what I need.
+
+</p>
+<p class="call"><code>get_elements</code></p>
+<pre>Window &quot;Stores - Harbor Cycles — Mozilla Firefox&quot; (active)
+toggle button &quot;Firefox View&quot; (15, 31) not checked
+page tab &quot;Stores - Harbor Cycles&quot; (120, 31) selected
+button &quot;Close tab&quot; (194, 31)
+button &quot;Open a new tab (Ctrl+T)&quot; (221, 31)
+button &quot;List all tabs&quot; (1449, 31)
+button &quot;Back&quot; (16, 63)
+button &quot;Forward&quot; (46, 63) disabled
+button &quot;Reload&quot; (73, 63)
+button &quot;Home&quot; (101, 63)
+button &quot;View site information&quot; (216, 63)
+combo box &quot;Search or enter address&quot; (748, 64) contains &quot;http://localhost:8000/stores&quot;
+button &quot;Bookmark this page (Ctrl+D)&quot; (1276, 63)
+button &quot;Account&quot; (1391, 63)
+button &quot;Extensions&quot; (1418, 63)
+button &quot;Firefox&quot; (1448, 63)
+link &quot;Brookfield&quot; (453, 136)
+link &quot;Cedar Falls&quot; (456, 203)
+link &quot;Clearwater&quot; (456, 270)
+link &quot;Dover&quot; (440, 337)
+link &quot;Eastgate&quot; (449, 405)
+link &quot;Elmhurst&quot; (449, 472)
+link &quot;Fairview&quot; (446, 539)
+link &quot;Glenwood&quot; (453, 606)
+link &quot;Greenville&quot; (453, 673)
+link &quot;Hillcrest&quot; (446, 740)
+link &quot;Kingston&quot; (448, 807)</pre>
+<p class="call"><code>scroll 731, 500 “down:1500”</code></p>
+<p class="call"><code>get_elements</code></p>
+<pre>Window &quot;Stores - Harbor Cycles — Mozilla Firefox&quot; (active)
+toggle button &quot;Firefox View&quot; (15, 31) not checked
+page tab &quot;Stores - Harbor Cycles&quot; (120, 31) selected
+button &quot;Close tab&quot; (194, 31)
+button &quot;Open a new tab (Ctrl+T)&quot; (221, 31)
+button &quot;List all tabs&quot; (1449, 31)
+button &quot;Back&quot; (16, 63)
+button &quot;Forward&quot; (46, 63) disabled
+button &quot;Reload&quot; (73, 63)
+button &quot;Home&quot; (101, 63)
+button &quot;View site information&quot; (216, 63)
+combo box &quot;Search or enter address&quot; (748, 64) contains &quot;http://localhost:8000/stores&quot;
+button &quot;Bookmark this page (Ctrl+D)&quot; (1276, 63)
+button &quot;Account&quot; (1391, 63)
+button &quot;Extensions&quot; (1418, 63)
+button &quot;Firefox&quot; (1448, 63)
+link &quot;Oakdale&quot; (447, 90)
+link &quot;Oakland&quot; (447, 157)
+link &quot;Oakridge&quot; (450, 224)
+link &quot;Pinehurst&quot; (451, 291)
+link &quot;Riverside&quot; (450, 358)
+link &quot;Salem&quot; (440, 425)
+link &quot;Springfield&quot; (455, 492)
+link &quot;Summit&quot; (445, 559)
+link &quot;Westbrook&quot; (454, 626)
+link &quot;Woodstock&quot; (456, 694)</pre>
+<p class="call"><code>left_click 447, 90</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-05.png" alt="Screenshot" loading="lazy">
+<p class="assistant">The click may still be loading the page, so I'll check again.</p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-06.png" alt="Screenshot" loading="lazy">
+<p class="call"><code>left_click 560, 210</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-07.png" alt="Screenshot" loading="lazy">
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-08.png" alt="Screenshot" loading="lazy">
+<p class="assistant">The Oakdale store's opening hours are on screen now (the Opening hours page, at localhost:8000/stores/oakdale/hours):
+
+- Monday to Friday: 9:00 to 18:00
+- Saturday: 10:00 to 16:00
+- Sunday: Closed</p>
+</body></html>

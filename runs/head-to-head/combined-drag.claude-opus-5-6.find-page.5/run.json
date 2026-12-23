@@ -1,0 +1,108 @@
+{
+	"shape": "combined-drag",
+	"model": "claude-opus-5-6",
+	"task": "find-page",
+	"attempt": 5,
+	"pass": true,
+	"saw": "/stores/oakdale/hours",
+	"stop": "end_turn",
+	"turns": 11,
+	"calls": [
+		{
+			"turn": 1,
+			"name": "get_screenshot",
+			"input": {}
+		},
+		{
+			"turn": 2,
+			"name": "left_click",
+			"input": {
+				"coordinate": [
+					354,
+					101
+				]
+			}
+		},
+		{
+			"turn": 3,
+			"name": "get_screenshot",
+			"input": {}
+		},
+		{
+			"turn": 4,
+			"name": "scroll",
+			"input": {
+				"coordinate": [
+					732,
+					500
+				],
+				"direction": "down",
+				"amount": 1000
+			}
+		},
+		{
+			"turn": 5,
+			"name": "get_screenshot",
+			"input": {}
+		},
+		{
+			"turn": 6,
+			"name": "scroll",
+			"input": {
+				"coordinate": [
+					732,
+					500
+				],
+				"direction": "down",
+				"amount": 500
+			}
+		},
+		{
+			"turn": 6,
+			"name": "get_screenshot",
+			"input": {}
+		},
+		{
+			"turn": 7,
+			"name": "left_click",
+			"input": {
+				"coordinate": [
+					446,
+					514
+				]
+			}
+		},
+		{
+			"turn": 8,
+			"name": "get_screenshot",
+			"input": {}
+		},
+		{
+			"turn": 9,
+			"name": "left_click",
+			"input": {
+				"coordinate": [
+					560,
+					211
+				]
+			}
+		},
+		{
+			"turn": 10,
+			"name": "get_screenshot",
+			"input": {}
+		}
+	],
+	"modelSeconds": 11.47808329999988,
+	"toolSeconds": 7.097688800000061,
+	"tokens": {
+		"input": 24,
+		"cacheWrite": 3507,
+		"cacheRead": 85075,
+		"output": 662
+	},
+	"cost": 0.047886,
+	"effort": "medium",
+	"commit": "0eb2061",
+	"finished": "2026-12-23T02:42:31.735Z"
+}

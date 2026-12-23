@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>elements, Sonnet 5.6, move files, try 2</title><link rel="stylesheet" href="../../../style.css"></head>
+<body>
+<p><a href="../../../index.html">All runs</a></p>
+<h1>elements, Sonnet 5.6, move files, try 2</h1>
+<p><b class="pass">Passed</b> · 14 calls · 22 s · $0.056</p>
+<blockquote>The Inbox folder is open. Move the two March invoices into the Invoices folder and leave everything else where it is.</blockquote>
+<p class="call"><code>get_elements</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<pre>Window &quot;Inbox&quot; (active)
+menu &quot;File&quot; (503, 244)
+menu &quot;Edit&quot; (533, 244)
+menu &quot;View&quot; (567, 244)
+menu &quot;Bookmarks&quot; (620, 244)
+menu &quot;Go&quot; (667, 244)
+menu &quot;Tools&quot; (699, 244)
+menu &quot;Help&quot; (735, 244)
+button &quot;New Tab&quot; (505, 270)
+button &quot;Previous Folder&quot; (533, 270) disabled
+toggle button &quot;&quot; (562, 270) not checked
+button &quot;Next Folder&quot; (590, 270) disabled
+button &quot;Parent Folder&quot; (618, 270)
+button &quot;Home Folder&quot; (646, 270)
+text &quot;&quot; (803, 269) contains &quot;/home/node/Inbox&quot;
+button &quot;Jump to&quot; (960, 270)
+button &quot;Places&quot; (545, 298)
+table cell &quot;Home Folder&quot; (556, 321)
+table cell &quot;Desktop&quot; (556, 341)
+status bar &quot;8 items&quot; (732, 586)</pre>
+<img src="screenshot-01.png" alt="Screenshot" loading="lazy">
+<p class="thinking">The filenames already tell me these are the two March invoices, so I don't need to open them to check dates. Ctrl-click doesn't seem to be an option here, and the two files aren't next to each other for a rubber-band selection. I'll either use a pattern-select command or just drag each one onto the Invoices folder.
+
+</p>
+<p class="call"><code>left_click_drag 900, 328</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-02.png" alt="Screenshot" loading="lazy">
+<p class="thinking">The drag ran from the current cursor position to march-1 and nothing moved, since a drag has to start from where the cursor already is. So I need to get to the file first, then drag it over to Invoices.
+
+</p>
+<p class="call"><code>mouse_move 900, 318</code></p>
+<p class="call"><code>left_click_drag 648, 318</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-03.png" alt="Screenshot" loading="lazy">
+<p class="thinking">I'm thinking the screen may still be updating, so I'll take another screenshot before deciding anything.
+
+</p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-04.png" alt="Screenshot" loading="lazy">
+<p class="call"><code>mouse_move 900, 318</code></p>
+<p class="call"><code>left_click_drag 648, 318</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-05.png" alt="Screenshot" loading="lazy">
+<p class="thinking">I'll check the result once the page has refreshed, and then move on to opening Invoices.
+
+</p>
+<p class="call"><code>double_click 648, 318</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-06.png" alt="Screenshot" loading="lazy">
+<p class="thinking">Both pieces have moved now. The double-click might take a moment to open, so I'll check that next.
+
+</p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-07.png" alt="Screenshot" loading="lazy">
+<p class="assistant">Done. I moved `invoice-march-1.txt` and `invoice-march-2.txt` into the Invoices folder, and opened it to confirm both are there.
+
+The rest is still in Inbox: `agenda-march.txt`, `invoice-february-1.txt`, `invoice-may-1.txt`, `photo-march.txt` and `receipt-march.txt`. I picked the March invoices by filename; the two files I moved show as 0 bytes, so they have no contents to check. The window is now showing the Invoices folder.</p>
+</body></html>

@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>waits, Haiku 5.5, move files, try 2</title><link rel="stylesheet" href="../../../style.css"></head>
+<body>
+<p><a href="../../../index.html">All runs</a></p>
+<h1>waits, Haiku 5.5, move files, try 2</h1>
+<p><b class="pass">Passed</b> · 21 calls · 40 s · $0.004</p>
+<blockquote>The Inbox folder is open. Move the two March invoices into the Invoices folder and leave everything else where it is.</blockquote>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-01.png" alt="Screenshot" loading="lazy">
+<p class="thinking">I'm picking out the two March invoice files, invoice-march-1.txt and invoice-march-2.txt, and leaving the photo, receipt, and agenda files alone. I'll select the first by clicking, add the second with ctrl+click, cut them, then paste them into the Invoices folder, or drag them there instead.
+
+</p>
+<p class="assistant">The two March invoices appear to be invoice-march-1.txt and invoice-march-2.txt. I'll select both and cut them.</p>
+<p class="call"><code>left_click 899, 330</code></p>
+<p class="call"><code>left_click 648, 410 “ctrl”</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-02.png" alt="Screenshot" loading="lazy">
+<p class="thinking">The first click on invoice-march-1 didn't register; the selection only holds invoice-march-2. It may have been swallowed by window focus, so I'll Ctrl+click invoice-march-1 to add it.
+
+</p>
+<p class="assistant">The first click didn't register, so only invoice-march-2.txt is selected. I'll ctrl+click invoice-march-1.txt to add it.</p>
+<p class="call"><code>left_click 899, 330 “ctrl”</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-03.png" alt="Screenshot" loading="lazy">
+<p class="thinking">Ctrl-clicking march-2 didn't seem to toggle it properly, and only invoice-march-1 shows as selected now, so the earlier state may have been a rendering lag. I'll ctrl+click march-2 again.
+
+</p>
+<p class="assistant">The selection now shows only invoice-march-1.txt, so I'll ctrl+click invoice-march-2.txt to add it.</p>
+<p class="call"><code>left_click 648, 400 “ctrl”</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-04.png" alt="Screenshot" loading="lazy">
+<p class="thinking">Ctrl-click doesn't seem to be registering the modifier, so I'll move the files one at a time instead. March-2 is already selected, so I'll cut it, open Invoices, and paste it there, then come back for march-1.
+
+</p>
+<p class="assistant">Ctrl-click isn't adding to the selection, so I'll move the files one at a time. invoice-march-2.txt is selected now, so I'll cut it.</p>
+<p class="call"><code>key “ctrl+x”</code></p>
+<p class="call"><code>double_click 648, 320</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-05.png" alt="Screenshot" loading="lazy">
+<p class="thinking">The Invoices folder is already open in this window, so I'll paste with ctrl+v. I'm wondering if I need to click an empty area first to get focus, but a click there wouldn't do any harm, so I'll just press ctrl+v.
+
+</p>
+<p class="assistant">The Invoices folder is open. I'll paste the cut file here.</p>
+<p class="call"><code>key “ctrl+v”</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-06.png" alt="Screenshot" loading="lazy">
+<p class="thinking">I'm heading back to the Inbox, weighing alt+Left against the back button, and wondering whether the back arrow at (532,268) is greyed out. Since it may be, I'll use alt+Up to go to the parent, or click the up arrow at (617,268) instead.
+
+</p>
+<p class="assistant">invoice-march-2.txt is now in Invoices. Next I'll go back up to Inbox for invoice-march-1.txt.</p>
+<p class="call"><code>left_click 617, 268</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-07.png" alt="Screenshot" loading="lazy">
+<p class="assistant">Back in Inbox, I'll select invoice-march-1.txt and cut it.</p>
+<p class="call"><code>left_click 899, 320</code></p>
+<p class="call"><code>key “ctrl+x”</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-08.png" alt="Screenshot" loading="lazy">
+<p class="assistant">Now I'll open Invoices and paste it there.</p>
+<p class="call"><code>double_click 648, 320</code></p>
+<p class="call"><code>key “ctrl+v”</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-09.png" alt="Screenshot" loading="lazy">
+<p class="assistant">I moved both March invoices, invoice-march-1.txt and invoice-march-2.txt, from Inbox into the Invoices folder. Invoices now holds those two files, and the Inbox has the other six items (the Invoices folder, agenda-march, invoice-february-1, invoice-may-1, photo-march and receipt-march) still in place.
+
+I moved each file separately using cut and paste, so nothing was copied or duplicated.</p>
+</body></html>

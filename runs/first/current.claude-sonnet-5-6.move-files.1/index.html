@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>current, Sonnet 5.6, move files, try 1</title><link rel="stylesheet" href="../../../style.css"></head>
+<body>
+<p><a href="../../../index.html">All runs</a></p>
+<h1>current, Sonnet 5.6, move files, try 1</h1>
+<p><b class="pass">Passed</b> · 28 calls · 28 s · $0.099</p>
+<blockquote>The Inbox folder is open. Move the two March invoices into the Invoices folder and leave everything else where it is.</blockquote>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-01.png" alt="Screenshot" loading="lazy">
+<p class="thinking">I'm going to select the two March files, but Ctrl-click doesn't seem to work here, so I'm considering PCManFM's select-by-pattern option or dragging each file over to Invoices one at a time. I should also remember that filenames might not match the actual dates, though going by the name should be fine.
+
+</p>
+<p class="call"><code>left_click 900, 328</code></p>
+<p class="call"><code>left_click_drag 648, 320</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-02.png" alt="Screenshot" loading="lazy">
+<p class="thinking">My click-and-drag was read as a double-click, so I'm cancelling that and trying the drag again.
+
+</p>
+<p class="call"><code>left_click 796, 581</code></p>
+<p class="call"><code>left_click_drag 648, 320</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-03.png" alt="Screenshot" loading="lazy">
+<p class="thinking">The drag has to begin from where the cursor is now, which is on the Cancel button, so I'll need to move the mouse there first before dragging.
+
+</p>
+<p class="call"><code>mouse_move 900, 320</code></p>
+<p class="call"><code>left_click_drag 648, 320</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-04.png" alt="Screenshot" loading="lazy">
+<p class="thinking">The drag didn't take, so I'm falling back to cut and paste: cut the file, open Invoices, paste it there, then go back. Right-click &quot;Move to&quot; is the other route.
+
+</p>
+<p class="call"><code>key “ctrl+x”</code></p>
+<p class="call"><code>double_click 648, 320</code></p>
+<p class="call"><code>key “ctrl+v”</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-05.png" alt="Screenshot" loading="lazy">
+<p class="thinking">Maybe it's still loading, so I'll take another screenshot to check.
+
+</p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-06.png" alt="Screenshot" loading="lazy">
+<p class="thinking">Next I'll go up and pick march-2.
+
+</p>
+<p class="call"><code>left_click 616, 268</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-07.png" alt="Screenshot" loading="lazy">
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-08.png" alt="Screenshot" loading="lazy">
+<p class="call"><code>left_click 900, 328</code></p>
+<p class="call"><code>key “ctrl+x”</code></p>
+<p class="call"><code>double_click 648, 320</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-09.png" alt="Screenshot" loading="lazy">
+<p class="call"><code>key “ctrl+v”</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-10.png" alt="Screenshot" loading="lazy">
+<img src="screenshot-11.png" alt="Screenshot" loading="lazy">
+<p class="thinking">I need to check the Inbox to confirm that the change went through.
+
+</p>
+<p class="call"><code>left_click 616, 268</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-12.png" alt="Screenshot" loading="lazy">
+<img src="screenshot-13.png" alt="Screenshot" loading="lazy">
+<p class="thinking">The app chooser dialog came up and I cancelled out of it, so nothing changed. Nothing to worry about there.
+
+</p>
+<p class="assistant">Done. `invoice-march-1.txt` and `invoice-march-2.txt` are now in `Inbox/Invoices`.
+
+Everything else is still in the Inbox: `agenda-march.txt`, `invoice-february-1.txt`, `invoice-may-1.txt`, `photo-march.txt` and `receipt-march.txt`. I picked the two invoices by their filenames and didn't open them. I left `receipt-march.txt` in place because it's named as a receipt, not an invoice.</p>
+</body></html>

@@ -1,0 +1,142 @@
+{
+	"shape": "hybrid",
+	"model": "claude-opus-5-6",
+	"task": "fill-form",
+	"attempt": 2,
+	"pass": true,
+	"saw": "[{\"name\":\"Robin Ellery\",\"email\":\"robin.ellery@example.com\",\"workshop\":\"Gear tuning\",\"experience\":\"Some\",\"notes\":\"I will bring a tandem.\",\"tools\":\"yes\"}]",
+	"stop": "end_turn",
+	"turns": 6,
+	"calls": [
+		{
+			"turn": 1,
+			"name": "get_screenshot",
+			"input": {}
+		},
+		{
+			"turn": 2,
+			"name": "input",
+			"input": {
+				"action": "left_click",
+				"coordinate": [
+					571,
+					231
+				]
+			}
+		},
+		{
+			"turn": 2,
+			"name": "input",
+			"input": {
+				"action": "type",
+				"text": "Robin Ellery\trobin.ellery@example.com\tGear"
+			}
+		},
+		{
+			"turn": 2,
+			"name": "input",
+			"input": {
+				"action": "left_click",
+				"coordinate": [
+					413,
+					457
+				]
+			}
+		},
+		{
+			"turn": 2,
+			"name": "input",
+			"input": {
+				"action": "left_click",
+				"coordinate": [
+					571,
+					569
+				]
+			}
+		},
+		{
+			"turn": 2,
+			"name": "input",
+			"input": {
+				"action": "type",
+				"text": "I will bring a tandem."
+			}
+		},
+		{
+			"turn": 2,
+			"name": "input",
+			"input": {
+				"action": "left_click",
+				"coordinate": [
+					412,
+					624
+				]
+			}
+		},
+		{
+			"turn": 2,
+			"name": "input",
+			"input": {
+				"action": "left_click",
+				"coordinate": [
+					412,
+					646
+				]
+			}
+		},
+		{
+			"turn": 2,
+			"name": "get_screenshot",
+			"input": {}
+		},
+		{
+			"turn": 3,
+			"name": "input",
+			"input": {
+				"action": "mouse_move",
+				"coordinate": [
+					950,
+					600
+				]
+			}
+		},
+		{
+			"turn": 3,
+			"name": "get_screenshot",
+			"input": {}
+		},
+		{
+			"turn": 4,
+			"name": "input",
+			"input": {
+				"action": "left_click",
+				"coordinate": [
+					451,
+					698
+				]
+			}
+		},
+		{
+			"turn": 4,
+			"name": "get_screenshot",
+			"input": {}
+		},
+		{
+			"turn": 5,
+			"name": "get_screenshot",
+			"input": {}
+		}
+	],
+	"modelSeconds": 14.793214200000104,
+	"toolSeconds": 3.811418100000068,
+	"tokens": {
+		"input": 14,
+		"cacheWrite": 7701,
+		"cacheRead": 32248,
+		"output": 955
+	},
+	"cost": 0.0641106,
+	"effort": "medium",
+	"commit": "98fdc6b",
+	"finished": "2026-12-23T01:24:05.229Z"
+}

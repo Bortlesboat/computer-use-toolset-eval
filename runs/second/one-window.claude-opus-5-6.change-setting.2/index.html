@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>one-window, Opus 5.6, change a setting, try 2</title><link rel="stylesheet" href="../../../style.css"></head>
+<body>
+<p><a href="../../../index.html">All runs</a></p>
+<h1>one-window, Opus 5.6, change a setting, try 2</h1>
+<p><b class="pass">Passed</b> · 21 calls · 26 s · $0.122</p>
+<blockquote>In the text editor, turn on line numbers and set the tab width to 3.</blockquote>
+<p class="call"><code>list_windows</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<pre>6291459 &quot;~/total.py - Mousepad&quot; 489x384 active</pre>
+<img src="screenshot-01.png" alt="Screenshot" loading="lazy">
+<p class="call"><code>left_click 533, 244</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-02.png" alt="Screenshot" loading="lazy">
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-03.png" alt="Screenshot" loading="lazy">
+<p class="call"><code>left_click 573, 533</code></p>
+<p class="call"><code>get_cursor_position</code></p>
+<p class="call"><code>list_windows</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<pre>{
+  &quot;x&quot;: 573,
+  &quot;y&quot;: 533
+}</pre>
+<pre>6291459 &quot;~/total.py - Mousepad&quot; 489x384
+6291562 &quot;Mousepad Preferences&quot; 286x380 active</pre>
+<img src="screenshot-04.png" alt="Screenshot" loading="lazy">
+<p class="call"><code>left_click 615, 312</code></p>
+<p class="call"><code>left_click 671, 267</code></p>
+<p class="call"><code>mouse_move 730, 595</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-05.png" alt="Screenshot" loading="lazy">
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-06.png" alt="Screenshot" loading="lazy">
+<p class="call"><code>type “3	”</code></p>
+<p class="call"><code>get_cursor_position</code></p>
+<p class="call"><code>list_windows</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<pre>{
+  &quot;x&quot;: 730,
+  &quot;y&quot;: 595
+}</pre>
+<pre>6291459 &quot;~/total.py - Mousepad&quot; 489x384
+6291562 &quot;Mousepad Preferences&quot; 286x380 active</pre>
+<img src="screenshot-07.png" alt="Screenshot" loading="lazy">
+<p class="assistant">Both settings are applied. I'll close the preferences window.</p>
+<p class="call"><code>left_click 867, 244</code></p>
+<p class="call"><code>get_cursor_position</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<pre>{
+  &quot;x&quot;: 867,
+  &quot;y&quot;: 244
+}</pre>
+<img src="screenshot-08.png" alt="Screenshot" loading="lazy">
+<p class="assistant">Done. In the text editor (Mousepad), line numbers are now on and the tab width is 3. Both changes already show in your open file, `total.py`. The file's contents weren't changed.</p>
+</body></html>

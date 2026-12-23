@@ -1,0 +1,152 @@
+{
+	"shape": "per-action",
+	"model": "claude-haiku-5-5",
+	"task": "move-files",
+	"attempt": 3,
+	"pass": true,
+	"saw": "./Invoices/invoice-march-1.txt ./Invoices/invoice-march-2.txt ./agenda-march.txt ./invoice-february-1.txt ./invoice-may-1.txt ./photo-march.txt ./receipt-march.txt",
+	"stop": "end_turn",
+	"turns": 8,
+	"calls": [
+		{
+			"turn": 1,
+			"name": "get_screenshot",
+			"input": {}
+		},
+		{
+			"turn": 2,
+			"name": "left_click",
+			"input": {
+				"coordinate": [
+					900,
+					320
+				]
+			}
+		},
+		{
+			"turn": 2,
+			"name": "left_click",
+			"input": {
+				"coordinate": [
+					648,
+					400
+				]
+			}
+		},
+		{
+			"turn": 3,
+			"name": "key",
+			"input": {
+				"text": "ctrl+x"
+			}
+		},
+		{
+			"turn": 3,
+			"name": "left_click",
+			"input": {
+				"coordinate": [
+					648,
+					320
+				]
+			}
+		},
+		{
+			"turn": 3,
+			"name": "get_screenshot",
+			"input": {}
+		},
+		{
+			"turn": 4,
+			"name": "double_click",
+			"input": {
+				"coordinate": [
+					648,
+					320
+				]
+			}
+		},
+		{
+			"turn": 4,
+			"name": "key",
+			"input": {
+				"text": "ctrl+v"
+			}
+		},
+		{
+			"turn": 4,
+			"name": "get_screenshot",
+			"input": {}
+		},
+		{
+			"turn": 5,
+			"name": "left_click",
+			"input": {
+				"coordinate": [
+					617,
+					268
+				]
+			}
+		},
+		{
+			"turn": 5,
+			"name": "get_screenshot",
+			"input": {}
+		},
+		{
+			"turn": 6,
+			"name": "get_screenshot",
+			"input": {}
+		},
+		{
+			"turn": 7,
+			"name": "left_click",
+			"input": {
+				"coordinate": [
+					900,
+					320
+				]
+			}
+		},
+		{
+			"turn": 7,
+			"name": "key",
+			"input": {
+				"text": "ctrl+x"
+			}
+		},
+		{
+			"turn": 7,
+			"name": "double_click",
+			"input": {
+				"coordinate": [
+					648,
+					320
+				]
+			}
+		},
+		{
+			"turn": 7,
+			"name": "key",
+			"input": {
+				"text": "ctrl+v"
+			}
+		},
+		{
+			"turn": 7,
+			"name": "get_screenshot",
+			"input": {}
+		}
+	],
+	"modelSeconds": 12.533747399999992,
+	"toolSeconds": 7.603357700000111,
+	"tokens": {
+		"input": 18,
+		"cacheWrite": 14724,
+		"cacheRead": 51857,
+		"output": 1719
+	},
+	"cost": 0.00322037,
+	"effort": "medium",
+	"commit": "0eb2061",
+	"finished": "2026-12-23T02:11:02.084Z"
+}

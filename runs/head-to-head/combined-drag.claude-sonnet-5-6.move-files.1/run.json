@@ -1,0 +1,92 @@
+{
+	"shape": "combined-drag",
+	"model": "claude-sonnet-5-6",
+	"task": "move-files",
+	"attempt": 1,
+	"pass": true,
+	"saw": "./Invoices/invoice-march-1.txt ./Invoices/invoice-march-2.txt ./agenda-march.txt ./invoice-february-1.txt ./invoice-may-1.txt ./photo-march.txt ./receipt-march.txt",
+	"stop": "end_turn",
+	"turns": 6,
+	"calls": [
+		{
+			"turn": 1,
+			"name": "get_screenshot",
+			"input": {}
+		},
+		{
+			"turn": 2,
+			"name": "left_click_drag",
+			"input": {
+				"start_coordinate": [
+					649,
+					397
+				],
+				"coordinate": [
+					648,
+					318
+				]
+			}
+		},
+		{
+			"turn": 2,
+			"name": "get_screenshot",
+			"input": {}
+		},
+		{
+			"turn": 3,
+			"name": "left_click_drag",
+			"input": {
+				"start_coordinate": [
+					900,
+					317
+				],
+				"coordinate": [
+					648,
+					318
+				]
+			}
+		},
+		{
+			"turn": 3,
+			"name": "get_screenshot",
+			"input": {}
+		},
+		{
+			"turn": 4,
+			"name": "double_click",
+			"input": {
+				"coordinate": [
+					648,
+					318
+				]
+			}
+		},
+		{
+			"turn": 4,
+			"name": "get_screenshot",
+			"input": {}
+		},
+		{
+			"turn": 5,
+			"name": "left_click",
+			"input": {
+				"coordinate": [
+					616,
+					268
+				]
+			}
+		}
+	],
+	"modelSeconds": 8.487398999999977,
+	"toolSeconds": 8.329348400000075,
+	"tokens": {
+		"input": 14,
+		"cacheWrite": 5618,
+		"cacheRead": 36373,
+		"output": 672
+	},
+	"cost": 0.024430300000000002,
+	"effort": "medium",
+	"commit": "0eb2061",
+	"finished": "2026-12-23T02:40:06.966Z"
+}

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>no-crosshair, Haiku 5.5, fill in a form, try 1</title><link rel="stylesheet" href="../../../style.css"></head>
+<body>
+<p><a href="../../../index.html">All runs</a></p>
+<h1>no-crosshair, Haiku 5.5, fill in a form, try 1</h1>
+<p><b class="pass">Passed</b> · 20 calls · 19 s · $0.003</p>
+<blockquote>The browser is open on a sign-up form for a workshop. Fill it in and send it. Name: Robin Ellery. Email: robin.ellery@example.com. Workshop: Gear tuning. Experience: Some. They want to say &quot;I will bring a tandem.&quot; and need to borrow tools. They don't want the newsletter.</blockquote>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-01.png" alt="Screenshot" loading="lazy">
+<p class="call"><code>left_click 570, 230</code></p>
+<p class="call"><code>type “Robin Ellery”</code></p>
+<p class="call"><code>left_click 570, 299</code></p>
+<p class="call"><code>type “robin.ellery@example.com”</code></p>
+<p class="call"><code>left_click 563, 367</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-02.png" alt="Screenshot" loading="lazy">
+<p class="assistant">The dropdown didn't open visibly. I'll click it again.</p>
+<p class="call"><code>left_click 563, 367</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-03.png" alt="Screenshot" loading="lazy">
+<p class="thinking">I'm checking whether the dropdown is open but just not showing in the screenshot. Since the focus is on the select, I could press Down to reveal the options, or try alt+Down. Typing &quot;Gear&quot; should also select the matching option, which seems simpler.
+
+</p>
+<p class="assistant">The dropdown list doesn't show in the screenshot, so I'll select the option with the keyboard.</p>
+<p class="call"><code>type “Gear”</code></p>
+<p class="call"><code>key “Return”</code></p>
+<p class="call"><code>left_click 456, 456</code></p>
+<p class="call"><code>left_click 570, 569</code></p>
+<p class="call"><code>type “I will bring a tandem.”</code></p>
+<p class="call"><code>left_click 412, 623</code></p>
+<p class="call"><code>left_click 412, 645</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-04.png" alt="Screenshot" loading="lazy">
+<p class="assistant">Everything is filled in correctly. Submitting now.</p>
+<p class="call"><code>left_click 450, 697</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-05.png" alt="Screenshot" loading="lazy">
+<p class="thinking">The page still looks the same, so the submit may be processing or the navigation hasn't happened yet. I'll wait a moment and take another screenshot.
+
+</p>
+<p class="assistant">The page looks unchanged after clicking Sign up, so I'll check again in case it's still loading.</p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-06.png" alt="Screenshot" loading="lazy">
+<p class="assistant">The workshop sign-up for Robin Ellery is submitted, and the site shows &quot;You are signed up. See you on Saturday.&quot;
+
+I entered the name and email, chose Gear tuning, and selected &quot;Some&quot; for experience. The note reads &quot;I will bring a tandem.&quot; I ticked &quot;I need to borrow tools&quot; and unticked the newsletter.</p>
+</body></html>

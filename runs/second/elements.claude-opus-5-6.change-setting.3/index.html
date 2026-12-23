@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>elements, Opus 5.6, change a setting, try 3</title><link rel="stylesheet" href="../../../style.css"></head>
+<body>
+<p><a href="../../../index.html">All runs</a></p>
+<h1>elements, Opus 5.6, change a setting, try 3</h1>
+<p><b class="pass">Passed</b> · 14 calls · 20 s · $0.039</p>
+<blockquote>In the text editor, turn on line numbers and set the tab width to 3.</blockquote>
+<p class="call"><code>get_elements</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<pre>Window &quot;~/total.py - Mousepad&quot; (active)
+menu &quot;File&quot; (503, 244)
+menu &quot;Edit&quot; (533, 244)
+menu &quot;Search&quot; (572, 244)
+menu &quot;View&quot; (613, 244)
+menu &quot;Document&quot; (663, 244)
+menu &quot;Help&quot; (712, 244)
+text &quot;&quot; (732, 427) contains &quot;def total(items):
+	return sum(items)&quot; focused</pre>
+<img src="screenshot-01.png" alt="Screenshot" loading="lazy">
+<p class="call"><code>left_click 533, 244</code></p>
+<p class="call"><code>get_elements</code></p>
+<pre>Window &quot;~/total.py - Mousepad&quot; (active)
+menu &quot;File&quot; (503, 244)
+menu &quot;Edit&quot; (533, 244) selected
+menu item &quot;Undo&quot; (649, 263) disabled
+menu item &quot;Redo&quot; (649, 282) disabled
+menu item &quot;Cut&quot; (649, 302) disabled
+menu item &quot;Copy&quot; (649, 321) disabled
+menu item &quot;Paste&quot; (649, 340)
+menu &quot;Paste Special&quot; (649, 359)
+menu item &quot;Delete Selection&quot; (649, 378)
+menu item &quot;Delete Line&quot; (649, 397)
+menu item &quot;Select All&quot; (649, 417)
+menu &quot;Convert&quot; (649, 437)
+menu &quot;Move&quot; (649, 456)
+menu item &quot;Duplicate Line / Selection&quot; (649, 475)
+menu item &quot;Increase Indent&quot; (649, 494)
+menu item &quot;Decrease Indent&quot; (649, 513)
+menu item &quot;Preferences...&quot; (649, 533)
+menu &quot;Search&quot; (572, 244)
+menu &quot;View&quot; (613, 244)
+menu &quot;Document&quot; (663, 244)
+menu &quot;Help&quot; (712, 244)
+text &quot;&quot; (732, 427) contains &quot;def total(items):
+	return sum(items)&quot;</pre>
+<p class="call"><code>left_click 649, 533</code></p>
+<p class="call"><code>get_elements</code></p>
+<pre>Window &quot;~/total.py - Mousepad&quot;
+menu &quot;File&quot; (503, 244)
+menu &quot;Edit&quot; (533, 244)
+menu &quot;Search&quot; (572, 244)
+menu &quot;View&quot; (613, 244)
+menu &quot;Document&quot; (663, 244)
+menu &quot;Help&quot; (712, 244)
+text &quot;&quot; (732, 427) contains &quot;def total(items):
+	return sum(items)&quot;
+
+Window &quot;Mousepad Preferences&quot; (active)
+page tab &quot;View&quot; (620, 268) selected
+check box &quot;Show line numbers&quot; (735, 312) not checked
+check box &quot;Display whitespace&quot; (735, 330) not checked
+check box &quot;Display line endings&quot; (735, 347) not checked
+check box &quot;Long line margin at column:&quot; (686, 370) not checked
+spin button &quot;&quot; (817, 370) contains &quot;80&quot; disabled
+check box &quot;Highlight current line&quot; (735, 392) not checked
+check box &quot;Highlight matching brackets&quot; (735, 410) not checked
+check box &quot;Wrap long lines&quot; (735, 427) not checked
+label &quot;Display&quot; (619, 293)
+button &quot;Monospace Regular&quot; (688, 491) disabled
+check box &quot;Use system monospace font&quot; (688, 466) checked
+label &quot;Font&quot; (610, 446)
+combo box &quot;none&quot; (658, 539)
+label &quot;Color Scheme&quot; (637, 515)
+page tab &quot;Editor&quot; (671, 268)
+page tab &quot;Window&quot; (730, 268)
+page tab &quot;File&quot; (785, 268)
+page tab &quot;Plugins&quot; (839, 268)</pre>
+<p class="call"><code>left_click 735, 312</code></p>
+<p class="call"><code>get_elements</code></p>
+<p class="call"><code>left_click 671, 268</code></p>
+<p class="call"><code>get_elements</code></p>
+<pre>Window &quot;~/total.py - Mousepad&quot;
+menu &quot;File&quot; (503, 244)
+menu &quot;Edit&quot; (533, 244)
+menu &quot;Search&quot; (572, 244)
+menu &quot;View&quot; (613, 244)
+menu &quot;Document&quot; (663, 244)
+menu &quot;Help&quot; (712, 244)
+text &quot;&quot; (732, 427) contains &quot;def total(items):
+	return sum(items)&quot;
+
+Window &quot;Mousepad Preferences&quot; (active)
+page tab &quot;View&quot; (620, 268) selected
+check box &quot;Show line numbers&quot; (735, 312) checked
+check box &quot;Display whitespace&quot; (735, 330) not checked
+check box &quot;Display line endings&quot; (735, 347) not checked
+check box &quot;Long line margin at column:&quot; (686, 370) not checked
+spin button &quot;&quot; (817, 370) contains &quot;80&quot; disabled
+check box &quot;Highlight current line&quot; (735, 392) not checked
+check box &quot;Highlight matching brackets&quot; (735, 410) not checked
+check box &quot;Wrap long lines&quot; (735, 427) not checked
+label &quot;Display&quot; (619, 293)
+button &quot;Monospace Regular&quot; (688, 491) disabled
+check box &quot;Use system monospace font&quot; (688, 466) checked
+label &quot;Font&quot; (610, 446)
+combo box &quot;none&quot; (658, 539)
+label &quot;Color Scheme&quot; (637, 515)
+page tab &quot;Editor&quot; (671, 268)
+page tab &quot;Window&quot; (730, 268)
+page tab &quot;File&quot; (785, 268)
+page tab &quot;Plugins&quot; (839, 268)</pre>
+<pre>Window &quot;~/total.py - Mousepad&quot;
+menu &quot;File&quot; (503, 244)
+menu &quot;Edit&quot; (533, 244)
+menu &quot;Search&quot; (572, 244)
+menu &quot;View&quot; (613, 244)
+menu &quot;Document&quot; (663, 244)
+menu &quot;Help&quot; (712, 244)
+text &quot;&quot; (732, 427) contains &quot;def total(items):
+	return sum(items)&quot;
+
+Window &quot;Mousepad Preferences&quot; (active)
+page tab &quot;View&quot; (620, 268)
+page tab &quot;Editor&quot; (671, 268) selected
+check box &quot;Enable automatic indentation&quot; (690, 373) not checked
+combo box &quot;Insert Tabs&quot; (722, 348)
+spin button &quot;&quot; (722, 317) contains &quot;8&quot; focused
+label &quot;Tab mode:&quot; (636, 348)
+label &quot;Tab width:&quot; (636, 317)
+label &quot;Indentation&quot; (630, 293)
+check box &quot;Tab: Indent selection (Shift+Tab: Unindent)&quot; (735, 416) checked
+check box &quot;Backspace: Delete indent spaces as tabs&quot; (735, 435) not checked
+label &quot;Home/End: Detect leading/trailing whitespace:&quot; (735, 453)
+combo box &quot;disabled&quot; (665, 477)
+label &quot;Smart Keys&quot; (630, 397)
+page tab &quot;Window&quot; (730, 268)
+page tab &quot;File&quot; (785, 268)
+page tab &quot;Plugins&quot; (839, 268)</pre>
+<p class="call"><code>key “ctrl+a”</code></p>
+<p class="call"><code>type “3	”</code></p>
+<p class="call"><code>get_elements</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<pre>Window &quot;~/total.py - Mousepad&quot;
+menu &quot;File&quot; (503, 244)
+menu &quot;Edit&quot; (533, 244)
+menu &quot;Search&quot; (572, 244)
+menu &quot;View&quot; (613, 244)
+menu &quot;Document&quot; (663, 244)
+menu &quot;Help&quot; (712, 244)
+text &quot;&quot; (732, 427) contains &quot;def total(items):
+	return sum(items)&quot;
+
+Window &quot;Mousepad Preferences&quot; (active)
+page tab &quot;View&quot; (620, 268)
+page tab &quot;Editor&quot; (671, 268) selected
+check box &quot;Enable automatic indentation&quot; (690, 373) not checked
+combo box &quot;Insert Tabs&quot; (722, 348)
+spin button &quot;&quot; (722, 317) contains &quot;3&quot;
+label &quot;Tab mode:&quot; (636, 348)
+label &quot;Tab width:&quot; (636, 317)
+label &quot;Indentation&quot; (630, 293)
+check box &quot;Tab: Indent selection (Shift+Tab: Unindent)&quot; (735, 416) checked
+check box &quot;Backspace: Delete indent spaces as tabs&quot; (735, 435) not checked
+label &quot;Home/End: Detect leading/trailing whitespace:&quot; (735, 453)
+combo box &quot;disabled&quot; (665, 477)
+label &quot;Smart Keys&quot; (630, 397)
+page tab &quot;Window&quot; (730, 268)
+page tab &quot;File&quot; (785, 268)
+page tab &quot;Plugins&quot; (839, 268)</pre>
+<img src="screenshot-02.png" alt="Screenshot" loading="lazy">
+<p class="assistant">Done. Line numbers are now on in the text editor (Mousepad), and the tab width is set to 3. Both changes are already showing in the open file, `total.py`, and I didn't edit its contents. The Preferences window is still open, and you can close it whenever you like.</p>
+</body></html>

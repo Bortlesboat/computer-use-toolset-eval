@@ -1,0 +1,626 @@
+[
+	{
+		"role": "user",
+		"content": "The Inbox folder is open. Move the two March invoices into the Invoices folder and leave everything else where it is."
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "tool_use",
+				"id": "toolu_01KE8DgAJ3XXrj6LV3c1x5WD",
+				"name": "get_elements",
+				"input": {},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01E1suBK8iCvFSjikzdjyzpZ",
+				"name": "computer",
+				"input": {
+					"action": "get_screenshot"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01KE8DgAJ3XXrj6LV3c1x5WD",
+				"content": [
+					{
+						"type": "text",
+						"text": "Window \"Inbox\" (active)\nmenu \"File\" (503, 244)\nmenu \"Edit\" (533, 244)\nmenu \"View\" (567, 244)\nmenu \"Bookmarks\" (620, 244)\nmenu \"Go\" (667, 244)\nmenu \"Tools\" (699, 244)\nmenu \"Help\" (735, 244)\nbutton \"New Tab\" (505, 270)\nbutton \"Previous Folder\" (533, 270) disabled\ntoggle button \"\" (562, 270) not checked\nbutton \"Next Folder\" (590, 270) disabled\nbutton \"Parent Folder\" (618, 270)\nbutton \"Home Folder\" (646, 270)\ntext \"\" (803, 269) contains \"/home/node/Inbox\"\nbutton \"Jump to\" (960, 270)\nbutton \"Places\" (545, 298)\ntable cell \"Home Folder\" (556, 321)\ntable cell \"Desktop\" (556, 341)\nstatus bar \"8 items\" (732, 586)"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01E1suBK8iCvFSjikzdjyzpZ",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-01.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "tool_use",
+				"id": "toolu_01PZjCCd44tMpK7unnhsjukr",
+				"name": "computer",
+				"input": {
+					"action": "left_click",
+					"coordinate": [
+						899,
+						318
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01DrfGjNA5xpb8bHQVEUCG15",
+				"name": "computer",
+				"input": {
+					"action": "key",
+					"text": "ctrl+x"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01QL7KNS7SbPeRtrVKLguTBC",
+				"name": "computer",
+				"input": {
+					"action": "double_click",
+					"coordinate": [
+						648,
+						318
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01MCmxuf452a9UoyYfeGg9ha",
+				"name": "computer",
+				"input": {
+					"action": "get_screenshot"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01PZjCCd44tMpK7unnhsjukr",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01DrfGjNA5xpb8bHQVEUCG15",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01QL7KNS7SbPeRtrVKLguTBC",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01MCmxuf452a9UoyYfeGg9ha",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-02.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "tool_use",
+				"id": "toolu_01LGE29c6wy6ScaJ9VUpCyuH",
+				"name": "computer",
+				"input": {
+					"action": "get_screenshot"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01LGE29c6wy6ScaJ9VUpCyuH",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-03.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "tool_use",
+				"id": "toolu_01UyHzEhiapTyJco9UcYeCMv",
+				"name": "computer",
+				"input": {
+					"action": "key",
+					"text": "ctrl+v"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_012MGt1bNxt5sBcwNPTVomVj",
+				"name": "computer",
+				"input": {
+					"action": "get_screenshot"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01UyHzEhiapTyJco9UcYeCMv",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_012MGt1bNxt5sBcwNPTVomVj",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-04.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "tool_use",
+				"id": "toolu_01Fg4uBA3CkAD12KmgB3VPgN",
+				"name": "computer",
+				"input": {
+					"action": "get_screenshot"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01Fg4uBA3CkAD12KmgB3VPgN",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-05.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "tool_use",
+				"id": "toolu_01V9xrELk2VXMFm9Xm7Wr3nn",
+				"name": "computer",
+				"input": {
+					"action": "key",
+					"text": "alt+Up"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01Jey4ZkWqedB8Pr3GwLXLDF",
+				"name": "get_elements",
+				"input": {},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_018tMC4NzpKc7t3mABLovCUj",
+				"name": "computer",
+				"input": {
+					"action": "get_screenshot"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01V9xrELk2VXMFm9Xm7Wr3nn",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01Jey4ZkWqedB8Pr3GwLXLDF",
+				"content": [
+					{
+						"type": "text",
+						"text": "Window \"Inbox\" (active)\nmenu \"File\" (503, 244)\nmenu \"Edit\" (533, 244)\nmenu \"View\" (567, 244)\nmenu \"Bookmarks\" (620, 244)\nmenu \"Go\" (667, 244)\nmenu \"Tools\" (699, 244)\nmenu \"Help\" (735, 244)\nbutton \"New Tab\" (505, 270)\nbutton \"Previous Folder\" (533, 270)\ntoggle button \"\" (562, 270) not checked\nbutton \"Next Folder\" (590, 270) disabled\nbutton \"Parent Folder\" (618, 270)\nbutton \"Home Folder\" (646, 270)\ntext \"\" (803, 269) contains \"/home/node/Inbox\"\nbutton \"Jump to\" (960, 270)\nbutton \"Places\" (545, 298)\ntable cell \"Home Folder\" (556, 321)\ntable cell \"Desktop\" (556, 341)\nstatus bar \"7 items\" (732, 586)"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_018tMC4NzpKc7t3mABLovCUj",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-06.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "tool_use",
+				"id": "toolu_01ExHBnWkSk24Rmnj7RhMXZg",
+				"name": "computer",
+				"input": {
+					"action": "left_click",
+					"coordinate": [
+						899,
+						318
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_014VpE6JbkiAgwERTffsCaVu",
+				"name": "computer",
+				"input": {
+					"action": "key",
+					"text": "ctrl+x"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_012DhbAU8M124Sv99P4XSNFk",
+				"name": "computer",
+				"input": {
+					"action": "double_click",
+					"coordinate": [
+						648,
+						318
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01CAXgqR9jx16vcqmmq67zRy",
+				"name": "computer",
+				"input": {
+					"action": "get_screenshot"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_014RnmqPKct8GUMPrQfRxXts",
+				"name": "get_elements",
+				"input": {},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01ExHBnWkSk24Rmnj7RhMXZg",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_014VpE6JbkiAgwERTffsCaVu",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_012DhbAU8M124Sv99P4XSNFk",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01CAXgqR9jx16vcqmmq67zRy",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-07.png"
+						}
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_014RnmqPKct8GUMPrQfRxXts",
+				"content": [
+					{
+						"type": "text",
+						"text": "Window \"Invoices\" (active)\nmenu \"File\" (503, 244)\nmenu \"Edit\" (533, 244)\nmenu \"View\" (567, 244)\nmenu \"Bookmarks\" (620, 244)\nmenu \"Go\" (667, 244)\nmenu \"Tools\" (699, 244)\nmenu \"Help\" (735, 244)\nbutton \"New Tab\" (505, 270)\nbutton \"Previous Folder\" (533, 270)\ntoggle button \"\" (562, 270) not checked\nbutton \"Next Folder\" (590, 270) disabled\nbutton \"Parent Folder\" (618, 270)\nbutton \"Home Folder\" (646, 270)\ntext \"\" (803, 269) contains \"/home/node/Inbox/Invoices\"\nbutton \"Jump to\" (960, 270)\nbutton \"Places\" (545, 298)\ntable cell \"Home Folder\" (556, 321)\ntable cell \"Desktop\" (556, 341)\nstatus bar \"1 item\" (732, 586)"
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "tool_use",
+				"id": "toolu_019zHn9xJRL6vs5HfVyTxCua",
+				"name": "computer",
+				"input": {
+					"action": "key",
+					"text": "ctrl+v"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01Mqg2VrK1swe9AMFvfmK7V9",
+				"name": "get_elements",
+				"input": {},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_014EvZCyqYQu4zm7Dg6ckwTN",
+				"name": "computer",
+				"input": {
+					"action": "get_screenshot"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_019zHn9xJRL6vs5HfVyTxCua",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01Mqg2VrK1swe9AMFvfmK7V9",
+				"content": [
+					{
+						"type": "text",
+						"text": "Window \"Invoices\" (active)\nmenu \"File\" (503, 244)\nmenu \"Edit\" (533, 244)\nmenu \"View\" (567, 244)\nmenu \"Bookmarks\" (620, 244)\nmenu \"Go\" (667, 244)\nmenu \"Tools\" (699, 244)\nmenu \"Help\" (735, 244)\nbutton \"New Tab\" (505, 270)\nbutton \"Previous Folder\" (533, 270)\ntoggle button \"\" (562, 270) not checked\nbutton \"Next Folder\" (590, 270) disabled\nbutton \"Parent Folder\" (618, 270)\nbutton \"Home Folder\" (646, 270)\ntext \"\" (803, 269) contains \"/home/node/Inbox/Invoices\"\nbutton \"Jump to\" (960, 270)\nbutton \"Places\" (545, 298)\ntable cell \"Home Folder\" (556, 321)\ntable cell \"Desktop\" (556, 341)\nstatus bar \"2 items\" (732, 586)"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_014EvZCyqYQu4zm7Dg6ckwTN",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-08.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "text",
+				"text": "Done. `invoice-march-1.txt` and `invoice-march-2.txt` are now in the Invoices folder. I left everything else in the Inbox where it was, including the February and May invoices and the other March files (agenda, photo and receipt)."
+			}
+		]
+	}
+]

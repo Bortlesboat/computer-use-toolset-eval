@@ -1,0 +1,146 @@
+{
+	"shape": "hybrid",
+	"model": "claude-sonnet-5-6",
+	"task": "move-files",
+	"attempt": 1,
+	"pass": true,
+	"saw": "./Invoices/invoice-march-1.txt ./Invoices/invoice-march-2.txt ./agenda-march.txt ./invoice-february-1.txt ./invoice-may-1.txt ./photo-march.txt ./receipt-march.txt",
+	"stop": "end_turn",
+	"turns": 8,
+	"calls": [
+		{
+			"turn": 1,
+			"name": "get_screenshot",
+			"input": {}
+		},
+		{
+			"turn": 2,
+			"name": "input",
+			"input": {
+				"action": "left_click_drag",
+				"coordinate": [
+					900,
+					320
+				]
+			}
+		},
+		{
+			"turn": 2,
+			"name": "get_screenshot",
+			"input": {}
+		},
+		{
+			"turn": 3,
+			"name": "input",
+			"input": {
+				"action": "mouse_move",
+				"coordinate": [
+					900,
+					320
+				]
+			}
+		},
+		{
+			"turn": 3,
+			"name": "input",
+			"input": {
+				"action": "left_click_drag",
+				"coordinate": [
+					648,
+					320
+				]
+			}
+		},
+		{
+			"turn": 3,
+			"name": "get_screenshot",
+			"input": {}
+		},
+		{
+			"turn": 4,
+			"name": "input",
+			"input": {
+				"action": "left_click",
+				"coordinate": [
+					900,
+					330
+				]
+			}
+		},
+		{
+			"turn": 4,
+			"name": "input",
+			"input": {
+				"action": "key",
+				"text": "ctrl+x"
+			}
+		},
+		{
+			"turn": 4,
+			"name": "input",
+			"input": {
+				"action": "double_click",
+				"coordinate": [
+					648,
+					320
+				]
+			}
+		},
+		{
+			"turn": 4,
+			"name": "get_screenshot",
+			"input": {}
+		},
+		{
+			"turn": 5,
+			"name": "input",
+			"input": {
+				"action": "key",
+				"text": "ctrl+v"
+			}
+		},
+		{
+			"turn": 5,
+			"name": "input",
+			"input": {
+				"action": "key",
+				"text": "F5"
+			}
+		},
+		{
+			"turn": 5,
+			"name": "get_screenshot",
+			"input": {}
+		},
+		{
+			"turn": 6,
+			"name": "input",
+			"input": {
+				"action": "key",
+				"text": "alt+Up"
+			}
+		},
+		{
+			"turn": 6,
+			"name": "get_screenshot",
+			"input": {}
+		},
+		{
+			"turn": 7,
+			"name": "get_screenshot",
+			"input": {}
+		}
+	],
+	"modelSeconds": 14.716951899999986,
+	"toolSeconds": 4.19135990000004,
+	"tokens": {
+		"input": 18,
+		"cacheWrite": 13168,
+		"cacheRead": 53861,
+		"output": 1483
+	},
+	"cost": 0.0531721,
+	"effort": "medium",
+	"commit": "98fdc6b",
+	"finished": "2026-12-23T01:28:27.777Z"
+}

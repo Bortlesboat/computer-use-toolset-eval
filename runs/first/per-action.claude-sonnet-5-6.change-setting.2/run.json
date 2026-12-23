@@ -1,0 +1,180 @@
+{
+	"shape": "per-action",
+	"model": "claude-sonnet-5-6",
+	"task": "change-setting",
+	"attempt": 2,
+	"pass": true,
+	"saw": "true uint32 3",
+	"stop": "end_turn",
+	"turns": 12,
+	"calls": [
+		{
+			"turn": 1,
+			"name": "get_screenshot",
+			"input": {}
+		},
+		{
+			"turn": 2,
+			"name": "left_click",
+			"input": {
+				"coordinate": [
+					611,
+					243
+				]
+			}
+		},
+		{
+			"turn": 2,
+			"name": "get_screenshot",
+			"input": {}
+		},
+		{
+			"turn": 3,
+			"name": "left_click",
+			"input": {
+				"coordinate": [
+					611,
+					243
+				]
+			}
+		},
+		{
+			"turn": 3,
+			"name": "get_screenshot",
+			"input": {}
+		},
+		{
+			"turn": 4,
+			"name": "key",
+			"input": {
+				"text": "alt+v"
+			}
+		},
+		{
+			"turn": 4,
+			"name": "get_screenshot",
+			"input": {}
+		},
+		{
+			"turn": 5,
+			"name": "left_click",
+			"input": {
+				"coordinate": [
+					661,
+					243
+				]
+			}
+		},
+		{
+			"turn": 5,
+			"name": "get_screenshot",
+			"input": {}
+		},
+		{
+			"turn": 6,
+			"name": "left_click",
+			"input": {
+				"coordinate": [
+					672,
+					300
+				]
+			}
+		},
+		{
+			"turn": 6,
+			"name": "get_screenshot",
+			"input": {}
+		},
+		{
+			"turn": 7,
+			"name": "key",
+			"input": {
+				"text": "Right"
+			}
+		},
+		{
+			"turn": 7,
+			"name": "get_screenshot",
+			"input": {}
+		},
+		{
+			"turn": 8,
+			"name": "left_click",
+			"input": {
+				"coordinate": [
+					878,
+					319
+				]
+			}
+		},
+		{
+			"turn": 8,
+			"name": "left_click",
+			"input": {
+				"coordinate": [
+					611,
+					243
+				]
+			}
+		},
+		{
+			"turn": 8,
+			"name": "get_screenshot",
+			"input": {}
+		},
+		{
+			"turn": 9,
+			"name": "left_click",
+			"input": {
+				"coordinate": [
+					661,
+					243
+				]
+			}
+		},
+		{
+			"turn": 9,
+			"name": "key",
+			"input": {
+				"text": "Left"
+			}
+		},
+		{
+			"turn": 9,
+			"name": "get_screenshot",
+			"input": {}
+		},
+		{
+			"turn": 10,
+			"name": "left_click",
+			"input": {
+				"coordinate": [
+					650,
+					301
+				]
+			}
+		},
+		{
+			"turn": 10,
+			"name": "get_screenshot",
+			"input": {}
+		},
+		{
+			"turn": 11,
+			"name": "get_screenshot",
+			"input": {}
+		}
+	],
+	"modelSeconds": 13.690589500000009,
+	"toolSeconds": 5.962740999999983,
+	"tokens": {
+		"input": 26,
+		"cacheWrite": 22373,
+		"cacheRead": 128585,
+		"output": 1043
+	},
+	"cost": 0.079273,
+	"effort": "medium",
+	"commit": "98fdc6b",
+	"finished": "2026-12-23T01:18:06.300Z"
+}

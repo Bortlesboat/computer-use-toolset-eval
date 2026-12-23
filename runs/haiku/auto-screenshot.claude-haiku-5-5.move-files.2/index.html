@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>auto-screenshot, Haiku 5.5, move files, try 2</title><link rel="stylesheet" href="../../../style.css"></head>
+<body>
+<p><a href="../../../index.html">All runs</a></p>
+<h1>auto-screenshot, Haiku 5.5, move files, try 2</h1>
+<p><b class="pass">Passed</b> · 18 calls · 59 s · $0.006</p>
+<blockquote>The Inbox folder is open. Move the two March invoices into the Invoices folder and leave everything else where it is.</blockquote>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-01.png" alt="Screenshot" loading="lazy">
+<p class="thinking">I'm selecting the two March invoice files and dragging them into the Invoices folder. I'll click the first at (900,320), ctrl-click the second at (648,396), then drop them on Invoices at (648,315).
+
+</p>
+<p class="assistant">The two March invoices are invoice-march-1.txt and invoice-march-2.txt. I'll select both, then drag them onto the Invoices folder.</p>
+<p class="call"><code>left_click 900, 320</code></p>
+<p class="call"><code>left_click 648, 396</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-02.png" alt="Screenshot" loading="lazy">
+<img src="screenshot-03.png" alt="Screenshot" loading="lazy">
+<img src="screenshot-04.png" alt="Screenshot" loading="lazy">
+<p class="thinking">The click on march-2 replaced my selection instead of adding to it, so I need a ctrl+click. The tool doesn't seem to support holding a modifier while clicking, so I'll drop that approach. Moving the files one at a time by dragging is simpler, and march-2 is still selected, so I'll drag it to Invoices now.
+
+</p>
+<p class="assistant">My second click replaced the selection, so only invoice-march-2.txt is selected now. I'll drag it onto Invoices, then handle invoice-march-1.txt separately.</p>
+<p class="call"><code>left_click_drag 648, 396 “[648, 318]”</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-05.png" alt="Screenshot" loading="lazy">
+<img src="screenshot-06.png" alt="Screenshot" loading="lazy">
+<p class="thinking">The drag doesn't seem to have registered, so I'll skip it and use cut and paste instead. With march-2 still selected, I'll press Ctrl+X, open the Invoices folder, and paste it there.
+
+</p>
+<p class="assistant">The drag didn't complete. I'll use cut and paste instead: cut invoice-march-2.txt (currently selected), then paste it into Invoices.</p>
+<p class="call"><code>key “ctrl+x”</code></p>
+<p class="call"><code>double_click 648, 318</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-07.png" alt="Screenshot" loading="lazy">
+<img src="screenshot-08.png" alt="Screenshot" loading="lazy">
+<img src="screenshot-09.png" alt="Screenshot" loading="lazy">
+<p class="thinking">The Invoices window is open and empty, so I'll paste into it with ctrl+v. The clipboard may still hold the march-2 cut, so I'll paste that now.
+
+</p>
+<p class="assistant">The Invoices folder is open. Pasting the cut file here.</p>
+<p class="call"><code>key “ctrl+v”</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-10.png" alt="Screenshot" loading="lazy">
+<img src="screenshot-11.png" alt="Screenshot" loading="lazy">
+<p class="thinking">I'm going back to the Inbox with alt+Left or the Back button, selecting march-1, cutting it, then heading to Invoices to paste it. The Back arrow looks enabled, so I'll click the button at (533,268) to get there.
+
+</p>
+<p class="assistant">invoice-march-2.txt is now in Invoices. Next I'll go back to Inbox to cut invoice-march-1.txt.</p>
+<p class="call"><code>left_click 533, 268</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-12.png" alt="Screenshot" loading="lazy">
+<img src="screenshot-13.png" alt="Screenshot" loading="lazy">
+<p class="assistant">Back in Inbox. Now I'll select invoice-march-1.txt, cut it, open Invoices, and paste.</p>
+<p class="call"><code>left_click 900, 320</code></p>
+<p class="call"><code>key “ctrl+x”</code></p>
+<p class="call"><code>double_click 648, 318</code></p>
+<p class="call"><code>key “ctrl+v”</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-14.png" alt="Screenshot" loading="lazy">
+<img src="screenshot-15.png" alt="Screenshot" loading="lazy">
+<img src="screenshot-16.png" alt="Screenshot" loading="lazy">
+<img src="screenshot-17.png" alt="Screenshot" loading="lazy">
+<img src="screenshot-18.png" alt="Screenshot" loading="lazy">
+<p class="assistant">I moved both March invoices into the Invoices folder: invoice-march-1.txt and invoice-march-2.txt. The Invoices folder now holds those two files.
+
+The other six files (agenda-march, invoice-february-1, invoice-may-1, photo-march, receipt-march and the Invoices folder itself) were not touched and are still in Inbox.
+
+I used cut and paste rather than drag-and-drop, since the drag didn't complete.</p>
+</body></html>

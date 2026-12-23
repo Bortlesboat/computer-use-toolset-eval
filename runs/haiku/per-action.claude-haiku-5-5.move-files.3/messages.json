@@ -1,0 +1,558 @@
+[
+	{
+		"role": "user",
+		"content": "The Inbox folder is open. Move the two March invoices into the Invoices folder and leave everything else where it is."
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "tool_use",
+				"id": "toolu_01HtzxxUEyEz5dgDz2nrNMyN",
+				"name": "get_screenshot",
+				"input": {},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01HtzxxUEyEz5dgDz2nrNMyN",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-01.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "thinking",
+				"thinking": "I've got the two March invoices identified, invoice-march-1.txt and invoice-march-2.txt, and I'm skipping the photo, receipt, and agenda files. I'll select them with ctrl-click, then cut and paste them into the Invoices folder, since that's safer than dragging.\n\n\n\n"
+			},
+			{
+				"type": "text",
+				"text": "The two March invoices are `invoice-march-1.txt` and `invoice-march-2.txt`. I'll select both, then cut them."
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01Uco33pFeNE1Go6QsNUrz9Y",
+				"name": "left_click",
+				"input": {
+					"coordinate": [
+						900,
+						320
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01NNmrSkPrX2abFBT9oY8KZ7",
+				"name": "left_click",
+				"input": {
+					"coordinate": [
+						648,
+						400
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01Uco33pFeNE1Go6QsNUrz9Y",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01NNmrSkPrX2abFBT9oY8KZ7",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "thinking",
+				"thinking": "I clicked without holding ctrl, so the second click replaced my selection instead of adding to it. Holding a key isn't an option, so I'll skip multi-select and handle one file at a time: cut invoice-march-2, which is the one currently selected, paste it into Invoices, then do the same for march-1.\n\n"
+			},
+			{
+				"type": "text",
+				"text": "Both clicks were plain clicks, so only `invoice-march-2.txt` is selected now. I'll cut it, then handle the other file separately."
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01FECW8V5LysG4QH8ktKfWKw",
+				"name": "key",
+				"input": {
+					"text": "ctrl+x"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01VFmRCCEJR8ZEtp3Tgmy5nt",
+				"name": "left_click",
+				"input": {
+					"coordinate": [
+						648,
+						320
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01S6B53X4jySu9bMzJDo4CMF",
+				"name": "get_screenshot",
+				"input": {},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01FECW8V5LysG4QH8ktKfWKw",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01VFmRCCEJR8ZEtp3Tgmy5nt",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01S6B53X4jySu9bMzJDo4CMF",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-02.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "thinking",
+				"thinking": "I realized I'd clicked the Invoices folder by mistake, so the file list shifted, though invoice-march-1 is still at (900,320). The cut is still holding invoice-march-2. I'll open Invoices and paste it there, then go back and cut march-1.\n\n"
+			},
+			{
+				"type": "text",
+				"text": "The Invoices folder is selected and the cut of `invoice-march-2.txt` is still pending. I'll open Invoices and paste it there."
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01CzZ3ka2EM4MLsib71nPwa8",
+				"name": "double_click",
+				"input": {
+					"coordinate": [
+						648,
+						320
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01Wezqo4nw67MmuJKXfsiYtH",
+				"name": "key",
+				"input": {
+					"text": "ctrl+v"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01JVZcMRL25PKBzN9tAt41jL",
+				"name": "get_screenshot",
+				"input": {},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01CzZ3ka2EM4MLsib71nPwa8",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01Wezqo4nw67MmuJKXfsiYtH",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01JVZcMRL25PKBzN9tAt41jL",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-03.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "thinking",
+				"thinking": "I'm going back to the Inbox with the Up button, then I'll cut invoice-march-1 and paste it into Invoices. I'll click Up and take a screenshot to check where things stand.\n\n"
+			},
+			{
+				"type": "text",
+				"text": "`invoice-march-2.txt` is now in Invoices. Next I'll go back to Inbox for `invoice-march-1.txt`."
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_012GCVBN8ncmQ5nBiRgq4KGb",
+				"name": "left_click",
+				"input": {
+					"coordinate": [
+						617,
+						268
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_013bido4uGdT3ov1KkFXAMhX",
+				"name": "get_screenshot",
+				"input": {},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_012GCVBN8ncmQ5nBiRgq4KGb",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_013bido4uGdT3ov1KkFXAMhX",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-04.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "thinking",
+				"thinking": "The window title reads Inbox, but the content underneath is Invoices, so the display may be lagging behind. I'll grab a fresh screenshot to see what's actually on screen.\n\n"
+			},
+			{
+				"type": "text",
+				"text": "The window title says Inbox but the view hasn't updated yet, so I'll check again."
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01NU3SDpKKkgGc2RMSWK9H12",
+				"name": "get_screenshot",
+				"input": {},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01NU3SDpKKkgGc2RMSWK9H12",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-05.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "thinking",
+				"thinking": "Invoice-march-1 has moved to (900,320), so I'll click it to select, cut it with ctrl+x, double-click the Invoices folder, and paste with ctrl+v.\n\n"
+			},
+			{
+				"type": "text",
+				"text": "Back in Inbox, `invoice-march-1.txt` is at the top right. I'll select it, cut it, and paste it into Invoices."
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01VAdy7rY4HFrnxLoJJXKGcw",
+				"name": "left_click",
+				"input": {
+					"coordinate": [
+						900,
+						320
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_019QCtDMexKnyrBQNy2Xq5rQ",
+				"name": "key",
+				"input": {
+					"text": "ctrl+x"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_018NLZsPBNGg4ZeDGp4GsEvg",
+				"name": "double_click",
+				"input": {
+					"coordinate": [
+						648,
+						320
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01MCdrGuFa7tLsGwYTS5QmVn",
+				"name": "key",
+				"input": {
+					"text": "ctrl+v"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01Eu1DPZnzPLQH9wZX367XoD",
+				"name": "get_screenshot",
+				"input": {},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01VAdy7rY4HFrnxLoJJXKGcw",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_019QCtDMexKnyrBQNy2Xq5rQ",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_018NLZsPBNGg4ZeDGp4GsEvg",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01MCdrGuFa7tLsGwYTS5QmVn",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01Eu1DPZnzPLQH9wZX367XoD",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-06.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "text",
+				"text": "Both March invoices, `invoice-march-1.txt` and `invoice-march-2.txt`, are now in the Invoices folder. I moved them with cut and paste, and nothing else in Inbox was touched. Inbox now holds the other seven items: the Invoices folder, `agenda-march.txt`, `invoice-february-1.txt`, `invoice-may-1.txt`, `photo-march.txt` and `receipt-march.txt`."
+			}
+		]
+	}
+]

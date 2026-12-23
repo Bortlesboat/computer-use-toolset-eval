@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>one-window, Haiku 5.5, change a setting, try 2</title><link rel="stylesheet" href="../../../style.css"></head>
+<body>
+<p><a href="../../../index.html">All runs</a></p>
+<h1>one-window, Haiku 5.5, change a setting, try 2</h1>
+<p><b class="pass">Passed</b> · 15 calls · 42 s · $0.001</p>
+<blockquote>In the text editor, turn on line numbers and set the tab width to 3.</blockquote>
+<p class="call"><code>list_windows</code></p>
+<pre>6291459 &quot;~/total.py - Mousepad&quot; 489x384 active</pre>
+<p class="call"><code>get_screenshot window 6291459</code></p>
+<img src="screenshot-01.png" alt="Screenshot" loading="lazy">
+<p class="assistant">Mousepad is open. I'll open the View menu first to find line numbers.</p>
+<p class="call"><code>left_click 125, 24 window 6291459</code></p>
+<p class="call"><code>get_screenshot window 6291459</code></p>
+<img src="screenshot-02.png" alt="Screenshot" loading="lazy">
+<p class="call"><code>left_click 163, 82 window 6291459</code></p>
+<p class="call"><code>left_click 175, 24 window 6291459</code></p>
+<p class="call"><code>get_screenshot window 6291459</code></p>
+<img src="screenshot-03.png" alt="Screenshot" loading="lazy">
+<p class="assistant">Line numbers are on. Now I'll open the Tab Size submenu.</p>
+<p class="call"><code>left_click 186, 81 window 6291459</code></p>
+<p class="call"><code>get_screenshot window 6291459</code></p>
+<img src="screenshot-04.png" alt="Screenshot" loading="lazy">
+<p class="call"><code>left_click 392, 100 window 6291459</code></p>
+<p class="call"><code>left_click 175, 24 window 6291459</code></p>
+<p class="call"><code>left_click 186, 81 window 6291459</code></p>
+<p class="call"><code>get_screenshot window 6291459</code></p>
+<img src="screenshot-05.png" alt="Screenshot" loading="lazy">
+<p class="assistant">The tab width is now 3 (the radio button is on &quot;3&quot;). I'll close the menu.</p>
+<p class="call"><code>key “Escape” window 6291459</code></p>
+<p class="call"><code>get_screenshot window 6291459</code></p>
+<img src="screenshot-06.png" alt="Screenshot" loading="lazy">
+<p class="assistant">Line numbers are now on, and the tab width is set to 3 in Mousepad's Document &gt; Tab Size menu. The line numbers appear in the left margin of the editor.</p>
+</body></html>

@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>one-window, Haiku 5.5, find a page, try 3</title><link rel="stylesheet" href="../../../style.css"></head>
+<body>
+<p><a href="../../../index.html">All runs</a></p>
+<h1>one-window, Haiku 5.5, find a page, try 3</h1>
+<p><b class="pass">Passed</b> · 19 calls · 28 s · $0.005</p>
+<blockquote>The browser is open on the website of a bike shop. Find the opening hours of the Oakdale store and leave that page on the screen.</blockquote>
+<p class="call"><code>list_windows</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<pre>6291459 &quot;Welcome - Harbor Cycles — Mozilla Firefox&quot; 1464x823 active</pre>
+<img src="screenshot-01.png" alt="Screenshot" loading="lazy">
+<p class="call"><code>left_click 354, 100</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-02.png" alt="Screenshot" loading="lazy">
+<p class="assistant">The page may still be loading. I'll take another screenshot.</p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-03.png" alt="Screenshot" loading="lazy">
+<p class="assistant">Oakdale isn't visible yet in the list; I'll scroll down.</p>
+<p class="call"><code>scroll 732, 500 “down:500”</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-04.png" alt="Screenshot" loading="lazy">
+<p class="thinking">The scroll barely moved, so either the page is still settling or the input didn't register. The scrollbar thumb sits near the top, roughly between 120 and 310. I'll scroll again, further this time.
+
+</p>
+<p class="call"><code>scroll 732, 500 “down:1000”</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-05.png" alt="Screenshot" loading="lazy">
+<p class="call"><code>scroll 732, 500 “down:1000”</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-06.png" alt="Screenshot" loading="lazy">
+<p class="assistant">Oakdale is in the list. Note that &quot;Oakland&quot; and &quot;Oakridge&quot; are also present, so I'll make sure to pick the right one.</p>
+<p class="call"><code>left_click 446, 508</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-07.png" alt="Screenshot" loading="lazy">
+<p class="thinking">The page seems to have scrolled oddly, so the click may have missed the link. The screenshot could be stale, so I'll take another one.
+
+</p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-08.png" alt="Screenshot" loading="lazy">
+<p class="thinking">The click seems not to have navigated, and the page may have scrolled further down. I'll try clicking Oakdale again at its current position, (446, 89).
+
+</p>
+<p class="call"><code>left_click 446, 89</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-09.png" alt="Screenshot" loading="lazy">
+<p class="call"><code>left_click 560, 210</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-10.png" alt="Screenshot" loading="lazy">
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-11.png" alt="Screenshot" loading="lazy">
+<p class="assistant">The Oakdale store's opening hours are on screen now, at localhost:8000/stores/oakdale/hours:
+
+- **Monday to Friday:** 9:00 to 18:00
+- **Saturday:** 10:00 to 16:00
+- **Sunday:** Closed</p>
+</body></html>

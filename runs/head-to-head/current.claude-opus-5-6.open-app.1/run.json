@@ -1,0 +1,49 @@
+{
+	"shape": "current",
+	"model": "claude-opus-5-6",
+	"task": "open-app",
+	"attempt": 1,
+	"pass": true,
+	"saw": "calculator window",
+	"stop": "end_turn",
+	"turns": 4,
+	"calls": [
+		{
+			"turn": 1,
+			"name": "computer",
+			"input": {
+				"action": "get_screenshot"
+			}
+		},
+		{
+			"turn": 2,
+			"name": "computer",
+			"input": {
+				"action": "double_click",
+				"coordinate": [
+					46,
+					33
+				]
+			}
+		},
+		{
+			"turn": 3,
+			"name": "computer",
+			"input": {
+				"action": "get_screenshot"
+			}
+		}
+	],
+	"modelSeconds": 9.700686500000003,
+	"toolSeconds": 2.671292600000001,
+	"tokens": {
+		"input": 10,
+		"cacheWrite": 5155,
+		"cacheRead": 8547,
+		"output": 201
+	},
+	"cost": 0.0315444,
+	"effort": "medium",
+	"commit": "0eb2061",
+	"finished": "2026-12-23T02:36:02.182Z"
+}

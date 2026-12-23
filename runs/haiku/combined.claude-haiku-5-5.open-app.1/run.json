@@ -1,0 +1,44 @@
+{
+	"shape": "combined",
+	"model": "claude-haiku-5-5",
+	"task": "open-app",
+	"attempt": 1,
+	"pass": true,
+	"saw": "calculator window",
+	"stop": "end_turn",
+	"turns": 3,
+	"calls": [
+		{
+			"turn": 1,
+			"name": "get_screenshot",
+			"input": {}
+		},
+		{
+			"turn": 2,
+			"name": "double_click",
+			"input": {
+				"coordinate": [
+					45,
+					32
+				]
+			}
+		},
+		{
+			"turn": 2,
+			"name": "get_screenshot",
+			"input": {}
+		}
+	],
+	"modelSeconds": 2.5875189000002576,
+	"toolSeconds": 2.218871700000018,
+	"tokens": {
+		"input": 8,
+		"cacheWrite": 6126,
+		"cacheRead": 7051,
+		"output": 155
+	},
+	"cost": 0.00091456,
+	"effort": "medium",
+	"commit": "0eb2061",
+	"finished": "2026-12-23T02:25:22.249Z"
+}

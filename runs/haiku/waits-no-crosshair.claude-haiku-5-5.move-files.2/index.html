@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>waits-no-crosshair, Haiku 5.5, move files, try 2</title><link rel="stylesheet" href="../../../style.css"></head>
+<body>
+<p><a href="../../../index.html">All runs</a></p>
+<h1>waits-no-crosshair, Haiku 5.5, move files, try 2</h1>
+<p><b class="pass">Passed</b> · 55 calls · 77 s · $0.014</p>
+<blockquote>The Inbox folder is open. Move the two March invoices into the Invoices folder and leave everything else where it is.</blockquote>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-01.png" alt="Screenshot" loading="lazy">
+<p class="thinking">I'm going after the two March invoice files, invoice-march-1.txt and invoice-march-2.txt, and leaving the photo, receipt and agenda files alone. I'll select the first one, ctrl-click the second, and move them into the Invoices folder. Cut and paste is the safer route, so I'll go with that.
+
+</p>
+<p class="call"><code>left_click 900, 320</code></p>
+<p class="call"><code>left_click 648, 400 “ctrl”</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-02.png" alt="Screenshot" loading="lazy">
+<p class="thinking">The first click seems to have missed invoice-march-1, since only march-2 ended up selected, so I'm going to ctrl-click march-1 to add it.
+
+</p>
+<p class="assistant">The first click didn't register on invoice-march-1.txt, so I'll ctrl-click it now.</p>
+<p class="call"><code>left_click 900, 320 “ctrl”</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-03.png" alt="Screenshot" loading="lazy">
+<p class="thinking">Only march-1 is selected now, so the earlier ctrl-click on march-2 may not have registered, or the screenshot is out of date. I'll ctrl-click march-2 again and check the selection.
+
+</p>
+<p class="assistant">Only invoice-march-1.txt shows as selected now, so I'll ctrl-click invoice-march-2.txt to add it.</p>
+<p class="call"><code>left_click 648, 400 “ctrl”</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-04.png" alt="Screenshot" loading="lazy">
+<p class="thinking">I'm wondering whether ctrl-clicking isn't registering, since only one file stays selected each time. Dragging march-2 onto the Invoices folder might work, so I'll move the files one at a time, starting with march-2.
+
+</p>
+<p class="assistant">Ctrl-click doesn't seem to be holding a multi-selection, so I'll move the files one at a time. Starting with invoice-march-2.txt, I'll drag it onto the Invoices folder.</p>
+<p class="call"><code>left_click_drag 648, 398 “650, 315”</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-05.png" alt="Screenshot" loading="lazy">
+<p class="thinking">The drag looks like it stalled partway, since the tooltip is still showing, so it probably didn't finish. I'll try doing it by hand instead: press the mouse down, move, then release. First I want to grab a screenshot after a short pause to see where things stand.
+
+</p>
+<p class="assistant">The drag looks unfinished, so I'll check the state again before doing anything else.</p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-06.png" alt="Screenshot" loading="lazy">
+<p class="thinking">I think the drag has gotten stuck, so I'll try dropping the file by moving over the Invoices folder and clicking. If that doesn't work, cutting with ctrl+x and pasting into Invoices is another option. First I'll move the mouse over the Invoices folder to see how it responds.
+
+</p>
+<p class="call"><code>mouse_move 648, 318</code></p>
+<p class="call"><code>left_click 648, 318</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-07.png" alt="Screenshot" loading="lazy">
+<p class="thinking">The drag didn't go through, so nothing moved. I'll switch to cut and paste instead: select invoice-march-2, cut it, open the Invoices folder, and paste. Then I'll repeat the same steps for march-1, one file at a time, and take screenshots along the way since the clicks might be unreliable.
+
+</p>
+<p class="assistant">The drag didn't go through and nothing moved. I'll use cut and paste instead, starting by selecting invoice-march-2.txt and cutting it.</p>
+<p class="call"><code>left_click 648, 398</code></p>
+<p class="call"><code>key “ctrl+x”</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-08.png" alt="Screenshot" loading="lazy">
+<p class="assistant">Invoice-march-2.txt is selected and cut. Next I'll open the Invoices folder and paste it there.</p>
+<p class="call"><code>double_click 648, 318</code></p>
+<p class="call"><code>key “ctrl+v”</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-09.png" alt="Screenshot" loading="lazy">
+<p class="thinking">The Invoices folder shows as empty, so the paste may not have gone through, or the screenshot could be out of date. I'll go back to Inbox with alt+Up or the up arrow and check again.
+
+</p>
+<p class="assistant">The Invoices folder shows 0 items, so the paste didn't take. I'll go back up to Inbox to check where the file is.</p>
+<p class="call"><code>left_click 616, 268</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-10.png" alt="Screenshot" loading="lazy">
+<p class="thinking">I'm still in the Inbox with invoice-march-2 showing there, so the cut didn't go through. The clipboard paste may not work in this environment, so I'm considering using Ed as an alternative.
+
+I'm checking the Edit menu for a &quot;Move To…&quot; option, since the paste didn't go through, and I'll open it with the file selected.
+
+</p>
+<p class="assistant">The paste didn't work, and invoice-march-2.txt is still in Inbox. I'll select it again and check the Edit menu for a move option.</p>
+<p class="call"><code>left_click 648, 398</code></p>
+<p class="call"><code>left_click 532, 243</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-11.png" alt="Screenshot" loading="lazy">
+<p class="assistant">There's a &quot;Move to...&quot; option in the Edit menu, which is what I need. I'll use it with invoice-march-2.txt selected.</p>
+<p class="call"><code>left_click 565, 455</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-12.png" alt="Screenshot" loading="lazy">
+<p class="thinking">I'm looking at a file chooser dialog, and the plan is to type the path directly: pressing ctrl+L or just typing &quot;/&quot; brings up the location bar in GTK.
+
+</p>
+<p class="assistant">A folder picker opened. I'll type the Invoices path directly into the location bar.</p>
+<p class="call"><code>key “ctrl+l”</code></p>
+<p class="call"><code>type “/home/node/Inbox/Invoices/”</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-13.png" alt="Screenshot" loading="lazy">
+<p class="thinking">The OK button is greyed out, which is strange. I'll try removing the trailing slash, press Enter to navigate, then check whether OK becomes available.
+
+</p>
+<p class="assistant">The OK button is still disabled, so I'll drop the trailing slash and press Enter to navigate to the folder.</p>
+<p class="call"><code>key “BackSpace”</code></p>
+<p class="call"><code>key “Return”</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-14.png" alt="Screenshot" loading="lazy">
+<p class="thinking">The screen doesn't seem to be refreshing reliably, or the display is lagging behind, so the screenshot I have may be stale. It's hard to tell which, so I'll wait a moment and take another screenshot.
+
+</p>
+<p class="assistant">The screen looks unchanged, so I'll wait a moment and take another screenshot to see whether the display is lagging.</p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-15.png" alt="Screenshot" loading="lazy">
+<p class="thinking">The dialog didn't respond to Backspace, and the slash is still there, so the keyboard input may be lagging. Rather than keep fighting the path field, I'll cancel and go through the sidebar instead: click Home, open Inbox, double-click into Invoices, then confirm with OK. Starting with Home.
+
+</p>
+<p class="assistant">The dialog still shows the trailing slash, so typed keys aren't reliably reaching it. I'll use the mouse instead: click Home in the sidebar and navigate through the folders.</p>
+<p class="call"><code>left_click 358, 164</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-16.png" alt="Screenshot" loading="lazy">
+<p class="call"><code>double_click 472, 200</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-17.png" alt="Screenshot" loading="lazy">
+<p class="thinking">I'm picking the Invoices folder with a single click and confirming, which moves invoice-march-2 into it. The status bar had already shown that file as selected, so the Edit menu selection should be targeting the right file.
+
+</p>
+<p class="assistant">I'm in Inbox now. I'll select the Invoices folder and click OK to move invoice-march-2.txt into it.</p>
+<p class="call"><code>left_click 479, 182</code></p>
+<p class="call"><code>left_click 1111, 727</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-18.png" alt="Screenshot" loading="lazy">
+<p class="assistant">invoice-march-2.txt moved; 7 items remain. Now I'll do the same for invoice-march-1.txt: select it, then Edit &gt; Move to.</p>
+<p class="call"><code>left_click 900, 318</code></p>
+<p class="call"><code>left_click 532, 243</code></p>
+<p class="call"><code>left_click 565, 455</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-19.png" alt="Screenshot" loading="lazy">
+<p class="thinking">I can't tell whether invoice-march-1 got selected, since the dialog is covering that part of the screen. I'll go ahead and open Home, then Inbox, then Invoices, and hit OK.
+
+</p>
+<p class="assistant">The folder picker is open again. I'll go Home, open Inbox, and select the Invoices folder.</p>
+<p class="call"><code>left_click 358, 164</code></p>
+<p class="call"><code>double_click 472, 200</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-20.png" alt="Screenshot" loading="lazy">
+<p class="assistant">The picker is at the home folder with Inbox highlighted, but it hasn't opened Inbox yet. I'll double-click Inbox again.</p>
+<p class="call"><code>double_click 472, 200</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-21.png" alt="Screenshot" loading="lazy">
+<p class="thinking">The invoice file is still sitting in the Inbox, so that's fine. Next I'll select the Invoices option and confirm.
+
+</p>
+<p class="assistant">invoice-march-1.txt is still in Inbox, as expected. I'll select Invoices and confirm.</p>
+<p class="call"><code>left_click 479, 182</code></p>
+<p class="call"><code>left_click 1111, 727</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-22.png" alt="Screenshot" loading="lazy">
+<p class="thinking">I'm checking that the Invoices entry has both of the things I need, and then I'll double-click it to open it.
+
+</p>
+<p class="assistant">Both files appear to have left Inbox, which now has 6 items. I'll open the Invoices folder to confirm both files arrived there.</p>
+<p class="call"><code>double_click 648, 318</code></p>
+<p class="call"><code>get_screenshot</code></p>
+<img src="screenshot-23.png" alt="Screenshot" loading="lazy">
+<p class="assistant">Both March invoices are now in the Invoices folder: invoice-march-1.txt and invoice-march-2.txt. Inbox has the other six items left in place: agenda-march.txt, invoice-february-1.txt, invoice-may-1.txt, photo-march.txt, receipt-march.txt, and the Invoices folder itself.
+
+I moved them one at a time with Edit &gt; Move to. A drag attempt and a cut/paste attempt both failed silently, so I didn't use those.</p>
+</body></html>

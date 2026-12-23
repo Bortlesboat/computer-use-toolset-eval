@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>elements, Opus 5.6, find a page, try 1</title><link rel="stylesheet" href="../../../style.css"></head>
+<body>
+<p><a href="../../../index.html">All runs</a></p>
+<h1>elements, Opus 5.6, find a page, try 1</h1>
+<p><b class="pass">Passed</b> · 11 calls · 19 s · $0.047</p>
+<blockquote>The browser is open on the website of a bike shop. Find the opening hours of the Oakdale store and leave that page on the screen.</blockquote>
+<p class="call"><code>get_elements</code></p>
+<pre>Window &quot;Welcome - Harbor Cycles — Mozilla Firefox&quot; (active)
+toggle button &quot;Firefox View&quot; (15, 31) not checked
+page tab &quot;Welcome - Harbor Cycles&quot; (120, 31) selected
+button &quot;Close tab&quot; (194, 31)
+button &quot;Open a new tab (Ctrl+T)&quot; (221, 31)
+button &quot;List all tabs&quot; (1449, 31)
+button &quot;Back&quot; (16, 63) disabled
+button &quot;Forward&quot; (46, 63) disabled
+button &quot;Reload&quot; (73, 63)
+button &quot;Home&quot; (101, 63)
+button &quot;View site information&quot; (216, 63)
+combo box &quot;Search or enter address&quot; (748, 64) contains &quot;http://localhost:8000&quot;
+button &quot;Bookmark this page (Ctrl+D)&quot; (1276, 63)
+button &quot;Account&quot; (1391, 63)
+button &quot;Extensions&quot; (1418, 63)
+button &quot;Firefox&quot; (1448, 63)
+landmark &quot;Harbor Cycles&quot; (732, 101)
+link &quot;Home&quot; (212, 101)
+link &quot;Repairs&quot; (283, 101)
+link &quot;Stores&quot; (355, 101)
+link &quot;Workshops&quot; (438, 101)
+heading &quot;Welcome&quot; (732, 161)
+paragraph &quot;Bikes, parts and repairs since 1982.&quot; (732, 202)
+link &quot;repair desk&quot; (485, 244)
+link &quot;a store near you&quot; (504, 296)
+link &quot;a workshop&quot; (647, 347)</pre>
+<p class="call"><code>left_click 355, 101</code></p>
+<p class="call"><code>get_elements</code></p>
+<pre>Window &quot;Stores - Harbor Cycles — Mozilla Firefox&quot; (active)
+toggle button &quot;Firefox View&quot; (15, 31) not checked
+page tab &quot;Stores - Harbor Cycles&quot; (120, 31) selected
+button &quot;Close tab&quot; (194, 31)
+button &quot;Open a new tab (Ctrl+T)&quot; (221, 31)
+button &quot;List all tabs&quot; (1449, 31)
+button &quot;Back&quot; (16, 63)
+button &quot;Forward&quot; (46, 63) disabled
+button &quot;Reload&quot; (73, 63)
+button &quot;Home&quot; (101, 63)
+button &quot;View site information&quot; (216, 63)
+combo box &quot;Search or enter address&quot; (748, 64) contains &quot;http://localhost:8000/stores&quot;
+button &quot;Bookmark this page (Ctrl+D)&quot; (1276, 63)
+button &quot;Account&quot; (1391, 63)
+button &quot;Extensions&quot; (1418, 63)
+button &quot;Firefox&quot; (1448, 63)
+landmark &quot;Harbor Cycles&quot; (732, 101)
+link &quot;Home&quot; (212, 101)
+link &quot;Repairs&quot; (283, 101)
+link &quot;Stores&quot; (355, 101)
+link &quot;Workshops&quot; (438, 101)
+heading &quot;Stores&quot; (732, 161)
+link &quot;Alder Bay&quot; (451, 215)
+link &quot;Ashford&quot; (445, 283)
+link &quot;Birchwood&quot; (454, 350)
+link &quot;Bridgeport&quot; (454, 417)
+link &quot;Brookfield&quot; (453, 484)
+link &quot;Cedar Falls&quot; (456, 551)
+link &quot;Clearwater&quot; (456, 618)
+link &quot;Dover&quot; (440, 685)
+link &quot;Eastgate&quot; (449, 752)
+link &quot;Elmhurst&quot; (449, 819)
+status bar &quot;http://localhost:8000/stores&quot; (74, 815)</pre>
+<p class="thinking">I need to scroll, since some links may be offscreen and not yet listed. I'll scroll down to reveal them.
+
+</p>
+<p class="call"><code>scroll 732, 600 “down:1000”</code></p>
+<p class="call"><code>get_elements</code></p>
+<pre>Window &quot;Stores - Harbor Cycles — Mozilla Firefox&quot; (active)
+toggle button &quot;Firefox View&quot; (15, 31) not checked
+page tab &quot;Stores - Harbor Cycles&quot; (120, 31) selected
+button &quot;Close tab&quot; (194, 31)
+button &quot;Open a new tab (Ctrl+T)&quot; (221, 31)
+button &quot;List all tabs&quot; (1449, 31)
+button &quot;Back&quot; (16, 63)
+button &quot;Forward&quot; (46, 63) disabled
+button &quot;Reload&quot; (73, 63)
+button &quot;Home&quot; (101, 63)
+button &quot;View site information&quot; (216, 63)
+combo box &quot;Search or enter address&quot; (748, 64) contains &quot;http://localhost:8000/stores&quot;
+button &quot;Bookmark this page (Ctrl+D)&quot; (1276, 63)
+button &quot;Account&quot; (1391, 63)
+button &quot;Extensions&quot; (1418, 63)
+button &quot;Firefox&quot; (1448, 63)
+link &quot;Elmhurst&quot; (449, 124)
+link &quot;Fairview&quot; (446, 191)
+link &quot;Glenwood&quot; (453, 258)
+link &quot;Greenville&quot; (453, 325)
+link &quot;Hillcrest&quot; (446, 392)
+link &quot;Kingston&quot; (448, 459)
+link &quot;Lakewood&quot; (453, 527)
+link &quot;Maple Grove&quot; (461, 594)
+link &quot;Milton&quot; (440, 661)
+link &quot;Northfield&quot; (452, 728)
+link &quot;Oak Park&quot; (449, 795)</pre>
+<p class="call"><code>scroll 732, 600 “down:500”</code></p>
+<p class="call"><code>get_elements</code></p>
+<pre>Window &quot;Stores - Harbor Cycles — Mozilla Firefox&quot; (active)
+toggle button &quot;Firefox View&quot; (15, 31) not checked
+page tab &quot;Stores - Harbor Cycles&quot; (120, 31) selected
+button &quot;Close tab&quot; (194, 31)
+button &quot;Open a new tab (Ctrl+T)&quot; (221, 31)
+button &quot;List all tabs&quot; (1449, 31)
+button &quot;Back&quot; (16, 63)
+button &quot;Forward&quot; (46, 63) disabled
+button &quot;Reload&quot; (73, 63)
+button &quot;Home&quot; (101, 63)
+button &quot;View site information&quot; (216, 63)
+combo box &quot;Search or enter address&quot; (748, 64) contains &quot;http://localhost:8000/stores&quot;
+button &quot;Bookmark this page (Ctrl+D)&quot; (1276, 63)
+button &quot;Account&quot; (1391, 63)
+button &quot;Extensions&quot; (1418, 63)
+button &quot;Firefox&quot; (1448, 63)
+link &quot;Kingston&quot; (448, 112)
+link &quot;Lakewood&quot; (453, 179)
+link &quot;Maple Grove&quot; (461, 246)
+link &quot;Milton&quot; (440, 313)
+link &quot;Northfield&quot; (452, 380)
+link &quot;Oak Park&quot; (449, 447)
+link &quot;Oakdale&quot; (447, 514)
+link &quot;Oakland&quot; (447, 581)
+link &quot;Oakridge&quot; (450, 649)
+link &quot;Pinehurst&quot; (451, 716)
+link &quot;Riverside&quot; (450, 783)</pre>
+<p class="call"><code>left_click 447, 514</code></p>
+<p class="call"><code>get_elements</code></p>
+<pre>Window &quot;Oakdale - Harbor Cycles — Mozilla Firefox&quot; (active)
+toggle button &quot;Firefox View&quot; (15, 31) not checked
+page tab &quot;Oakdale - Harbor Cycles&quot; (120, 31) selected
+button &quot;Close tab&quot; (194, 31)
+button &quot;Open a new tab (Ctrl+T)&quot; (221, 31)
+button &quot;List all tabs&quot; (1449, 31)
+button &quot;Back&quot; (16, 63)
+button &quot;Forward&quot; (46, 63) disabled
+button &quot;Reload&quot; (73, 63)
+button &quot;Home&quot; (101, 63)
+button &quot;View site information&quot; (216, 63)
+combo box &quot;Search or enter address&quot; (748, 64) contains &quot;http://localhost:8000/stores/oakdale&quot;
+button &quot;Bookmark this page (Ctrl+D)&quot; (1276, 63)
+button &quot;Account&quot; (1391, 63)
+button &quot;Extensions&quot; (1418, 63)
+button &quot;Firefox&quot; (1448, 63)
+landmark &quot;Harbor Cycles&quot; (732, 101)
+link &quot;Home&quot; (212, 101)
+link &quot;Repairs&quot; (283, 101)
+link &quot;Stores&quot; (355, 101)
+link &quot;Workshops&quot; (438, 101)
+heading &quot;Oakdale&quot; (732, 161)
+link &quot;Overview&quot; (449, 211)
+link &quot;Opening hours&quot; (561, 211)
+link &quot;Services&quot; (670, 211)
+paragraph &quot;Our Oakdale store sells bikes and parts and does repairs.&quot; (732, 248)</pre>
+<p class="call"><code>left_click 561, 211</code></p>
+<p class="call"><code>get_elements</code></p>
+<pre>Window &quot;Oakdale - Harbor Cycles — Mozilla Firefox&quot; (active)
+toggle button &quot;Firefox View&quot; (15, 31) not checked
+page tab &quot;Oakdale - Harbor Cycles&quot; (120, 31) selected
+button &quot;Close tab&quot; (194, 31)
+button &quot;Open a new tab (Ctrl+T)&quot; (221, 31)
+button &quot;List all tabs&quot; (1449, 31)
+button &quot;Back&quot; (16, 63)
+button &quot;Forward&quot; (46, 63) disabled
+button &quot;Reload&quot; (73, 63)
+button &quot;Home&quot; (101, 63)
+button &quot;View site information&quot; (216, 63)
+combo box &quot;Search or enter address&quot; (748, 64) contains &quot;http://localhost:8000/stores/oakdale/hours&quot;
+button &quot;Bookmark this page (Ctrl+D)&quot; (1276, 63)
+button &quot;Account&quot; (1391, 63)
+button &quot;Extensions&quot; (1418, 63)
+button &quot;Firefox&quot; (1448, 63)
+landmark &quot;Harbor Cycles&quot; (732, 101)
+link &quot;Home&quot; (212, 101)
+link &quot;Repairs&quot; (283, 101)
+link &quot;Stores&quot; (355, 101)
+link &quot;Workshops&quot; (438, 101)
+heading &quot;Oakdale&quot; (732, 161)
+link &quot;Overview&quot; (449, 211)
+link &quot;Opening hours&quot; (561, 211)
+link &quot;Services&quot; (670, 211)
+heading &quot;Opening hours&quot; (732, 255)
+table cell &quot;Monday to Friday&quot; (473, 297)
+table cell &quot;9:00 to 18:00&quot; (601, 297)
+table cell &quot;Saturday&quot; (473, 324)
+table cell &quot;10:00 to 16:00&quot; (601, 324)
+table cell &quot;Sunday&quot; (473, 350)
+table cell &quot;Closed&quot; (601, 350)
+status bar &quot;http://localhost:8000/stores/oakdale/hours&quot; (111, 815)</pre>
+<p class="assistant">Done. The Oakdale store's opening hours page is open on the screen:
+
+- **Monday to Friday:** 9:00 to 18:00
+- **Saturday:** 10:00 to 16:00
+- **Sunday:** Closed</p>
+</body></html>

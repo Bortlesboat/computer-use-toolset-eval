@@ -1,0 +1,504 @@
+[
+	{
+		"role": "user",
+		"content": "In the text editor, turn on line numbers and set the tab width to 3."
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "tool_use",
+				"id": "toolu_01RWtMa1fApgBPdRmjmVuktS",
+				"name": "list_windows",
+				"input": {},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01RWtMa1fApgBPdRmjmVuktS",
+				"content": [
+					{
+						"type": "text",
+						"text": "6291459 \"~/total.py - Mousepad\" 489x384 active"
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "tool_use",
+				"id": "toolu_01LZUhvJtcXkwK2LBYGbrPPM",
+				"name": "computer",
+				"input": {
+					"action": "get_screenshot",
+					"window": 6291459
+				},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01LZUhvJtcXkwK2LBYGbrPPM",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":489,\"image_height\":384}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-01.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "text",
+				"text": "Mousepad is open. I'll open the View menu to find line numbers."
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01N7q9P31hntTL2shRM7NZZx",
+				"name": "computer",
+				"input": {
+					"action": "left_click",
+					"coordinate": [
+						125,
+						24
+					],
+					"window": 6291459
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01VtLkN5RMy41XroTRo5SAfN",
+				"name": "computer",
+				"input": {
+					"action": "get_screenshot",
+					"window": 6291459
+				},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01N7q9P31hntTL2shRM7NZZx",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01VtLkN5RMy41XroTRo5SAfN",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":489,\"image_height\":384}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-02.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "tool_use",
+				"id": "toolu_01RRcnjQ9BDXhTuTvjeywmDL",
+				"name": "computer",
+				"input": {
+					"action": "left_click",
+					"coordinate": [
+						163,
+						82
+					],
+					"window": 6291459
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01PJvj9K7hQMTqT5cxeHfuRD",
+				"name": "computer",
+				"input": {
+					"action": "left_click",
+					"coordinate": [
+						175,
+						24
+					],
+					"window": 6291459
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01RP9164j5ACfBnuW2fX2pAu",
+				"name": "computer",
+				"input": {
+					"action": "get_screenshot",
+					"window": 6291459
+				},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01RRcnjQ9BDXhTuTvjeywmDL",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01PJvj9K7hQMTqT5cxeHfuRD",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01RP9164j5ACfBnuW2fX2pAu",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":489,\"image_height\":384}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-03.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "text",
+				"text": "Line numbers are on. Now I'll open Tab Size."
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01GdRfeDsHjTdzeANy31euKW",
+				"name": "computer",
+				"input": {
+					"action": "left_click",
+					"coordinate": [
+						186,
+						81
+					],
+					"window": 6291459
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_019hzYtbwQjKC2g58Q2eZ2AP",
+				"name": "computer",
+				"input": {
+					"action": "get_screenshot",
+					"window": 6291459
+				},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01GdRfeDsHjTdzeANy31euKW",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_019hzYtbwQjKC2g58Q2eZ2AP",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":489,\"image_height\":384}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-04.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "tool_use",
+				"id": "toolu_015D3dLHJ8uKyKeHsNVu73oE",
+				"name": "computer",
+				"input": {
+					"action": "left_click",
+					"coordinate": [
+						391,
+						100
+					],
+					"window": 6291459
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01XvjTFLHij9dhgdjViQYRFG",
+				"name": "computer",
+				"input": {
+					"action": "left_click",
+					"coordinate": [
+						175,
+						24
+					],
+					"window": 6291459
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01AyKKWRm1QKdbKj9qdGdx9Z",
+				"name": "computer",
+				"input": {
+					"action": "left_click",
+					"coordinate": [
+						186,
+						81
+					],
+					"window": 6291459
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01GEP5ibVosFW5bnxkRAKG3B",
+				"name": "computer",
+				"input": {
+					"action": "get_screenshot",
+					"window": 6291459
+				},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_015D3dLHJ8uKyKeHsNVu73oE",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01XvjTFLHij9dhgdjViQYRFG",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01AyKKWRm1QKdbKj9qdGdx9Z",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01GEP5ibVosFW5bnxkRAKG3B",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":489,\"image_height\":384}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-05.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "text",
+				"text": "Tab size is now 3 and the line numbers are showing. I'll close the menu."
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01HzQBgs8xYFnthQ8sees2xm",
+				"name": "computer",
+				"input": {
+					"action": "key",
+					"text": "Escape",
+					"window": 6291459
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01TUyxLWD8K8WHF7Y6NzHt3M",
+				"name": "computer",
+				"input": {
+					"action": "key",
+					"text": "Escape",
+					"window": 6291459
+				},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01HzQBgs8xYFnthQ8sees2xm",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01TUyxLWD8K8WHF7Y6NzHt3M",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "text",
+				"text": "In Mousepad, line numbers are now on and the tab width is set to 3. The `total.py` file shows line numbers in the gutter, and the indented line now uses the 3-wide tab stop. I didn't save anything, since the task didn't ask for it."
+			}
+		]
+	}
+]

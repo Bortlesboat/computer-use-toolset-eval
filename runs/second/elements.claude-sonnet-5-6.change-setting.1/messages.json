@@ -1,0 +1,409 @@
+[
+	{
+		"role": "user",
+		"content": "In the text editor, turn on line numbers and set the tab width to 3."
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "tool_use",
+				"id": "toolu_01WUjY5e2XgXFVDpGxBYGKVT",
+				"name": "computer",
+				"input": {
+					"action": "get_screenshot"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01U5JqfxbXjmMBgAyv4zrPVH",
+				"name": "get_elements",
+				"input": {},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01WUjY5e2XgXFVDpGxBYGKVT",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-01.png"
+						}
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01U5JqfxbXjmMBgAyv4zrPVH",
+				"content": [
+					{
+						"type": "text",
+						"text": "Window \"~/total.py - Mousepad\" (active)\nmenu \"File\" (503, 244)\nmenu \"Edit\" (533, 244)\nmenu \"Search\" (572, 244)\nmenu \"View\" (613, 244)\nmenu \"Document\" (663, 244)\nmenu \"Help\" (712, 244)\ntext \"\" (732, 427) contains \"def total(items):\n\treturn sum(items)\" focused"
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "tool_use",
+				"id": "toolu_01Fhdiny6YXUswCkrmbDVBF8",
+				"name": "computer",
+				"input": {
+					"action": "left_click",
+					"coordinate": [
+						613,
+						244
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01WtVcbgX2ydrGgcRpRRt3us",
+				"name": "get_elements",
+				"input": {},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01Fhdiny6YXUswCkrmbDVBF8",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01WtVcbgX2ydrGgcRpRRt3us",
+				"content": [
+					{
+						"type": "text",
+						"text": "Window \"~/total.py - Mousepad\" (active)\nmenu \"File\" (503, 244)\nmenu \"Edit\" (533, 244)\nmenu \"Search\" (572, 244)\nmenu \"View\" (613, 244) selected\nmenu item \"Select Font...\" (680, 263)\nmenu \"Color Scheme\" (680, 283)\nmenu item \"Line Numbers\" (680, 302)\nmenu item \"Menubar\" (680, 321)\nmenu item \"Toolbar\" (680, 340)\nmenu item \"Statusbar\" (680, 360)\nmenu item \"Fullscreen\" (680, 379)\nmenu \"Document\" (663, 244)\nmenu \"Help\" (712, 244)\ntext \"\" (732, 427) contains \"def total(items):\n\treturn sum(items)\""
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "tool_use",
+				"id": "toolu_01UwuWHvE3qD79UFHm88XtBP",
+				"name": "computer",
+				"input": {
+					"action": "left_click",
+					"coordinate": [
+						680,
+						302
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01XmeeR4HFVaFu5zTVEYmkjV",
+				"name": "computer",
+				"input": {
+					"action": "left_click",
+					"coordinate": [
+						663,
+						244
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_018TQHupw96szEBn9Fdd8Zh6",
+				"name": "get_elements",
+				"input": {},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01Vp3xtz3kg9pRAMNJry51uF",
+				"name": "computer",
+				"input": {
+					"action": "get_screenshot"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01UwuWHvE3qD79UFHm88XtBP",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01XmeeR4HFVaFu5zTVEYmkjV",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_018TQHupw96szEBn9Fdd8Zh6",
+				"content": [
+					{
+						"type": "text",
+						"text": "Window \"~/total.py - Mousepad\" (active)\nmenu \"File\" (503, 244)\nmenu \"Edit\" (533, 244)\nmenu \"Search\" (572, 244)\nmenu \"View\" (613, 244)\nmenu \"Document\" (663, 244) selected\nmenu item \"Word Wrap\" (744, 263)\nmenu item \"Auto Indent\" (744, 282)\nmenu \"Tab Size\" (744, 301)\nmenu \"Filetype\" (744, 321)\nmenu \"Line Ending\" (744, 340)\nmenu item \"Write Unicode BOM\" (744, 360)\nmenu item \"Viewer Mode\" (744, 379)\nmenu item \"Previous Tab\" (744, 398) disabled\nmenu item \"Next Tab\" (744, 418) disabled\nmenu item \"total.py\" (744, 437)\nmenu \"Help\" (712, 244)\ntext \"\" (732, 427) contains \"def total(items):\n\treturn sum(items)\""
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01Vp3xtz3kg9pRAMNJry51uF",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-02.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "thinking",
+				"thinking": "I'm checking the menu coordinates: the screenshot places Tab Size at (672,300), while the element data gives (744,301). The element's center works out to 744 based on its span from 632 to 856, so that's consistent.\n\n"
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01ATg5yAyCGqKaysLkGb41UV",
+				"name": "computer",
+				"input": {
+					"action": "left_click",
+					"coordinate": [
+						744,
+						301
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01ERXPLeDixfK7fc9aos8JhH",
+				"name": "get_elements",
+				"input": {},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01ATg5yAyCGqKaysLkGb41UV",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01ERXPLeDixfK7fc9aos8JhH",
+				"content": [
+					{
+						"type": "text",
+						"text": "Window \"~/total.py - Mousepad\" (active)\nmenu \"File\" (503, 244)\nmenu \"Edit\" (533, 244)\nmenu \"Search\" (572, 244)\nmenu \"View\" (613, 244)\nmenu \"Document\" (663, 244) selected\nmenu item \"Word Wrap\" (744, 263)\nmenu item \"Auto Indent\" (744, 282)\nmenu \"Tab Size\" (744, 301) selected\nmenu item \"2\" (911, 301)\nmenu item \"3\" (911, 320)\nmenu item \"4\" (911, 339)\nmenu item \"8\" (911, 358)\nmenu item \"Other...\" (911, 377)\nmenu item \"Insert Spaces\" (911, 397)\nmenu \"Filetype\" (744, 321)\nmenu \"Line Ending\" (744, 340)\nmenu item \"Write Unicode BOM\" (744, 360)\nmenu item \"Viewer Mode\" (744, 379)\nmenu item \"Previous Tab\" (744, 398) disabled\nmenu item \"Next Tab\" (744, 418) disabled\nmenu item \"total.py\" (744, 437)\nmenu \"Help\" (712, 244)\ntext \"\" (732, 427) contains \"def total(items):\n\treturn sum(items)\""
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "tool_use",
+				"id": "toolu_01WA8kVzHgTSiCJm2hRST4Nh",
+				"name": "computer",
+				"input": {
+					"action": "left_click",
+					"coordinate": [
+						911,
+						320
+					]
+				},
+				"caller": {
+					"type": "direct"
+				}
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01MVCR65JGUb6qfsg5PZT24i",
+				"name": "computer",
+				"input": {
+					"action": "get_screenshot"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01WA8kVzHgTSiCJm2hRST4Nh",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\n  \"ok\": true\n}"
+					}
+				],
+				"is_error": false
+			},
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01MVCR65JGUb6qfsg5PZT24i",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-03.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "thinking",
+				"thinking": "I think the screenshot may have been captured before the update landed, so I'll grab a fresh one to be sure.\n\n"
+			},
+			{
+				"type": "tool_use",
+				"id": "toolu_01B1umiGjfHkoWTc96LXjphV",
+				"name": "computer",
+				"input": {
+					"action": "get_screenshot"
+				},
+				"caller": {
+					"type": "direct"
+				}
+			}
+		]
+	},
+	{
+		"role": "user",
+		"content": [
+			{
+				"type": "tool_result",
+				"tool_use_id": "toolu_01B1umiGjfHkoWTc96LXjphV",
+				"content": [
+					{
+						"type": "text",
+						"text": "{\"image_width\":1464,\"image_height\":823}"
+					},
+					{
+						"type": "image",
+						"source": {
+							"type": "file",
+							"file": "screenshot-04.png"
+						}
+					}
+				],
+				"is_error": false
+			}
+		]
+	},
+	{
+		"role": "assistant",
+		"content": [
+			{
+				"type": "text",
+				"text": "Done. In the text editor (Mousepad), line numbers are now on and the tab width is set to 3. The indented line in `total.py` now shows three columns wide."
+			}
+		]
+	}
+]
