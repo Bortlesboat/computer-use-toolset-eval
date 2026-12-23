@@ -40,6 +40,7 @@ The difference per run with Opus 5.6 and Sonnet 5.6, with a 95% range. Each vers
 
 - The tasks are easy: 775 of the 785 runs passed, and the 10 that didn't are all the form without the crosshair. So this shows how much work Claude needs, not what it can do.
 - It's one Linux desktop. Nothing here was tried on a Mac or on Windows.
+- All versions, today's included, have the Linux fixes from [#125](https://github.com/domdomegg/computer-use-mcp/pull/125). Without them, dragging and scrolling don't work right on this desktop.
 - There are three to ten tries per version, model and task.
 - The changed versions run in a small proxy in front of the real server. It lists the actions in a slightly different order.
 
